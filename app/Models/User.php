@@ -16,6 +16,8 @@ class User extends Authenticatable implements FilamentUser, HasName
 
     protected $fillable = ['name', 'email', 'phone', 'password', 'role', 'is_owner', 'active', 'locale', 'last_login_at'];
 
+    protected $attributes = ['active' => true, 'is_owner' => false, 'locale' => 'en', 'role' => 'Technician'];
+
     protected $hidden = ['password', 'remember_token'];
 
     protected function casts(): array
@@ -30,7 +32,7 @@ class User extends Authenticatable implements FilamentUser, HasName
 
     public function canAccessPanel(Panel $panel): bool
     {
-        return $this->active;
+        return (bool) ($this->active ?? true);
     }
 
     public function getFilamentName(): string

@@ -23,6 +23,7 @@ use Symfony\Component\HttpFoundation\StreamedResponse;
 class TableReport
 {
     public const MAX_ROWS = 20000;
+    public const PDF_MAX_ROWS = 1000;
 
     public function __construct(protected HasTable $livewire, protected string $title) {}
 
@@ -32,7 +33,7 @@ class TableReport
         return collect($this->livewire->getTable()->getColumns())
             ->reject(fn (Column $c) => $c->isHidden() || $c instanceof ImageColumn
                 || ($c->isToggleable() && $this->livewire->isTableColumnToggledHidden($c->getName()))
-                || $c->getExtraAttributes()['data-no-report'] ?? false)
+                || ($c->getExtraAttributes()['data-no-report'] ?? false))
             ->values();
     }
 
@@ -169,12 +170,15 @@ class TableReport
     public function pdf(): StreamedResponse
     {
         [$head, $rows, $num] = $this->rows();
+        $all = count($rows);
+        $rows = array_slice($rows, 0, self::PDF_MAX_ROWS);   // very long lists: PDF shows the first rows, Excel has them all
         $totals = [];
         foreach ($num as $i => $isNum) {
             $totals[$i] = $isNum ? array_sum(array_map(fn ($r) => is_numeric($r[$i]) ? $r[$i] : 0, $rows)) : null;
         }
-        $html = view('reports.table-pdf', ['m' => $this->meta(), 'head' => $head, 'rows' => $rows, 'num' => $num, 'totals' => in_array(true, $num, true) ? $totals : null, 'logo' => public_path('images/logo.png')])->render();
-        $pdf = Pdf::loadHTML($html)->setPaper('a4', count($head) > 6 ? 'landscape' : 'portrait');
+        $html = view('reports.table-pdf', ['m' => $this->meta(), 'head' => $head, 'rows' => $rows, 'num' => $num, 'totals' => in_array(true, $num, true) ? $totals : null, 'logo' => public_path('images/logo.png'), 'cut' => $all > count($rows) ? $all : null])->render();
+        @set_time_limit(120);
+        $pdf = Pdf::setOption(['isFontSubsettingEnabled' => true, 'isRemoteEnabled' => false])->loadHTML($html)->setPaper('a4', count($head) > 6 ? 'landscape' : 'portrait');
         $name = $this->fileName('pdf');
 
         return response()->streamDownload(fn () => print($pdf->output()), $name, ['Content-Type' => 'application/pdf']);

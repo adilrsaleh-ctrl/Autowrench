@@ -23,7 +23,7 @@
 <table class="head"><tr>
     <td style="width:48px"><img src="{{ $logo }}" style="width:40px;height:40px"></td>
     <td><div class="biz">{{ $m['business'] }}</div><div class="title">{{ $m['title'] }}</div></td>
-    <td class="meta">{{ __('Filters') }}: {{ $m['filters'] }}<br>{{ __('Made') }}: {{ $m['generated'] }}<br>{{ count($rows) }} {{ __('rows') }}</td>
+    <td class="meta">{{ __('Filters') }}: {{ $m['filters'] }}<br>{{ __('Made') }}: {{ $m['generated'] }}<br>{{ count($rows) }} {{ __('rows') }}@if($cut)<br><b>{{ __('First :n of :all rows. Use Excel for the full list.', ['n' => count($rows), 'all' => $cut]) }}</b>@endif</td>
 </tr></table>
 <table class="t">
     <thead><tr>@foreach ($head as $i => $h)<th class="{{ $num[$i] ? 'r' : '' }}">{{ $h }}</th>@endforeach</tr></thead>

@@ -11,10 +11,10 @@ class LocalTestSeeder extends Seeder
     public function run(): void
     {
         abort_if(app()->isProduction(), 403, 'Not on the live server.');
-        User::updateOrCreate(['phone' => '+255 700 000 001'], ['name' => 'Adil (test owner)', 'email' => 'owner@test.local', 'password' => 'owner-test-123', 'role' => 'Owner', 'is_owner' => true]);
-        $c = User::updateOrCreate(['phone' => '+255 700 000 002'], ['name' => 'Asha (test cashier)', 'password' => 'cashier-test-123', 'role' => 'Cashier']);
+        User::updateOrCreate(['phone' => '+255 700 000 001'], ['name' => 'Test Owner', 'email' => 'owner@test.local', 'password' => 'owner-test-123', 'role' => 'Owner', 'is_owner' => true]);
+        $c = User::updateOrCreate(['phone' => '+255 700 000 002'], ['name' => 'Asha Cashier', 'password' => 'cashier-test-123', 'role' => 'Cashier']);
         $c->syncRoles(['Cashier']);
-        $t = User::updateOrCreate(['phone' => '+255 700 000 003'], ['name' => 'Musa (test technician)', 'password' => 'tech-test-123', 'role' => 'Technician']);
+        $t = User::updateOrCreate(['phone' => '+255 700 000 003'], ['name' => 'Musa Technician', 'password' => 'tech-test-123', 'role' => 'Technician']);
         $t->syncRoles(['Technician']);
     }
 }
