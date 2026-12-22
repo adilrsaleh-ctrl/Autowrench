@@ -29,7 +29,7 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login(Login::class)
             ->passwordReset()
-            ->profile(isSimple: false)
+            ->profile(\App\Filament\Pages\Auth\EditProfile::class, isSimple: false)
             ->brandName('AutoWrench')
             ->brandLogo(fn () => view('filament.brand'))
             ->darkModeBrandLogo(fn () => view('filament.brand'))
@@ -49,6 +49,12 @@ class AdminPanelProvider extends PanelProvider
             ->spa()
             ->sidebarCollapsibleOnDesktop()
             ->maxContentWidth('full')
+            ->defaultAvatarProvider(\App\Filament\InitialsAvatar::class)
+            ->renderHook(\Filament\View\PanelsRenderHook::RESOURCE_PAGES_LIST_RECORDS_TABLE_AFTER, fn () => static::reportBar())
+            ->renderHook(\Filament\View\PanelsRenderHook::RESOURCE_RELATION_MANAGER_AFTER, fn () => static::reportBar())
+            ->renderHook(\Filament\View\PanelsRenderHook::BODY_END, fn () => new \Illuminate\Support\HtmlString(
+                // phones and tablets: start with the menu closed, and close it after a menu item is pressed
+                "<script>(function(){function c(){if(window.innerWidth<1024&&window.Alpine&&Alpine.store('sidebar'))Alpine.store('sidebar').close()}document.addEventListener('alpine:initialized',c);document.addEventListener('livewire:navigated',c)})()</script>"))
             ->databaseNotifications()
             ->databaseNotificationsPolling('60s')
             ->navigationGroups([
@@ -76,5 +82,14 @@ class AdminPanelProvider extends PanelProvider
             ->authMiddleware([
                 Authenticate::class,
             ]);
+    }
+
+    /** The "Report of this list" bar under every list whose page can export it. */
+    protected static function reportBar(): ?\Illuminate\Contracts\View\View
+    {
+        $lw = \Livewire\Livewire::current();
+
+        return $lw && method_exists($lw, 'canExportReport') && $lw->canExportReport()
+            ? view('filament.report-bar') : null;
     }
 }

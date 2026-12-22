@@ -7,7 +7,7 @@
         </div>
     </div>
     <div class="aw-rb-btns">
-        <x-filament::button color="gray" icon="heroicon-o-document-arrow-down" wire:click="mountTableAction('aw_pdf')">{{ __('PDF') }}</x-filament::button>
-        <x-filament::button icon="heroicon-o-table-cells" wire:click="mountTableAction('aw_excel')">{{ __('Excel') }}</x-filament::button>
+        <x-filament::button color="gray" icon="heroicon-o-document-arrow-down" wire:click="exportReport('pdf')" wire:loading.attr="disabled" wire:target="exportReport('pdf')">{{ __('PDF') }}</x-filament::button>
+        <x-filament::button icon="heroicon-o-table-cells" wire:click="exportReport('excel')" wire:loading.attr="disabled" wire:target="exportReport('excel')">{{ __('Excel') }}</x-filament::button>
     </div>
 </div>
