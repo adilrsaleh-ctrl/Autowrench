@@ -35,4 +35,12 @@ return [
         ],
     ],
 
+    // Customer SMS (sign-in codes). Driver "log" writes messages to storage/logs instead of sending.
+    'sms' => [
+        'driver' => env('SMS_DRIVER', 'log'),
+        'beem_key' => env('BEEM_API_KEY'),
+        'beem_secret' => env('BEEM_SECRET_KEY'),
+        'sender' => env('SMS_SENDER', 'AUTOWRENCH'),
+    ],
+
 ];

@@ -39,6 +39,15 @@ class CustomerResource extends Resource
             Forms\Components\Section::make(__('Customer'))->columns(2)->schema([
                 Forms\Components\TextInput::make('name')->label(__('Full name'))->required()->maxLength(120),
                 PhoneInput::make('phone', 'customers', __('A customer with this phone number is already registered.'))->required(),
+                Forms\Components\TextInput::make('phone_alt')->label(__('Alternative phone (optional)'))->tel()->prefix('+255')
+                    ->placeholder('7XX XXX XXX')->maxLength(20)
+                    ->formatStateUsing(fn (?string $state) => $state ? \App\Support\Phone::digits9($state) : null)
+                    ->dehydrateStateUsing(fn (?string $state) => $state ? \App\Support\Phone::normalize($state) : null)
+                    ->rule(fn () => function (string $attribute, $value, \Closure $fail) {
+                        if ($value && ! \App\Support\Phone::valid($value)) {
+                            $fail(__('Enter 9 digits, for example 712 345 678.'));
+                        }
+                    }),
                 Forms\Components\TextInput::make('email')->label(__('Email (optional)'))->email()->maxLength(160),
                 Forms\Components\Select::make('locale')->label(__('Message language'))->options(['sw' => 'Kiswahili', 'en' => 'English'])->default('sw')->required(),
                 Forms\Components\Textarea::make('notes')->label(__('Notes'))->rows(2)->columnSpanFull(),

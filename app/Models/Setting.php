@@ -30,6 +30,8 @@ class Setting extends Model
         'slow_stock_days' => 60,
         'dead_stock_days' => 120,
         'portal_url' => 'https://autowrench.co.tz',
+        'service_months' => 3,
+        'service_km_choices' => [4000, 5000, 10000, 15000],
     ];
 
     public static function get(string $key, mixed $default = null): mixed

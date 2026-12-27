@@ -38,6 +38,7 @@ class Settings extends Page implements HasForms
         foreach (array_keys(Setting::DEFAULTS) as $k) {
             $vals[$k] = Setting::get($k);
         }
+        $vals['service_km_choices'] = array_map('strval', \App\Services\ServiceHistory::kmChoices());
         $vals['bays'] = Bay::orderBy('sort')->get(['id', 'name', 'active'])->toArray();
         $this->form->fill($vals);
     }
@@ -73,12 +74,22 @@ class Settings extends Page implements HasForms
                 Forms\Components\TextInput::make('slow_stock_days')->label(__('Slow stock after (days without a sale)'))->numeric()->minValue(7),
                 Forms\Components\TextInput::make('dead_stock_days')->label(__('Dead stock after (days without a sale)'))->numeric()->minValue(14),
             ]),
+            Forms\Components\Section::make(__('Servicing'))->columns(['default' => 1, 'md' => 2])
+                ->description(__('Next service is due at the km staff choose on the job card, or after these months, whichever comes first.'))->schema([
+                Forms\Components\TextInput::make('service_months')->label(__('Next service after (months)'))->numeric()->integer()->minValue(1)->maxValue(24)->required(),
+                Forms\Components\TagsInput::make('service_km_choices')->label(__('Quick km choices on the job card'))
+                    ->placeholder(__('Type a number and press Enter'))->splitKeys([',', ' '])
+                    ->nestedRecursiveRules(['integer', 'min:1', 'max:100000']),
+            ]),
         ]);
     }
 
     public function save(): void
     {
         $data = $this->form->getState();
+        $data['service_months'] = (int) $data['service_months'];
+        $data['service_km_choices'] = collect($data['service_km_choices'] ?? [])->map(fn ($v) => (int) preg_replace('/\D/', '', (string) $v))
+            ->filter(fn ($v) => $v > 0)->unique()->sort()->values()->all();
         DB::transaction(function () use ($data) {
             foreach (array_keys(Setting::DEFAULTS) as $k) {
                 if (array_key_exists($k, $data)) {
