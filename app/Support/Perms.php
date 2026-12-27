@@ -28,6 +28,8 @@ final class Perms
         'Workshop' => [
             'services.view' => 'See services and labour prices',
             'services.edit' => 'Change services and labour prices',
+            'jobs.view' => 'See job cards',
+            'jobs.edit' => 'Open, change and close job cards',
         ],
         'Owner tools' => [
             'staff.manage' => 'Manage staff logins and permissions',
@@ -36,11 +38,11 @@ final class Perms
     ];
 
     public const ROLES = [
-        'Manager' => ['dashboard.view', 'reports.export', 'customers.view', 'customers.edit', 'parts.view', 'parts.edit', 'stock.view', 'stock.edit', 'cost.view', 'cars.edit', 'suppliers.view', 'suppliers.edit', 'services.view', 'services.edit'],
-        'Cashier' => ['dashboard.view', 'customers.view', 'customers.edit', 'parts.view', 'stock.view', 'services.view'],
+        'Manager' => ['dashboard.view', 'reports.export', 'customers.view', 'customers.edit', 'parts.view', 'parts.edit', 'stock.view', 'stock.edit', 'cost.view', 'cars.edit', 'suppliers.view', 'suppliers.edit', 'services.view', 'services.edit', 'jobs.view', 'jobs.edit'],
+        'Cashier' => ['dashboard.view', 'customers.view', 'customers.edit', 'parts.view', 'stock.view', 'services.view', 'jobs.view'],
         'Storekeeper' => ['dashboard.view', 'parts.view', 'parts.edit', 'stock.view', 'stock.edit', 'cost.view', 'suppliers.view', 'suppliers.edit'],
         'Parts shop manager' => ['dashboard.view', 'customers.view', 'customers.edit', 'parts.view', 'parts.edit', 'stock.view', 'stock.edit', 'cost.view', 'suppliers.view', 'suppliers.edit'],
-        'Technician' => ['dashboard.view', 'customers.view', 'parts.view', 'services.view'],
+        'Technician' => ['dashboard.view', 'customers.view', 'parts.view', 'services.view', 'jobs.view', 'jobs.edit'],
     ];
 
     public static function all(): array

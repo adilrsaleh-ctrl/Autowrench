@@ -63,6 +63,13 @@ class CarPicker
                 Forms\Components\TextInput::make('vin')->label(__('Chassis number / VIN (optional)'))->maxLength(40),
                 Forms\Components\TextInput::make('colour')->label(__('Colour (optional)'))->maxLength(30),
             ]),
+            Forms\Components\Grid::make(['default' => 1, 'sm' => 3])->schema([
+                Forms\Components\TextInput::make('engine')->label(__('Engine size (optional)'))->maxLength(60)->placeholder('1.5 L'),
+                Forms\Components\Select::make('fuel')->label(__('Fuel (optional)'))
+                    ->options(['petrol' => __('Petrol'), 'diesel' => __('Diesel'), 'hybrid' => __('Hybrid'), 'electric' => __('Electric'), 'gas' => __('Gas (CNG/LPG)')]),
+                Forms\Components\Select::make('transmission')->label(__('Gearbox (optional)'))
+                    ->options(['manual' => __('Manual'), 'automatic' => __('Automatic')]),
+            ]),
         ];
     }
 

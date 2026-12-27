@@ -2,14 +2,15 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Model;
+use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Support\Str;
 
-class Customer extends Model
+/** Customers sign in to the portal with their phone and an SMS code (guard "customer"). */
+class Customer extends Authenticatable
 {
-    protected $fillable = ['code', 'name', 'phone', 'email', 'locale', 'notes', 'total_spent', 'created_by'];
+    protected $fillable = ['code', 'name', 'phone', 'phone_alt', 'email', 'locale', 'notes', 'total_spent', 'created_by'];
 
     protected static function booted(): void
     {
@@ -22,12 +23,24 @@ class Customer extends Model
             }
             $c->created_by ??= auth()->id();
         });
+        static::saving(function (Customer $c) {
+            $c->phone_alt = $c->phone_alt ? \App\Support\Phone::normalize($c->phone_alt) : null;
+        });
     }
 
     public function vehicles(): HasMany
     {
         return $this->hasMany(Vehicle::class);
     }
+
+    public function ownerships(): HasMany
+    {
+        return $this->hasMany(VehicleOwner::class);
+    }
+
+    /** No passwords and no "remember me" for customers. */
+    public function getAuthPassword(): string { return ''; }
+    public function getRememberTokenName(): string { return ''; }
 
     public function creator(): BelongsTo
     {
