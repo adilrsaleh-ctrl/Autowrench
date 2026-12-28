@@ -2,10 +2,27 @@
 
 use App\Http\Controllers\Portal\HistoryController;
 use App\Http\Controllers\Portal\LoginController;
+use App\Http\Controllers\AppController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
+// The AutoWrench app screens (public/app) and their server side
+Route::get('/', [AppController::class, 'page']);
+Route::prefix('api')->group(function () {
+    Route::get('boot', [AppController::class, 'boot']);
+    Route::get('sync', [AppController::class, 'sync']);
+    Route::post('login', [AppController::class, 'login']);
+    Route::post('logout', [AppController::class, 'logout']);
+    Route::post('owner-pin', [AppController::class, 'ownerPin']);
+    Route::post('check-pin', [AppController::class, 'checkPin']);
+    Route::post('put', [AppController::class, 'put'])->middleware('throttle:3000,1');
+    Route::post('del', [AppController::class, 'del'])->middleware('throttle:300,1');
+    Route::get('portal/{ref}', [AppController::class, 'portalHello'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
+    Route::post('portal-open', [AppController::class, 'portalOpen']);
+    Route::post('book', [AppController::class, 'book']);
+    Route::get('link/{token}', [AppController::class, 'link'])->where('token', '[A-Za-z0-9]{6,64}');
+    Route::post('fundi-join', [AppController::class, 'fundiJoin']);
+    Route::post('fundi-login', [AppController::class, 'fundiLogin']);
+    Route::post('fundi-logout', [AppController::class, 'fundiLogout']);
 });
 
 // Customer portal
