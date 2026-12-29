@@ -14,3 +14,6 @@ Schedule::command('aw:sms-run')->everyMinute()->withoutOverlapping(5);
 Schedule::command('aw:sms-reports')->everyTenMinutes()->withoutOverlapping(10);
 Schedule::command('aw:sms-reminders')->hourly()->withoutOverlapping(30);
 Schedule::command('aw:sms-balance')->dailyAt('05:00');
+
+// Daily backup at 01:00 Tanzania time (22:00 UTC), newest 30 kept
+Schedule::command('aw:backup')->dailyAt('22:00')->withoutOverlapping(60);
