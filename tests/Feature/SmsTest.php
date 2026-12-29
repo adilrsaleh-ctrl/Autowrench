@@ -86,6 +86,17 @@ class SmsTest extends TestCase
         $this->assertSame('18:00', $r->send_after->setTimezone(SmsOutbox::TZ)->format('H:i'));
     }
 
+    public function test_owner_wording_is_used_for_reminders(): void
+    {
+        Http::fake(['*' => $this->ok()]);
+        $this->travelTo(Carbon::parse('2027-01-05 09:00', SmsOutbox::TZ));
+        St::save('settings', ['id' => 'main', 'bizName' => 'AutoWrench', 'msg' => ['tpl' => ['reminder' => ['en' => 'Hi {name}, see you tomorrow {time} with {plate}', 'sw' => '']]]]);
+        St::save('customers', ['id' => 'c1', 'name' => 'Amina Juma', 'phone' => '+255 712 345 678', 'lang' => 'en']);
+        St::save('bookings', ['id' => 'b1', 'custId' => 'c1', 'date' => '2027-01-06', 'start' => 9, 'plate' => 'T 1 ABC', 'status' => 'Confirmed']);
+        SmsOutbox::reminders();
+        $this->assertSame('Hi Amina, see you tomorrow 09:00 with T 1 ABC', SmsMessage::where('ref_id', 'b1')->value('body'));
+    }
+
     public function test_delivery_report_and_low_credit_note(): void
     {
         Http::fake([

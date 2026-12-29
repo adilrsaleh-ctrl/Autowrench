@@ -153,6 +153,16 @@ final class SmsOutbox
         return $left;
     }
 
+    /** The owner's own wording for an event (Settings > Message wording), with blanks like {name} filled in; null = use the app's text. */
+    public static function tpl(string $event, string $lang, array $vars): ?string
+    {
+        $t = trim((string) (((St::get('settings', 'main') ?? [])['msg']['tpl'][$event][$lang]) ?? ''));
+        if ($t === '') {
+            return null;
+        }
+        return preg_replace_callback('/\{(\w+)\}/', fn ($m) => (string) ($vars[$m[1]] ?? ''), $t);
+    }
+
     /** Booking reminders (the day before) and service reminders (some days before due). Called every hour. */
     public static function reminders(): int
     {
@@ -177,8 +187,8 @@ final class SmsOutbox
             $h = (float) ($b['start'] ?? 0);
             $time = sprintf('%02d:%02d', (int) $h, (int) round(($h - (int) $h) * 60));
             $sw = (($c['lang'] ?? 'sw') === 'sw');
-            $text = $sw ? "Habari $first, tunakukumbusha miadi yako $biz kesho saa $time, gari " . ($b['plate'] ?? '') . '. Karibu!'
-                : "Hello $first, a reminder of your booking at $biz tomorrow at $time, car " . ($b['plate'] ?? '') . '. See you!';
+            $text = self::tpl('reminder', $sw ? 'sw' : 'en', ['name' => $first, 'biz' => $biz, 'time' => $time, 'plate' => $b['plate'] ?? '']) ?? ($sw ? "Habari $first, tunakukumbusha miadi yako $biz kesho saa $time, gari " . ($b['plate'] ?? '') . '. Karibu!'
+                : "Hello $first, a reminder of your booking at $biz tomorrow at $time, car " . ($b['plate'] ?? '') . '. See you!');
             $at = $now->copy()->setTime($s['bookingHour'], 0);
             self::queue($phone, $text, ['customer_id' => $c['id'] ?? null, 'name' => $b['name'] ?? ($c['name'] ?? null), 'event' => 'reminder', 'ref_id' => $b['id'], 'send_after' => $at->isPast() ? null : $at->setTimezone(config('app.timezone')), 'quiet' => true, 'by' => 'auto']);
             $n++;
@@ -209,8 +219,8 @@ final class SmsOutbox
             $km = ! empty($j['nextKm']) ? number_format((int) $j['nextKm']) . ' km' : '';
             $sw = (($c['lang'] ?? 'sw') === 'sw');
             $book = rtrim(config('app.url'), '/') . '/book';
-            $text = $sw ? "Habari $first, gari lako " . ($j['plate'] ?? '') . " linahitaji service tarehe $date" . ($km ? " au likifika $km" : '') . ". Weka miadi: $book - $biz"
-                : "Hello $first, your car " . ($j['plate'] ?? '') . " is due for a service on $date" . ($km ? " or at $km" : '') . ". Book here: $book - $biz";
+            $text = self::tpl('service_due', $sw ? 'sw' : 'en', ['name' => $first, 'biz' => $biz, 'plate' => $j['plate'] ?? '', 'date' => $date, 'km' => $km, 'site' => rtrim(config('app.url'), '/')]) ?? ($sw ? "Habari $first, gari lako " . ($j['plate'] ?? '') . " linahitaji service tarehe $date" . ($km ? " au likifika $km" : '') . ". Weka miadi: $book - $biz"
+                : "Hello $first, your car " . ($j['plate'] ?? '') . " is due for a service on $date" . ($km ? " or at $km" : '') . ". Book here: $book - $biz");
             self::queue($c['phone'], $text, ['customer_id' => $c['id'], 'name' => $c['name'], 'event' => 'service_due', 'ref_id' => $j['id'], 'quiet' => true, 'send_after' => $now->copy()->setTime(10, 0)->isPast() ? null : $now->copy()->setTime(10, 0)->setTimezone(config('app.timezone')), 'by' => 'auto']);
             $n++;
         }

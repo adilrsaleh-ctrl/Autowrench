@@ -30,7 +30,26 @@
   const linkBy = (t) => AW.all('links').find((l) => l.token === t);
 
   /* ---------- message texts ---------- */
+  /* the owner's own wording (Settings > Message wording); blanks like {name} are filled in */
+  AW.MSG_TPL_EVENTS = [['welcome', 'New customer registered'], ['booking', 'Booking confirmed'], ['inspection', 'Inspection done'], ['ready', 'Car ready'], ['reminder', 'Booking reminder (day before)'], ['service_due', 'Service reminder']];
+  AW.MSG_BLANKS = { welcome: ['name', 'biz', 'site'], booking: ['name', 'biz', 'date', 'time', 'plate', 'services'], inspection: ['name', 'biz', 'plate', 'items', 'link', 'days'], ready: ['name', 'biz', 'plate', 'total', 'due', 'link', 'days'], reminder: ['name', 'biz', 'time', 'plate'], service_due: ['name', 'biz', 'plate', 'date', 'km', 'site'] };
+  const tplOf = (ev, lang) => { const t = ((AW.set().msg || {}).tpl || {})[ev] || {}; return String(t[lang] || '').trim(); };
+  const fillTpl = (t, v) => t.replace(/\{(\w+)\}/g, (all, k) => (v[k] !== undefined && v[k] !== null ? String(v[k]) : ''));
+  const varsOf = (m) => {
+    const st = AW.set(); const c = m.custId ? AW.get('customers', m.custId) : null;
+    const lk = m.linkId ? AW.get('links', m.linkId) : null;
+    const v = { name: first(m.name || (c && c.name)), biz: st.bizName || 'AutoWrench', site: AW.siteBase ? AW.siteBase() : '', link: lk ? AW.linkUrl(lk) : '', days: (lk && lk.days) || AW.msgSet().linkDays };
+    if (m.event === 'booking') { const b = AW.get('bookings', m.refId) || {}; Object.assign(v, { date: AW.fmtDate(b.date), time: AW.hhmm(b.start || 0), plate: b.plate || '', services: (b.svcIds || []).map(AW.service).filter(Boolean).map((x) => x.name).join(', ') }); }
+    if (m.event === 'inspection' || m.event === 'ready') {
+      const j = AW.get('jobs', m.refId) || {}; v.plate = j.plate || '';
+      if (m.event === 'inspection') v.items = Object.values((j.inspection || {}).items || {}).filter((x) => x !== 'OK').length;
+      if (m.event === 'ready') { const inv = j.invoiceId && AW.get('invoices', j.invoiceId); v.total = inv ? tzs(inv.total) : ''; v.due = inv ? tzs(Math.max(0, AW.invDue(inv))) : ''; }
+    }
+    return v;
+  };
+  AW.fillTpl = fillTpl;
   AW.msgText = (m) => {
+    { const t = tplOf(m.event, m.lang || 'sw'); if (t) return fillTpl(t, varsOf(m)); }
     const st = AW.set(), lang = m.lang || 'sw', sw = lang === 'sw';
     const c = m.custId ? AW.get('customers', m.custId) : null;
     const nm = first(m.name || (c && c.name)); const biz = st.bizName || 'AutoWrench';
@@ -289,11 +308,19 @@
     <div class="tw"><table class="t"><thead><tr><th>When</th><th>What it sends</th><th>SMS</th><th>WhatsApp</th></tr></thead><tbody>${EVENTS.map(([k, t, d]) => `<tr><td><b>${esc(t)}</b></td><td class="tiny muted">${esc(d)}</td>${['SMS', 'WhatsApp'].map((ch) => `<td><input type="checkbox" name="msgch_${k}_${ch}" ${ms.ch[k].includes(ch) ? 'checked' : ''} aria-label="${esc(t)} by ${ch}"></td>`).join('')}</tr>`).join('')}</tbody></table></div>
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px">${AW.field('No reminder SMS from (hour)', 'msgQf', ms.quietFrom, 'type="number" min="0" max="23"')}${AW.field('until (hour)', 'msgQt', ms.quietTo, 'type="number" min="0" max="23"')}${AW.field('Booking reminder, day before at (hour)', 'msgBh', ms.bookingHour, 'type="number" min="7" max="21"')}${AW.field('Service reminder, days before due', 'msgSd', ms.serviceDays, 'type="number" min="1" max="30"')}${AW.field('Warn me when SMS credit is below', 'msgLow', ms.lowCredit, 'type="number" min="0"')}</div>
     <p class="tiny muted" style="margin-bottom:0">Each customer gets messages in their own language (English or Swahili), set on the customer. The bill and the service report are separate files.</p></div>`; };
+  const cards1 = AW.settingsExtraCards;
+  AW.settingsExtraCards = (st) => { const tpl = ((st.msg || {}).tpl) || {}; return cards1(st) + `<div class="card" style="grid-column:1/-1"><h2 style="margin:0 0 4px">Message wording</h2>
+    <p class="tiny muted" style="margin:0 0 12px">Write your own text for each message, in English and Swahili. Leave a box empty to use the app's text. Words in curly brackets, like {name}, are filled in by the app.</p>
+    ${AW.MSG_TPL_EVENTS.map(([k, t]) => `<details style="border-top:1px solid var(--line,#EDE6D3);padding:10px 0"><summary style="cursor:pointer;font-weight:600">${esc(t)}${(tpl[k] || {}).en || (tpl[k] || {}).sw ? ' <span class="tiny" style="color:#A67C0E">· your own text</span>' : ''}</summary>
+      <div class="tiny muted" style="margin:8px 0">You can use: ${AW.MSG_BLANKS[k].map((b) => `<code>{${b}}</code>`).join(' ')}</div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px">${[['en', 'English'], ['sw', 'Swahili']].map(([l, ln]) => `<label class="field"><span>${ln}</span><textarea class="in" rows="3" name="tpl_${k}_${l}" data-tplbox maxlength="600" placeholder="Empty: the app's own text is used">${esc((tpl[k] || {})[l] || '')}</textarea><span data-tplsize>${AW.smsSizeTag((tpl[k] || {})[l] || '')}</span></label>`).join('')}</div></details>`).join('')}</div>`; };
+  document.addEventListener('input', (e) => { const t = e.target; if (t && t.matches && t.matches('[data-tplbox]')) { const tag = t.parentElement.querySelector('[data-tplsize]'); if (tag) tag.innerHTML = AW.smsSizeTag(t.value); } });
   AW.collectExtra = (o, st) => {
     collect0(o, st);
     if (o.msgSender === undefined) return;
+    const tpl = {}; AW.MSG_TPL_EVENTS.forEach(([k]) => { const en = String(o[`tpl_${k}_en`] || '').trim().slice(0, 600), sw = String(o[`tpl_${k}_sw`] || '').trim().slice(0, 600); if (en || sw) tpl[k] = { en, sw }; });
     const ch = {}; EVENTS.forEach(([k]) => { ch[k] = ['SMS', 'WhatsApp'].filter((c) => o[`msgch_${k}_${c}`]); });
     const cl = (v, lo, hi, d) => Math.min(hi, Math.max(lo, nOr(v, d)));
-    st.msg = { sender: String(o.msgSender || '').replace(/[^A-Za-z0-9 ]/g, '').trim().slice(0, 11) || DEF.sender, linkDays: Math.min(365, Math.max(1, Number(o.msgDays) || DEF.linkDays)), ch, quietFrom: cl(o.msgQf, 0, 23, 21), quietTo: cl(o.msgQt, 0, 23, 7), bookingHour: cl(o.msgBh, 7, 21, 18), serviceDays: cl(o.msgSd, 1, 30, 7), lowCredit: cl(o.msgLow, 0, 100000, 100) };
+    st.msg = { sender: String(o.msgSender || '').replace(/[^A-Za-z0-9 ]/g, '').trim().slice(0, 11) || DEF.sender, linkDays: Math.min(365, Math.max(1, Number(o.msgDays) || DEF.linkDays)), ch, quietFrom: cl(o.msgQf, 0, 23, 21), quietTo: cl(o.msgQt, 0, 23, 7), bookingHour: cl(o.msgBh, 7, 21, 18), serviceDays: cl(o.msgSd, 1, 30, 7), lowCredit: cl(o.msgLow, 0, 100000, 100), tpl };
   };
 })();
