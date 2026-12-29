@@ -50,7 +50,7 @@ Route::prefix('api')->group(function () {
 });
 
 // Older customer page with SMS-code sign-in (service history), kept at /my
-Route::prefix('my')->name('portal.')->middleware(\App\Http\Middleware\PortalLocale::class)->group(function () {
+Route::prefix('my')->name('portal.')->middleware([\App\Http\Middleware\BackofficeOff::class, \App\Http\Middleware\PortalLocale::class])->group(function () {
     Route::middleware('guest:customer')->group(function () {
         Route::get('login', [LoginController::class, 'show'])->name('login');
         Route::post('login', [LoginController::class, 'sendCode'])->name('send');

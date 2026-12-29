@@ -65,6 +65,9 @@ return [
     |
     */
 
+    // the old Filament screens at /backoffice (off; the staff app is at /admin)
+    'backoffice' => (bool) env('BACKOFFICE', false),
+
     'timezone' => env('APP_TIMEZONE', 'UTC'),
 
     /*
