@@ -44,6 +44,9 @@ Route::prefix('api')->group(function () {
     Route::post('fundi-join', [AppController::class, 'fundiJoin']);
     Route::post('fundi-login', [AppController::class, 'fundiLogin']);
     Route::post('fundi-logout', [AppController::class, 'fundiLogout']);
+    Route::post('sms/send', [AppController::class, 'smsSend'])->middleware('throttle:120,1');
+    Route::get('sms/log', [AppController::class, 'smsLog']);
+    Route::post('sms/cancel', [AppController::class, 'smsCancel']);
 });
 
 // Older customer page with SMS-code sign-in (service history), kept at /my

@@ -35,12 +35,21 @@ return [
         ],
     ],
 
-    // Customer SMS (sign-in codes). Driver "log" writes messages to storage/logs instead of sending.
+    // Customer SMS. Driver "log" writes messages to storage/logs instead of sending; "nextsms" sends through NextSMS.
     'sms' => [
         'driver' => env('SMS_DRIVER', 'log'),
+        'nextsms_url' => env('NEXTSMS_URL', 'https://messaging-service.co.tz'),
+        'nextsms_username' => env('NEXTSMS_USERNAME'),
+        'nextsms_password' => env('NEXTSMS_PASSWORD'),
+        'nextsms_token' => env('NEXTSMS_TOKEN'),
+        // true: NextSMS's free test address (nothing is sent, no credit used)
+        'nextsms_test' => (bool) env('NEXTSMS_TEST', false),
+        'nextsms_send_path' => env('NEXTSMS_SEND_PATH', '/api/sms/v1/text/single'),
+        'nextsms_reports_path' => env('NEXTSMS_REPORTS_PATH', '/api/sms/v1/reports'),
+        'nextsms_balance_path' => env('NEXTSMS_BALANCE_PATH', '/api/sms/v1/balance'),
         'beem_key' => env('BEEM_API_KEY'),
         'beem_secret' => env('BEEM_SECRET_KEY'),
-        'sender' => env('SMS_SENDER', 'AUTOWRENCH'),
+        'sender' => env('NEXTSMS_SENDER', env('SMS_SENDER', 'AUTOWRENCH')),
     ],
 
 ];

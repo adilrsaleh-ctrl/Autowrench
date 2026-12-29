@@ -82,7 +82,7 @@
   };
   const fill = (data, replace) => { if (replace) Object.keys(S).forEach((c) => (S[c] = {})); Object.keys(data || {}).forEach((c) => { if (!S[c]) S[c] = {}; Object.values(data[c] || {}).forEach((d) => { S[c][d.id] = d; }); }); };
   let appV = 0; const newVersion = (v) => { if (!v) return; if (!appV) appV = v; else if (v !== appV) { const a = document.activeElement; if (!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.value)) location.reload(); } };
-  const srvBoot = (j) => { newVersion(j.v); srvSince = j.now || Date.now(); fill(j.data, true); AW.srv.me = j.me; AW.srv.cust = j.cust; AW.srv.fundi = j.fundi; changed(); };
+  const srvBoot = (j) => { newVersion(j.v); srvSince = j.now || Date.now(); fill(j.data, true); AW.srv.me = j.me; AW.srv.cust = j.cust; AW.srv.fundi = j.fundi; AW.srv.sms = j.sms || null; changed(); };
   const poll = async () => {
     clearTimeout(srvTimer);
     try {
@@ -105,6 +105,9 @@
     hello: (ref) => call('GET', 'portal/' + encodeURIComponent(ref)),
     portalOpen: async (ref, last4) => { const j = await call('POST', 'portal-open', { ref, last4 }); if (j._status === 200) { fill(j.data); AW.srv.cust = Object.keys(j.data.customers || {})[0]; changed(); } return j; },
     book: async (o) => { const j = await call('POST', 'book', o); if (j._status === 200 && j.booking) { S.bookings[j.booking.id] = j.booking; changed(); } return j; },
+    smsSend: (o) => call('POST', 'sms/send', o),
+    smsLog: (q) => call('GET', 'sms/log' + (q ? '?' + new URLSearchParams(q).toString() : '')),
+    smsCancel: (id) => call('POST', 'sms/cancel', { id }),
     link: async (token) => { const j = await call('GET', 'link/' + encodeURIComponent(token)); if (j.ok) { fill(j.data); changed(); } return j; },
     fundiJoin: (o) => call('POST', 'fundi-join', o),
     fundiLogin: async (phone, pin) => { const j = await call('POST', 'fundi-login', { phone, pin }); if (j._status === 200) { fill(j.data); AW.srv.fundi = j.id; changed(); } return j; },

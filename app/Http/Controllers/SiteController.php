@@ -92,7 +92,7 @@ class SiteController extends Controller
         $res = response()->view('site.' . $name, array_merge([
             'lang' => $lang, 'biz' => $biz, 'page' => $name, 'I' => \App\Support\SiteIcons::I, 't' => fn (string $en, array $v = []) => \App\Support\SiteText::t($lang, $en, $v),
             'cust' => $r->session()->get('aw_cust') ? St::get('customers', $r->session()->get('aw_cust')) : null,
-            'smsOn' => config('services.sms.driver') === 'beem',
+            'smsOn' => Sms::on(),
         ], $more));
         return $res->header('X-Frame-Options', 'SAMEORIGIN')->header('Referrer-Policy', 'same-origin');
     }
@@ -243,7 +243,7 @@ class SiteController extends Controller
         if ($r->session()->get('aw_cust')) {
             return redirect('/account');
         }
-        if (config('services.sms.driver') === 'beem') {
+        if (Sms::on()) {
             return redirect('/login');
         }
         return app(AppController::class)->page($r, '#/portal/' . $ref);

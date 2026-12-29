@@ -112,8 +112,82 @@ class AppController extends Controller
             'me' => $me ? ['id' => $me['id'], 'owner' => (bool) $me['owner']] : null,
             'cust' => $r->session()->get('aw_cust'),
             'fundi' => $r->session()->get('aw_fundi'),
+            'sms' => $me ? ['on' => \App\Support\Sms::on(), 'test' => (bool) config('services.sms.nextsms_test'), 'credit' => cache('sms-balance')] : null,
             'data' => $this->snapshotFor($r),
         ]);
+    }
+
+    /* ---------------- real SMS (NextSMS) ---------------- */
+
+    private function canSend(Request $r): bool
+    {
+        $me = $this->me($r);
+        if (!$me) {
+            return false;
+        }
+        if ($me['owner']) {
+            return true;
+        }
+        $s = St::get('staff', $me['id']) ?? [];
+        return in_array('portal_send', $s['_perms'] ?? [], true);
+    }
+
+    private function smsRow(\App\Models\SmsMessage $m): array
+    {
+        return ['id' => $m->id, 'phone' => $m->phone, 'custId' => $m->customer_id, 'name' => $m->name, 'event' => $m->event, 'refId' => $m->ref_id,
+            'text' => $m->body, 'parts' => $m->parts, 'unicode' => $m->unicode, 'status' => $m->status, 'error' => $m->error,
+            'at' => $m->created_at?->getTimestampMs(), 'sendAt' => $m->send_after?->getTimestampMs(), 'sentAt' => $m->sent_at?->getTimestampMs(),
+            'deliveredAt' => $m->delivered_at?->getTimestampMs(), 'by' => $m->created_by];
+    }
+
+    public function smsSend(Request $r): JsonResponse
+    {
+        if (!$this->canSend($r)) {
+            return $this->deny('You are not allowed to send customer messages');
+        }
+        if (!\App\Support\Sms::on()) {
+            return $this->deny('SMS sending is not switched on yet', 409);
+        }
+        $d = $r->validate(['phone' => 'required|string|max:20', 'text' => 'required|string|max:918', 'custId' => 'nullable|string|max:40',
+            'name' => 'nullable|string|max:120', 'event' => 'nullable|string|max:30', 'refId' => 'nullable|string|max:60', 'sendAt' => 'nullable|integer']);
+        if (strlen(\App\Support\Phone::digits9($d['phone'])) !== 9) {
+            return $this->deny('That phone number is not complete', 422);
+        }
+        $me = $this->me($r);
+        $at = !empty($d['sendAt']) ? \Carbon\Carbon::createFromTimestampMs($d['sendAt']) : null;
+        $m = \App\Support\SmsOutbox::queue($d['phone'], $d['text'], ['customer_id' => $d['custId'] ?? null, 'name' => $d['name'] ?? null,
+            'event' => $d['event'] ?? 'manual', 'ref_id' => $d['refId'] ?? null, 'send_after' => $at, 'by' => $me['id']]);
+        return response()->json(['ok' => true, 'sms' => $this->smsRow($m)]);
+    }
+
+    public function smsLog(Request $r): JsonResponse
+    {
+        if (!$this->canSend($r)) {
+            return $this->deny();
+        }
+        $q = \App\Models\SmsMessage::query()->orderByDesc('id');
+        if ($c = $r->query('custId')) {
+            $q->where('customer_id', $c);
+        }
+        if ($ref = $r->query('refId')) {
+            $q->where('ref_id', $ref);
+        }
+        $rows = $q->limit(min(500, (int) $r->query('limit', 200)))->get()->map(fn ($m) => $this->smsRow($m));
+        $month = \App\Models\SmsMessage::whereIn('status', ['sent', 'delivered'])->where('sent_at', '>=', now()->startOfMonth())->sum('parts');
+        return response()->json(['rows' => $rows, 'month' => (int) $month, 'credit' => cache('sms-balance'), 'on' => \App\Support\Sms::on()]);
+    }
+
+    public function smsCancel(Request $r): JsonResponse
+    {
+        if (!$this->canSend($r)) {
+            return $this->deny();
+        }
+        $m = \App\Models\SmsMessage::find((int) $r->input('id'));
+        if (!$m || !in_array($m->status, ['scheduled', 'queued'], true)) {
+            return $this->deny('This SMS can no longer be stopped', 409);
+        }
+        $m->update(['status' => 'cancelled']);
+        return response()->json(['ok' => true, 'sms' => $this->smsRow($m)]);
     }
 
     public function sync(Request $r): JsonResponse
