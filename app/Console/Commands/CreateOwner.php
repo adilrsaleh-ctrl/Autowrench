@@ -40,7 +40,7 @@ class CreateOwner extends Command
         $user->active = true;
         $user->save();
 
-        $this->info("Owner login ready. Log in at " . url('/admin') . " with {$phone}.");
+        $this->info("Owner login ready. Open " . url('/admin') . ", press Forgot your PIN, and use {$phone} with this password.");
 
         return self::SUCCESS;
     }

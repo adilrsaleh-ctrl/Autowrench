@@ -12,7 +12,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->redirectGuestsTo(fn ($request) => $request->is('my', 'my/*') ? route('portal.login') : route('filament.admin.auth.login'));
-        $middleware->redirectUsersTo(fn ($request) => $request->is('my', 'my/*') ? route('portal.vehicles') : '/admin');
+        $middleware->redirectUsersTo(fn ($request) => $request->is('my', 'my/*') ? route('portal.vehicles') : '/backoffice');
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //

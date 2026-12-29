@@ -3,12 +3,27 @@
 use App\Http\Controllers\Portal\HistoryController;
 use App\Http\Controllers\Portal\LoginController;
 use App\Http\Controllers\AppController;
+use App\Http\Controllers\SiteController;
 use Illuminate\Support\Facades\Route;
 
 // The AutoWrench app screens (public/app) and their server side
-Route::get('/', [AppController::class, 'page']);
-// addresses in messages sent to customers and fundis open the same app on the right screen
-Route::get('portal/{ref}', [AppController::class, 'page'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
+// The public website for customers
+Route::get('/', [SiteController::class, 'home']);
+Route::get('services', [SiteController::class, 'services_']);
+Route::get('parts', [SiteController::class, 'parts']);
+Route::get('contact', [SiteController::class, 'contact']);
+Route::get('sitemap.xml', [SiteController::class, 'sitemap']);
+Route::get('robots.txt', [SiteController::class, 'robots']);
+Route::get('login', [SiteController::class, 'login']);
+Route::post('login', [SiteController::class, 'sendCode']);
+Route::get('login/code', [SiteController::class, 'showCode']);
+Route::post('login/code', [SiteController::class, 'verify'])->middleware('throttle:10,1');
+Route::post('logout', [SiteController::class, 'logout']);
+Route::get('account', [SiteController::class, 'account']);
+// The staff app (owner and staff only)
+Route::get('admin', [AppController::class, 'page']);
+// addresses in messages sent to customers and fundis open the right screen
+Route::get('portal/{ref}', [SiteController::class, 'portalLink'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
 Route::get('r/{token}', [AppController::class, 'page'])->where('token', '[A-Za-z0-9]{6,64}');
 Route::get('book', [AppController::class, 'page']);
 Route::get('fundi', [AppController::class, 'page']);

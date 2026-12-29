@@ -14,7 +14,7 @@
     'Requested': 'Imeombwa', 'Confirmed': 'Imethibitishwa', 'Remove': 'Ondoa', 'Popular': 'Maarufu', 'Hello': 'Habari', 'Notes from the workshop': 'Maelezo kutoka karakana', 'Photos': 'Picha', 'Pay with M-Pesa': 'Lipa kwa M-Pesa', 'Nothing yet': 'Bado hakuna',
     'Ask us': 'Tuulize', 'parts': 'vipuri', 'for your car': 'kwa gari lako', 'Part numbers': 'Namba za vipuri', 'Nothing found': 'Hakuna kilichopatikana', 'We will find it and call you.': 'Tutakitafuta na kukupigia.', 'Choose your car to see the part number': 'Chagua gari lako kuona namba ya kipuri',
     'Choose your car above to see the exact part numbers and prices.': 'Chagua gari lako juu kuona namba kamili za vipuri na bei.', 'We are still adding part numbers for this car. Pick any part and press Ask us, and we will find it for you.': 'Bado tunaongeza namba za vipuri vya gari hili. Chagua kipuri chochote ubonyeze Tuulize, tutakutafutia.',
-    'Enter the last 4 digits of your phone number': 'Andika tarakimu 4 za mwisho za namba yako ya simu', 'Last 4 digits': 'Tarakimu 4 za mwisho', 'Open my portal': 'Fungua portal yangu', 'Those digits do not match. Try again.': 'Tarakimu hizo hazilingani. Jaribu tena.',
+    'Enter the last 4 digits of your phone number': 'Andika tarakimu 4 za mwisho za namba yako ya simu', 'Last 4 digits': 'Tarakimu 4 za mwisho', 'Open my portal': 'Fungua portal yangu', 'Website': 'Tovuti', 'Sign out': 'Toka', 'Those digits do not match. Try again.': 'Tarakimu hizo hazilingani. Jaribu tena.',
     'Too many tries. Wait 10 minutes and try again.': 'Umejaribu mara nyingi. Subiri dakika 10 ujaribu tena.', 'This keeps your car and bills private.': 'Hii inalinda taarifa za gari na bili zako.'
   };
   const ui = () => (AW.ui.portal = AW.ui.portal || { lang: 'en', tab: null, cat: 'All', q: '', pq: '', pg: '', svcId: '', svc: [], parts: [], step: 'basket', date: AW.today(), start: null, car: {}, carIdx: 0, mine: [] });
@@ -225,7 +225,7 @@
     if (s.tab === 'bills') body = billsView(r);
     if (s.tab === 'hist' && AW.svcHistoryView) body = AW.svcHistoryView(c, s, T);
     if (s.tab === 'mine') body = myBookings();
-    return `<div class="pt"><div class="pt-in fade">${AW.me ? `<a class="pt-cta dk pt-sm" style="display:inline-flex;margin-bottom:14px" href="${AW.srv ? '#/customers' : '#/customerside'}">${icon('back', 14)} Back to AutoWrench (staff view)</a>` : ''}<div class="pt-top"><img src="logo.png" alt=""><div class="pt-brand">AUTOWRENCH<span>${c ? esc(c.name) : 'Service and spare parts'}</span></div><div class="pt-lang"><button class="${s.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button><button class="${s.lang === 'sw' ? 'on' : ''}" data-lang="sw">SW</button></div></div>${body}</div>
+    return `<div class="pt"><div class="pt-in fade">${AW.me ? `<a class="pt-cta dk pt-sm" style="display:inline-flex;margin-bottom:14px" href="${AW.srv ? '#/customers' : '#/customerside'}">${icon('back', 14)} Back to AutoWrench (staff view)</a>` : ''}${AW.srv && !AW.me ? `<div style="display:flex;justify-content:space-between;gap:10px;margin-bottom:12px"><a class="pt-cta dk pt-sm" style="display:inline-flex" href="/">${icon('back', 14)} ${T('Website')}</a>${c && AW.srv.cust === c.id ? `<button class="pt-cta dk pt-sm" data-ptout>${T('Sign out')}</button>` : ''}</div>` : ''}<div class="pt-top"><img src="logo.png" alt=""><div class="pt-brand">AUTOWRENCH<span>${c ? esc(c.name) : 'Service and spare parts'}</span></div><div class="pt-lang"><button class="${s.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button><button class="${s.lang === 'sw' ? 'on' : ''}" data-lang="sw">SW</button></div></div>${body}</div>
       <nav class="pt-nav">${tabs.map(([k, t, ic]) => `<button class="${s.tab === k ? 'on' : ''}" data-tab="${k}" aria-label="${T(t)}">${icon(ic, 19)}${s.tab === k ? `<span>${T(t)}</span>` : ''}${k === 'basket' && n ? `<i>${n}</i>` : ''}</button>`).join('')}</nav></div>`;
   };
   /* portal check: last 4 digits of the customer's phone before the portal opens */
@@ -254,7 +254,8 @@
   };
   AW.portalBind = (root, r) => {
     const s = ui(), c = custOf(r); const rr = () => { AW.render(); };
-    if (r.key === 'portal' && c && !(s.ok || {})[c.id]) return gateBind(root, c);
+    if (r.key === 'portal' && c && (AW.srv ? (c._stub || (!AW.me && AW.srv.cust !== c.id)) : !(s.ok || {})[c.id])) return gateBind(root, c);
+    const out = root.querySelector('[data-ptout]'); if (out) out.onclick = async () => { await AW.srv.logout(); location.href = '/'; };
     const on = (sel, fn) => root.querySelectorAll(sel).forEach((el) => (el.onclick = () => fn(el)));
     on('[data-lang]', (b) => { s.lang = b.dataset.lang; rr(); });
     if (c && s.tab === 'hist' && AW.svcHistoryBind) AW.svcHistoryBind(root, c, s, rr);

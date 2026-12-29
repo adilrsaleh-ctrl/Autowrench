@@ -1,0 +1,101 @@
+<?php
+
+namespace App\Support;
+
+/** Swahili words for the public website. English is the key. */
+final class SiteText
+{
+    public static function t(string $lang, string $en, array $vars = []): string
+    {
+        $s = $lang === 'sw' ? (self::SW[$en] ?? $en) : $en;
+        foreach ($vars as $k => $v) {
+            $s = str_replace(':' . $k, (string) $v, $s);
+        }
+        return $s;
+    }
+
+    public const SW = [
+        'Home' => 'Nyumbani',
+        'Services' => 'Huduma',
+        'Services and prices' => 'Huduma na bei',
+        'Spare parts' => 'Vipuri',
+        'Contact' => 'Mawasiliano',
+        'Book now' => 'Weka miadi',
+        'Book a service' => 'Weka miadi ya huduma',
+        'Book this' => 'Weka miadi',
+        'Sign in' => 'Ingia',
+        'My account' => 'Akaunti yangu',
+        'Sign out' => 'Toka',
+        'Menu' => 'Menyu',
+        'Car service and spare parts in :city' => 'Huduma ya magari na vipuri :city',
+        'Workshop and spare parts shop' => 'Gereji na duka la vipuri',
+        'Expert servicing, honest fixed prices and genuine spare parts. Book online in a minute and follow your car from your phone.' => 'Huduma ya kitaalamu, bei za wazi zisizobadilika na vipuri halisi. Weka miadi mtandaoni kwa dakika moja na fuatilia gari lako kwa simu yako.',
+        'Find a part' => 'Tafuta kipuri',
+        'Service bays' => 'Sehemu za huduma',
+        'Open every day' => 'Tunafungua kila siku',
+        'Alignment, tyres and AC' => 'Alignment, matairi na AC',
+        'Popular services' => 'Huduma maarufu',
+        'Fixed labour prices. You see the price before we start.' => 'Bei za ufundi zisizobadilika. Unaona bei kabla hatujaanza.',
+        'See all services and prices' => 'Tazama huduma zote na bei',
+        'Why drivers choose AutoWrench' => 'Kwa nini madereva wanachagua AutoWrench',
+        'Clear prices' => 'Bei za wazi',
+        'Every service has a fixed labour price, shown before any work starts.' => 'Kila huduma ina bei ya ufundi isiyobadilika, inayoonyeshwa kabla kazi haijaanza.',
+        'You approve every extra' => 'Unakubali kila kazi ya ziada',
+        'If we find something more, you get a message and you decide from your phone.' => 'Tukiona tatizo jingine, unapata ujumbe na unaamua kwa simu yako.',
+        'Your car\'s history online' => 'Historia ya gari lako mtandaoni',
+        'Every visit, bill and next service date in your account, ready to download.' => 'Kila ziara, bili na tarehe ya huduma ijayo kwenye akaunti yako, tayari kupakua.',
+        'Genuine spare parts' => 'Vipuri halisi',
+        'Our own parts shop, matched to your car\'s make, model and engine.' => 'Duka letu la vipuri, vinavyolingana na aina, modeli na injini ya gari lako.',
+        'How booking works' => 'Jinsi ya kuweka miadi',
+        'Choose your service' => 'Chagua huduma',
+        'Pick one or more services and add your car.' => 'Chagua huduma moja au zaidi na uongeze gari lako.',
+        'Pick a day and time' => 'Chagua siku na saa',
+        'Only free times are shown, so there is no waiting.' => 'Zinaonyeshwa saa zilizo wazi tu, kwa hiyo hakuna kusubiri.',
+        'Get a confirmation' => 'Pata uthibitisho',
+        'We confirm by SMS or WhatsApp, and remind you before the day.' => 'Tunathibitisha kwa SMS au WhatsApp, na tunakukumbusha kabla ya siku.',
+        'Spare parts for every car' => 'Vipuri vya kila gari',
+        'Brakes, filters, suspension, engine parts and more. Tell us your car and we will find the right part.' => 'Breki, filters, suspension, vipuri vya injini na zaidi. Tuambie gari lako tutakutafutia kipuri sahihi.',
+        'See all parts' => 'Tazama vipuri vyote',
+        'Ask on WhatsApp' => 'Uliza kwa WhatsApp',
+        'Visit us' => 'Tutembelee',
+        'Opening hours' => 'Saa za kazi',
+        'Every day, :from to :to' => 'Kila siku, :from hadi :to',
+        'Get directions' => 'Pata maelekezo',
+        'Call us' => 'Tupigie',
+        'Phone' => 'Simu',
+        'Address' => 'Anwani',
+        'Ready when you are' => 'Tuko tayari ukiwa tayari',
+        'Book your next service in under a minute.' => 'Weka miadi ya huduma yako ijayo kwa chini ya dakika moja.',
+        'Labour price' => 'Bei ya ufundi',
+        'Prices are for labour. Parts, if needed, are priced separately and you approve them first.' => 'Bei ni za ufundi. Vipuri, vikihitajika, vina bei yake na unavikubali kwanza.',
+        'min' => 'dak',
+        'h' => 'saa',
+        'All' => 'Zote',
+        'Part types we stock or can order' => 'Aina za vipuri tulivyonavyo au tunaweza kuagiza',
+        'Do not see your part? Ask us and we will find it.' => 'Hukioni kipuri chako? Tuulize tutakitafuta.',
+        'Check prices and stock' => 'Angalia bei na upatikanaji',
+        'Sign in to your account' => 'Ingia kwenye akaunti yako',
+        'See your cars, service history, bills and bookings.' => 'Ona magari yako, historia ya huduma, bili na miadi.',
+        'Your phone number' => 'Namba yako ya simu',
+        'Send me a code' => 'Nitumie namba ya siri',
+        'We send a 6-digit code by SMS to the number you gave us at the workshop.' => 'Tunatuma namba ya tarakimu 6 kwa SMS kwenye namba uliyotupa gereji.',
+        'Enter the code' => 'Weka namba ya siri',
+        'If :phone is registered with us, a code is on its way by SMS. It works for 10 minutes.' => 'Kama :phone imesajiliwa kwetu, namba ya siri inakuja kwa SMS. Inafanya kazi kwa dakika 10.',
+        '6-digit code' => 'Namba ya tarakimu 6',
+        'Sign me in' => 'Niingize',
+        'Use another number' => 'Tumia namba nyingine',
+        'Ask for a new code' => 'Omba namba mpya',
+        'Too many codes asked for. Try again in :min minutes.' => 'Umeomba namba nyingi mno. Jaribu tena baada ya dakika :min.',
+        'That code is not right or has expired. Ask for a new code.' => 'Namba hiyo si sahihi au imeisha muda. Omba namba mpya.',
+        'Sign-in by SMS code is being switched on. Until then, open the link we sent you by SMS or WhatsApp.' => 'Kuingia kwa namba ya SMS kunawashwa hivi karibuni. Kwa sasa, fungua kiungo tulichokutumia kwa SMS au WhatsApp.',
+        'New customer? Book a service and your account is made for you.' => 'Mteja mpya? Weka miadi na akaunti yako inatengenezwa.',
+        'Not registered yet?' => 'Bado hujasajiliwa?',
+        'Chat with us' => 'Ongea nasi',
+        'All rights reserved.' => 'Haki zote zimehifadhiwa.',
+        'Hello, I need a spare part for my car: ' => 'Habari, nahitaji kipuri kwa gari langu: ',
+        'Hello AutoWrench, ' => 'Habari AutoWrench, ',
+        'Page not found' => 'Ukurasa haupatikani',
+        'Workshop photos' => 'Picha za gereji',
+        'Mechanics, engine work, brakes, suspension, tyres, wheel alignment, car AC, diagnostics and a spare parts shop, open every day.' => 'Ufundi, injini, breki, suspension, matairi, wheel alignment, AC ya gari, diagnosis na duka la vipuri, wazi kila siku.',
+    ];
+}

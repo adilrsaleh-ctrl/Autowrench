@@ -18,10 +18,10 @@ class AppController extends Controller
 {
     /* ---------------- the page ---------------- */
 
-    public function page(Request $r)
+    public function page(Request $r, string $force = '')
     {
         $path = trim($r->path(), '/');
-        $hash = match (true) {
+        $hash = $force !== '' ? $force : match (true) {
             str_starts_with($path, 'portal/') => '#/portal/' . substr($path, 7),
             str_starts_with($path, 'r/') => '#/r/' . substr($path, 2),
             $path === 'book' => '#/book',
@@ -37,7 +37,7 @@ class AppController extends Controller
             return '<script src="' . $m[1] . '?v=' . $t . '"';
         }, $html);
         $top = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-            . '<base href="/app/"><link rel="icon" href="/app/logo.png"><script>window.AW_SERVER=1' . ($hash !== '' ? ';if(!location.hash)history.replaceState(null,"","/"+' . json_encode($hash) . ')' : '') . '</script>'
+            . '<base href="/app/"><link rel="icon" href="/app/logo.png"><script>window.AW_SERVER=1' . ($hash !== '' ? ';if(' . ($force !== '' ? 'location.hash.indexOf(' . json_encode($force) . ')!==0' : '!location.hash') . ')history.replaceState(null,"",location.pathname+' . json_encode($hash) . ')' : '') . '</script>'
             . '<style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}</style></head><body>';
         $html = stripos($html, '<html') === false ? $top . $html . '</body></html>' : preg_replace('/<head>/i', '<head><base href="/app/"><script>window.AW_SERVER=1</script>', $html, 1);
         return response($html)->header('Content-Type', 'text/html; charset=utf-8')
