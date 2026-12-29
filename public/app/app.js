@@ -105,7 +105,7 @@
     }
     const dots = app.querySelectorAll('.dots i'); dots.forEach((d, i) => d.classList.toggle('f', i < pin.length));
   }
-  document.addEventListener('keydown', (e) => { if (!AW.me && loginPick && !document.querySelector('.scrim')) { if (/^\d$/.test(e.key)) press(e.key); else if (e.key === 'Backspace') press('b'); } });
+  document.addEventListener('keydown', (e) => { if (!AW.me && loginPick && !document.querySelector('.scrim') && !document.querySelector('[data-osf]') && !/^(INPUT|TEXTAREA|SELECT)$/.test((e.target && e.target.tagName) || '')) { if (/^\d$/.test(e.key)) press(e.key); else if (e.key === 'Backspace') press('b'); } });
   const firstPage = () => { for (const [, keys] of NAV) for (const k of keys) { const p = AW.pages[k]; if (p && allowed(p)) return '#/' + k; } return '#/dash'; };
 
   /* ---------- shell ---------- */

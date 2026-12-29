@@ -22,6 +22,11 @@ class AppController extends Controller
     {
         $html = @file_get_contents(public_path('app/index.html'));
         abort_unless($html !== false, 404);
+        // new file versions reach browsers at once, even though the files themselves are cached for a week
+        $html = preg_replace_callback('/<script src="([a-z0-9_]+\.js)"/i', function ($m) {
+            $t = @filemtime(public_path('app/' . $m[1])) ?: 0;
+            return '<script src="' . $m[1] . '?v=' . $t . '"';
+        }, $html);
         $top = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             . '<base href="/app/"><link rel="icon" href="/app/logo.png"><script>window.AW_SERVER=1</script>'
             . '<style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}</style></head><body>';
