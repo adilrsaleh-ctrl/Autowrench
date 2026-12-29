@@ -11,6 +11,9 @@ class AppApiTest extends TestCase
 {
     use RefreshDatabase;
 
+    protected bool $seed = true;
+    protected string $seeder = \Database\Seeders\DatabaseSeeder::class;
+
     protected function setUp(): void
     {
         parent::setUp();
