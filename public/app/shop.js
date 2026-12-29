@@ -285,8 +285,8 @@
     const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px'; document.body.appendChild(box);
     try { new window.QRCode(box, { text, width: size || 220, height: size || 220, correctLevel: window.QRCode.CorrectLevel.M }); const c = box.querySelector('canvas'); return c ? c.toDataURL('image/png') : ''; } catch (e) { return ''; } finally { box.remove(); }
   };
-  AW.fundiJoinLink = () => `https://${AW.set().portalDomain || 'autowrench.co.tz'}/fundi/join`;
-  AW.fundiPortalLink = () => `https://${AW.set().portalDomain || 'autowrench.co.tz'}/fundi`;
+  AW.fundiJoinLink = () => `${AW.siteBase()}/fundi/join`;
+  AW.fundiPortalLink = () => `${AW.siteBase()}/fundi`;
 
   AW.DAY = DAY; AW.uidF = uid;
 })();

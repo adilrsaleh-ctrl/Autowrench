@@ -225,19 +225,19 @@
     if (s.tab === 'bills') body = billsView(r);
     if (s.tab === 'hist' && AW.svcHistoryView) body = AW.svcHistoryView(c, s, T);
     if (s.tab === 'mine') body = myBookings();
-    return `<div class="pt"><div class="pt-in fade">${AW.me ? `<a class="pt-cta dk pt-sm" style="display:inline-flex;margin-bottom:14px" href="#/customerside">${icon('back', 14)} Back to AutoWrench (staff view)</a>` : ''}<div class="pt-top"><img src="logo.png" alt=""><div class="pt-brand">AUTOWRENCH<span>${c ? esc(c.name) : 'Service and spare parts'}</span></div><div class="pt-lang"><button class="${s.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button><button class="${s.lang === 'sw' ? 'on' : ''}" data-lang="sw">SW</button></div></div>${body}</div>
+    return `<div class="pt"><div class="pt-in fade">${AW.me ? `<a class="pt-cta dk pt-sm" style="display:inline-flex;margin-bottom:14px" href="${AW.srv ? '#/customers' : '#/customerside'}">${icon('back', 14)} Back to AutoWrench (staff view)</a>` : ''}<div class="pt-top"><img src="logo.png" alt=""><div class="pt-brand">AUTOWRENCH<span>${c ? esc(c.name) : 'Service and spare parts'}</span></div><div class="pt-lang"><button class="${s.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button><button class="${s.lang === 'sw' ? 'on' : ''}" data-lang="sw">SW</button></div></div>${body}</div>
       <nav class="pt-nav">${tabs.map(([k, t, ic]) => `<button class="${s.tab === k ? 'on' : ''}" data-tab="${k}" aria-label="${T(t)}">${icon(ic, 19)}${s.tab === k ? `<span>${T(t)}</span>` : ''}${k === 'basket' && n ? `<i>${n}</i>` : ''}</button>`).join('')}</nav></div>`;
   };
   /* portal check: last 4 digits of the customer's phone before the portal opens */
   const gateView = (c) => {
     const s = ui(); const locked = s.lockUntil && Date.now() < s.lockUntil;
-    return `<div class="pt"><div class="pt-in fade">${AW.me ? `<a class="pt-cta dk pt-sm" style="display:inline-flex;margin-bottom:14px" href="#/customerside">${icon('back', 14)} Back to AutoWrench (staff view)</a>` : ''}<div class="pt-top"><img src="logo.png" alt=""><div class="pt-brand">AUTOWRENCH<span>Service and spare parts</span></div><div class="pt-lang"><button class="${s.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button><button class="${s.lang === 'sw' ? 'on' : ''}" data-lang="sw">SW</button></div></div>
+    return `<div class="pt"><div class="pt-in fade">${AW.me ? `<a class="pt-cta dk pt-sm" style="display:inline-flex;margin-bottom:14px" href="${AW.srv ? '#/customers' : '#/customerside'}">${icon('back', 14)} Back to AutoWrench (staff view)</a>` : ''}<div class="pt-top"><img src="logo.png" alt=""><div class="pt-brand">AUTOWRENCH<span>Service and spare parts</span></div><div class="pt-lang"><button class="${s.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button><button class="${s.lang === 'sw' ? 'on' : ''}" data-lang="sw">SW</button></div></div>
       <div class="pt-g" style="margin-top:30px;text-align:center;padding:26px 20px"><div style="width:54px;height:54px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:rgba(246,201,69,.16);color:#F6C945">${icon('lock', 24)}</div>
         <h2 style="font-size:24px;margin:0 0 6px">${T('Hello')}, ${esc(c.name.split(' ')[0])}</h2><div class="pt-mut" style="margin-bottom:18px">${T('Enter the last 4 digits of your phone number')}</div>
         <input class="pt-pin" data-gpin inputmode="numeric" maxlength="4" autocomplete="off" aria-label="${T('Last 4 digits')}" placeholder="• • • •" ${locked ? 'disabled' : ''}>
         ${s.gateErr ? `<div style="color:#F6C945;font-size:12.5px;margin-top:10px">${locked ? T('Too many tries. Wait 10 minutes and try again.') : T('Those digits do not match. Try again.')}</div>` : ''}
         <button class="pt-cta" style="width:100%;margin-top:16px" data-gok ${locked ? 'disabled' : ''}>${T('Open my portal')}</button>
-        ${AW.me ? `<button class="pt-cta dk pt-sm" style="width:100%;margin-top:10px" data-gskip>Staff preview: skip this check</button>` : ''}</div>
+        ${AW.me && !AW.srv ? `<button class="pt-cta dk pt-sm" style="width:100%;margin-top:10px" data-gskip>Staff preview: skip this check</button>` : ''}</div>
       <div class="pt-mut" style="text-align:center;margin-top:14px;font-size:11.5px">${T('This keeps your car and bills private.')}</div></div></div>`;
   };
   const gateBind = (root, c) => {

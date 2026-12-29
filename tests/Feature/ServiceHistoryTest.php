@@ -55,7 +55,7 @@ class ServiceHistoryTest extends TestCase
 
     public function test_customer_sees_only_their_own_vehicles(): void
     {
-        $page = $this->actingAs($this->neema, 'customer')->get('/portal?lang=en')->assertOk();
+        $page = $this->actingAs($this->neema, 'customer')->get('/my?lang=en')->assertOk();
         $page->assertSee('T 555 ELC')->assertSee('T 318 DKM')->assertSee('T 742 EAB')->assertDontSee('T 901 DZA')->assertDontSee('Juma Hassan');
     }
 
@@ -63,56 +63,56 @@ class ServiceHistoryTest extends TestCase
     {
         $other = $this->car('T 901 DZA')->id;
         $this->actingAs($this->neema, 'customer');
-        $this->get("/portal/vehicles/$other")->assertNotFound();
-        $this->get("/portal/vehicles/$other/service-history.pdf")->assertNotFound();
-        $this->get("/portal/vehicles/$other/service-history.pdf?hide_phones=1")->assertNotFound();
-        $this->get('/portal/vehicles/99999')->assertNotFound();
-        $this->get('/portal/vehicles/' . $other . 'x')->assertNotFound();
-        $this->get('/portal/vehicles/' . $this->car('T 555 ELC')->id)->assertOk()->assertDontSee('T 901 DZA');
+        $this->get("/my/vehicles/$other")->assertNotFound();
+        $this->get("/my/vehicles/$other/service-history.pdf")->assertNotFound();
+        $this->get("/my/vehicles/$other/service-history.pdf?hide_phones=1")->assertNotFound();
+        $this->get('/my/vehicles/99999')->assertNotFound();
+        $this->get('/my/vehicles/' . $other . 'x')->assertNotFound();
+        $this->get('/my/vehicles/' . $this->car('T 555 ELC')->id)->assertOk()->assertDontSee('T 901 DZA');
     }
 
     public function test_pages_and_pdf_need_a_signed_in_customer(): void
     {
         $id = $this->car('T 555 ELC')->id;
-        $this->get("/portal/vehicles/$id/service-history.pdf")->assertRedirect(route('portal.login'));
-        $this->get('/portal')->assertRedirect(route('portal.login'));
+        $this->get("/my/vehicles/$id/service-history.pdf")->assertRedirect(route('portal.login'));
+        $this->get('/my')->assertRedirect(route('portal.login'));
         $staff = User::create(['name' => 'Owner', 'phone' => '+255 700 000 001', 'password' => 'secret-123', 'role' => 'Owner', 'is_owner' => true]);
-        $this->actingAs($staff)->get("/portal/vehicles/$id")->assertRedirect(route('portal.login'));
+        $this->actingAs($staff)->get("/my/vehicles/$id")->assertRedirect(route('portal.login'));
     }
 
     public function test_sign_in_with_sms_code_and_sign_out(): void
     {
         Sms::$sent = [];
-        $this->post('/portal/login', ['phone' => '0712 345 678'])->assertRedirect(route('portal.code'));
+        $this->post('/my/login', ['phone' => '0712 345 678'])->assertRedirect(route('portal.code'));
         $this->assertCount(1, Sms::$sent);
         preg_match('/(\d{6})/', Sms::$sent[0]['message'], $m);
-        $this->post('/portal/code', ['code' => $m[1] === '000000' ? '111111' : '000000'])->assertSessionHasErrors('code');
-        $this->post('/portal/code', ['code' => $m[1]])->assertRedirect(route('portal.vehicles'));
+        $this->post('/my/code', ['code' => $m[1] === '000000' ? '111111' : '000000'])->assertSessionHasErrors('code');
+        $this->post('/my/code', ['code' => $m[1]])->assertRedirect(route('portal.vehicles'));
         $this->assertAuthenticatedAs($this->neema, 'customer');
 
         $id = $this->car('T 555 ELC')->id;
-        $this->get("/portal/vehicles/$id/service-history.pdf")->assertOk()->assertHeader('content-type', 'application/pdf');
-        $this->post('/portal/logout')->assertRedirect(route('portal.login'));
-        $this->get("/portal/vehicles/$id/service-history.pdf")->assertRedirect(route('portal.login'));
+        $this->get("/my/vehicles/$id/service-history.pdf")->assertOk()->assertHeader('content-type', 'application/pdf');
+        $this->post('/my/logout')->assertRedirect(route('portal.login'));
+        $this->get("/my/vehicles/$id/service-history.pdf")->assertRedirect(route('portal.login'));
     }
 
     public function test_unknown_number_gets_no_sms_and_the_same_answer(): void
     {
         Sms::$sent = [];
-        $this->post('/portal/login', ['phone' => '0799 999 999'])->assertRedirect(route('portal.code'));
+        $this->post('/my/login', ['phone' => '0799 999 999'])->assertRedirect(route('portal.code'));
         $this->assertCount(0, Sms::$sent);
     }
 
     public function test_a_used_code_and_too_many_wrong_tries_fail(): void
     {
         Sms::$sent = [];
-        $this->post('/portal/login', ['phone' => '712345678']);
+        $this->post('/my/login', ['phone' => '712345678']);
         preg_match('/(\d{6})/', Sms::$sent[0]['message'], $m);
         $wrong = $m[1] === '123456' ? '654321' : '123456';
         for ($i = 0; $i < 5; $i++) {
-            $this->post('/portal/code', ['code' => $wrong]);
+            $this->post('/my/code', ['code' => $wrong]);
         }
-        $this->post('/portal/code', ['code' => $m[1]])->assertSessionHasErrors('code');
+        $this->post('/my/code', ['code' => $m[1]])->assertSessionHasErrors('code');
         $this->assertGuest('customer');
     }
 
@@ -123,8 +123,8 @@ class ServiceHistoryTest extends TestCase
         $this->servicing($fielder, '2026-12-27', 119500, 5000);
 
         $this->assertCount(1, $this->history($this->juma, 'T 555 ELC')->visits);
-        $this->actingAs($this->neema, 'customer')->get('/portal/vehicles/' . $fielder->id)->assertNotFound();
-        $this->actingAs($this->juma, 'customer')->get('/portal/vehicles/' . $fielder->id . '?lang=en')->assertOk()->assertDontSee('JC-20418');
+        $this->actingAs($this->neema, 'customer')->get('/my/vehicles/' . $fielder->id)->assertNotFound();
+        $this->actingAs($this->juma, 'customer')->get('/my/vehicles/' . $fielder->id . '?lang=en')->assertOk()->assertDontSee('JC-20418');
     }
 
     // Data and totals ------------------------------------------------------------
@@ -133,7 +133,7 @@ class ServiceHistoryTest extends TestCase
     {
         $h = $this->history($this->neema, 'T 555 ELC');
         $this->assertSame(['JC-20418', 'JC-19377', 'JC-18260', 'JC-16984', 'JC-15802'], $h->visits->pluck('number')->all());
-        $page = $this->actingAs($this->neema, 'customer')->get('/portal/vehicles/' . $h->vehicle->id);
+        $page = $this->actingAs($this->neema, 'customer')->get('/my/vehicles/' . $h->vehicle->id);
         $page->assertDontSee('JC-20502')->assertDontSee('JC-20503')->assertDontSee('in progress');
         $this->assertStringNotContainsString('JC-20502', ServiceHistoryPdf::html($h));
     }
@@ -145,7 +145,7 @@ class ServiceHistoryTest extends TestCase
         $this->assertSame(684000, $h->yearTotal);
         $this->assertSame([348000, 160000, 176000, 516000, 422000], $h->visits->map(fn ($j) => ServiceHistory::visitTotal($j))->all());
 
-        $page = $this->actingAs($this->neema, 'customer')->get('/portal/vehicles/' . $h->vehicle->id . '?lang=en')->getContent();
+        $page = $this->actingAs($this->neema, 'customer')->get('/my/vehicles/' . $h->vehicle->id . '?lang=en')->getContent();
         $pdf = ServiceHistoryPdf::html($h);
         foreach (['348,000', '160,000', '176,000', '516,000', '422,000', '1,622,000'] as $amount) {
             $this->assertStringContainsString($amount, $page);
@@ -266,7 +266,7 @@ class ServiceHistoryTest extends TestCase
         JobCard::create(['vehicle_id' => $this->car('T 742 EAB')->id, 'visit_on' => '2026-12-20', 'odometer_km' => 77000, 'title' => 'Puncture',
             'work_type' => 'Tyres and suspension', 'status' => 'closed']);
         $this->assertTrue($this->history($this->neema, 'T 742 EAB')->overdue);
-        $this->actingAs($this->neema, 'customer')->get('/portal?lang=en')->assertSee('Service overdue since 3 Mar 2027');
+        $this->actingAs($this->neema, 'customer')->get('/my?lang=en')->assertSee('Service overdue since 3 Mar 2027');
     }
 
     public function test_old_service_without_interval_shows_only_the_date(): void
@@ -278,7 +278,7 @@ class ServiceHistoryTest extends TestCase
 
         $h = new ServiceHistory($this->juma, $v);
         $this->assertSame('1 Feb 2027', $h->nextText());
-        $page = $this->actingAs($this->juma, 'customer')->get("/portal/vehicles/{$v->id}?lang=en")->assertOk();
+        $page = $this->actingAs($this->juma, 'customer')->get("/my/vehicles/{$v->id}?lang=en")->assertOk();
         $page->assertDontSee('Next due')->assertSee('1 Feb 2027');
         $this->assertStringNotContainsString(' km</div>', ServiceHistoryPdf::html($h));
     }
@@ -289,17 +289,17 @@ class ServiceHistoryTest extends TestCase
     {
         $fielder = $this->history($this->neema, 'T 555 ELC');
         $this->assertStringContainsString('Not given', ServiceHistoryPdf::html($fielder));   // Neema has no alternative phone
-        $this->actingAs($this->neema, 'customer')->get('/portal/vehicles/' . $fielder->vehicle->id . '?lang=en')->assertDontSee('Alternative phone');
+        $this->actingAs($this->neema, 'customer')->get('/my/vehicles/' . $fielder->vehicle->id . '?lang=en')->assertDontSee('Alternative phone');
 
         $empty = Vehicle::create(['customer_id' => $this->juma->id, 'plate' => 'T 200 BBB', 'make' => 'Honda', 'model' => 'Fit']);
-        $this->actingAs($this->juma, 'customer')->get("/portal/vehicles/{$empty->id}?lang=en")->assertOk()->assertSee('No visits on record yet');
+        $this->actingAs($this->juma, 'customer')->get("/my/vehicles/{$empty->id}?lang=en")->assertOk()->assertSee('No visits on record yet');
         $pdf = ServiceHistoryPdf::html(new ServiceHistory($this->juma, $empty));
         $this->assertStringContainsString('0 visits', $pdf);
         $this->assertStringContainsString('+255 655 333 444', $pdf);
 
         $one = new ServiceHistory($this->juma, $this->car('T 901 DZA'));
         $this->assertStringContainsString('1 visit, 1 Oct 2026', ServiceHistoryPdf::html($one));
-        $this->actingAs($this->juma, 'customer')->get('/portal?lang=en')->assertSee('View 1 visit');
+        $this->actingAs($this->juma, 'customer')->get('/my?lang=en')->assertSee('View 1 visit');
         $this->assertNotEmpty(ServiceHistoryPdf::make($one)->output());
     }
 

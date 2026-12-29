@@ -8,7 +8,7 @@
     ['Workshop', ['bookings', 'jobs', 'board', 'inspections', 'estimates', 'invoices', 'services']],
     ['Parts shop', ['orders', 'returns', 'quotes', 'tills', 'inventory', 'matching', 'purchases', 'suppliers', 'mostsold', 'shopreports', 'catalogue']],
     ['Fundi program', ['fundis', 'commission', 'payouts', 'fraud']],
-    ['Business', ['customers', 'messages', 'money', 'expenses', 'analysis', 'staff', 'settings', 'customerside']]
+    ['Business', ['customers', 'messages', 'money', 'expenses', 'analysis', 'staff', 'settings'].concat(window.AW_SERVER ? [] : ['customerside'])]
   ];
 
   /* ---------- route ---------- */
@@ -174,7 +174,7 @@
   };
 
   /* customer side launcher page */
-  AW.page('customerside', {
+  if (!window.AW_SERVER) AW.page('customerside', {
     title: 'Customer side', icon: 'phone', perm: ['customers_view', 'bookings_view'],
     render: () => {
       const cs = AW.all('customers').sort(AW.by('name'));

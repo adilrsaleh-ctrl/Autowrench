@@ -7,6 +7,12 @@ use Illuminate\Support\Facades\Route;
 
 // The AutoWrench app screens (public/app) and their server side
 Route::get('/', [AppController::class, 'page']);
+// addresses in messages sent to customers and fundis open the same app on the right screen
+Route::get('portal/{ref}', [AppController::class, 'page'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
+Route::get('r/{token}', [AppController::class, 'page'])->where('token', '[A-Za-z0-9]{6,64}');
+Route::get('book', [AppController::class, 'page']);
+Route::get('fundi', [AppController::class, 'page']);
+Route::get('fundi/join', [AppController::class, 'page']);
 Route::prefix('api')->group(function () {
     Route::get('boot', [AppController::class, 'boot']);
     Route::get('sync', [AppController::class, 'sync']);
@@ -25,8 +31,8 @@ Route::prefix('api')->group(function () {
     Route::post('fundi-logout', [AppController::class, 'fundiLogout']);
 });
 
-// Customer portal
-Route::prefix('portal')->name('portal.')->middleware(\App\Http\Middleware\PortalLocale::class)->group(function () {
+// Older customer page with SMS-code sign-in (service history), kept at /my
+Route::prefix('my')->name('portal.')->middleware(\App\Http\Middleware\PortalLocale::class)->group(function () {
     Route::middleware('guest:customer')->group(function () {
         Route::get('login', [LoginController::class, 'show'])->name('login');
         Route::post('login', [LoginController::class, 'sendCode'])->name('send');

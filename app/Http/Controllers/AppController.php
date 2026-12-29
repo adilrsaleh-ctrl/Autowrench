@@ -18,8 +18,17 @@ class AppController extends Controller
 {
     /* ---------------- the page ---------------- */
 
-    public function page()
+    public function page(Request $r)
     {
+        $path = trim($r->path(), '/');
+        $hash = match (true) {
+            str_starts_with($path, 'portal/') => '#/portal/' . substr($path, 7),
+            str_starts_with($path, 'r/') => '#/r/' . substr($path, 2),
+            $path === 'book' => '#/book',
+            $path === 'fundi/join' => '#/join',
+            $path === 'fundi' => '#/mfundi',
+            default => '',
+        };
         $html = @file_get_contents(public_path('app/index.html'));
         abort_unless($html !== false, 404);
         // new file versions reach browsers at once, even though the files themselves are cached for a week
@@ -28,7 +37,7 @@ class AppController extends Controller
             return '<script src="' . $m[1] . '?v=' . $t . '"';
         }, $html);
         $top = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-            . '<base href="/app/"><link rel="icon" href="/app/logo.png"><script>window.AW_SERVER=1</script>'
+            . '<base href="/app/"><link rel="icon" href="/app/logo.png"><script>window.AW_SERVER=1' . ($hash !== '' ? ';if(!location.hash)history.replaceState(null,"","/"+' . json_encode($hash) . ')' : '') . '</script>'
             . '<style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}</style></head><body>';
         $html = stripos($html, '<html') === false ? $top . $html . '</body></html>' : preg_replace('/<head>/i', '<head><base href="/app/"><script>window.AW_SERVER=1</script>', $html, 1);
         return response($html)->header('Content-Type', 'text/html; charset=utf-8')

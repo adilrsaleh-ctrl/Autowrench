@@ -25,7 +25,7 @@
     const l = await AW.put('links', { token: token(), kind, jobId, custId: custId || '', at: Date.now(), days: AW.msgSet().linkDays, expires: Date.now() + AW.msgSet().linkDays * DAY });
     return l;
   };
-  AW.linkUrl = (l) => `https://${AW.set().portalDomain || 'autowrench.co.tz'}/r/${l.token}`;
+  AW.linkUrl = (l) => `${AW.siteBase()}/r/${l.token}`;
   const linkBy = (t) => AW.all('links').find((l) => l.token === t);
 
   /* ---------- message texts ---------- */
@@ -95,7 +95,7 @@
     const draw = () => { const x = AW.get('messages', m.id) || m; const lk = x.linkId && AW.get('links', x.linkId);
       return AW.mhead(evName(x.event), `${x.name} · ${x.phone} · ${x.lang === 'sw' ? 'Swahili' : 'English'}`) +
       `<div class="card cream" style="padding:14px;margin-bottom:12px"><div class="tiny muted" style="margin-bottom:4px">Message</div><div style="font-size:13.5px;white-space:pre-wrap">${esc(AW.msgText(x))}</div></div>
-      ${lk ? `<p class="tiny muted" style="margin:0 0 12px">The link works on the real web address after hosting. To see what the customer will see, <a href="#/r/${esc(lk.token)}" data-close>open the link here</a>.</p>` : ''}
+      ${lk ? `<p class="tiny muted" style="margin:0 0 12px">${AW.srv ? 'To see what the customer will see, ' : 'The link works on the real web address after hosting. To see what the customer will see, '}<a href="#/r/${esc(lk.token)}" data-close>open the link here</a>.</p>` : ''}
       <p class="tiny muted" style="margin:0 0 14px">After hosting, this goes out by itself: SMS from <b>${esc(AW.msgSet().sender)}</b> through Beem Africa, WhatsApp from your business number. For now, press the buttons to send it yourself.</p>
       <div class="row wrap" style="gap:8px;justify-content:flex-end"><button class="btn line" data-close>Later</button>${x.channels.map((ch) => chBtn(x, ch)).join('')}</div>`; };
     const md = AW.modal('<div data-sm></div>', { nofocus: true }); const box = md.querySelector('[data-sm]');
@@ -211,7 +211,7 @@
       const cnt = (s) => all.filter((m) => (s === 'Ready to send' ? ['Ready to send', 'Part sent'].includes(statusOf(m)) : statusOf(m) === s)).length;
       const ms = AW.msgSet();
       return AW.top('Messages', 'Every SMS and WhatsApp message the app prepares for customers, and whether it was sent.') +
-        `<div class="card ink" style="margin-bottom:16px"><div class="row wrap" style="gap:18px;align-items:flex-start"><div class="grow" style="min-width:240px"><div class="k" style="color:#F6C945;font-weight:700;letter-spacing:1px;font-size:11px">PREVIEW</div><p style="margin:6px 0 0;color:#E9DFC6;font-size:13.5px">After hosting, these go out by themselves: SMS from <b>${esc(ms.sender)}</b> through Beem Africa, WhatsApp from your business number. In this test app you press Send, and the app opens WhatsApp or SMS with the message written.</p></div>
+        `<div class="card ink" style="margin-bottom:16px"><div class="row wrap" style="gap:18px;align-items:flex-start"><div class="grow" style="min-width:240px"><div class="k" style="color:#F6C945;font-weight:700;letter-spacing:1px;font-size:11px">${AW.srv ? 'HOW SENDING WORKS' : 'PREVIEW'}</div><p style="margin:6px 0 0;color:#E9DFC6;font-size:13.5px">${AW.srv ? `Press Send and this phone or computer opens WhatsApp or SMS with the message written. When the Beem SMS and WhatsApp accounts are connected, these go out by themselves from <b>${esc(ms.sender)}</b>.` : `After hosting, these go out by themselves: SMS from <b>${esc(ms.sender)}</b> through Beem Africa, WhatsApp from your business number. In this test app you press Send, and the app opens WhatsApp or SMS with the message written.`}</p></div>
           <div class="col" style="gap:4px;min-width:240px">${EVENTS.map(([k, t]) => `<div class="row tiny" style="color:#E9DFC6;gap:8px"><span class="grow">${esc(t)}</span><b style="color:#F6C945">${ms.ch[k].join(' + ') || 'Off'}</b></div>`).join('')}<div class="tiny" style="color:#9C927C;margin-top:4px">Report links work for ${ms.linkDays} days. Change these in Settings.</div></div></div></div>
         <div class="row wrap" style="gap:6px;margin-bottom:12px">${['Ready to send', 'Sent', 'Skipped', 'All'].map((s) => `<button class="chip ${f === s ? 'on' : ''}" data-mf="${s}">${s}${s !== 'All' ? ` <b>${cnt(s)}</b>` : ''}</button>`).join('')}</div>
         <div class="card">${list.length ? `<div class="col" style="gap:0">${list.slice(0, 120).map((m) => { const lk = m.linkId && AW.get('links', m.linkId); const exp = lk && Date.now() > lk.expires; return `<div class="row wrap msgrow" style="gap:12px;padding:14px 0;border-bottom:1px solid var(--line,#EFE6CF);align-items:flex-start">

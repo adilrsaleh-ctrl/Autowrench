@@ -120,7 +120,8 @@
   AW.custByPlate = (plate) => { const p = AW.slug(plate); if (!p) return null; return AW.all('customers').find((c) => (c.cars || []).some((car) => AW.slug(car.plate) === p)); };
   AW.spendMap = memo(() => { const m = {}; AW.all('invoices').forEach((i) => { if (i.custId) m[i.custId] = (m[i.custId] || 0) + (i.total || 0); }); return m; });
   AW.carLabel = (car) => car ? [car.plate, [car.make, car.model].filter(Boolean).join(' ')].filter(Boolean).join(' · ') : '';
-  AW.portalLink = (c) => `https://${AW.set().portalDomain || 'autowrench.co.tz'}/portal/${c.code || c.id}`;
+  AW.siteBase = () => window.AW_SERVER ? location.origin : `https://${AW.set().portalDomain || 'autowrench.co.tz'}`;
+  AW.portalLink = (c) => `${AW.siteBase()}/portal/${c.code || c.id}`;
   AW.inAppPortal = (c) => `#/portal/${c.id}`;
 
   /* ---------- money ---------- */
