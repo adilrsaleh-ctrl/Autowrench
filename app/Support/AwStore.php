@@ -105,8 +105,61 @@ class AwStore
         return $out;
     }
 
+    /**
+     * What one signed-in staff member may receive. Owners get everything. Others do not get salaries, loans,
+     * the audit log, suppliers and purchases, cost prices, or other staff members' settings unless their permissions allow it.
+     * Returns null when the record is not for them.
+     */
+    public static function forStaff(string $c, array $d, ?array $me): ?array
+    {
+        if (!$me || !empty($me['owner'])) {
+            return $d;
+        }
+        $perms = $me['perms'] ?? [];
+        $has = fn (string ...$p) => (bool) array_intersect($p, $perms);
+        switch ($c) {
+            case 'payroll':
+            case 'loans':
+                return $has('money') ? $d : null;
+            case 'audit':
+                return $has('staff', 'settings') ? $d : null;
+            case 'suppliers':
+            case 'purchases':
+                return $has('purchases', 'purchases_approve', 'suppliers', 'stock_cost', 'stock_edit') ? $d : null;
+            case 'parts':
+                if (!$has('stock_cost')) {
+                    unset($d['cost'], $d['costHistory'], $d['lastCost'], $d['avgCost']);
+                }
+                return $d;
+            case 'staff':
+                if ($has('staff') || ($d['id'] ?? '') === ($me['id'] ?? '')) {
+                    return $d;
+                }
+                return array_intersect_key($d, array_flip(['id', 'name', 'role', 'active', 'hasPin']));
+            case 'settings':
+                if (!$has('money', 'staff', 'settings')) {
+                    unset($d['workers']);
+                }
+                return $d;
+        }
+        return $d;
+    }
+
+    public static function staffSnapshotFor(?array $me): array
+    {
+        $out = [];
+        foreach (self::staffSnapshot() as $c => $docs) {
+            foreach ($docs as $id => $d) {
+                if (($x = self::forStaff($c, $d, $me)) !== null) {
+                    $out[$c][$id] = $x;
+                }
+            }
+        }
+        return $out;
+    }
+
     /** Changes since a moment, for keeping open screens up to date. */
-    public static function changesSince(int $since): array
+    public static function changesSince(int $since, ?array $me = null): array
     {
         $docs = [];
         $gone = [];
@@ -114,7 +167,10 @@ class AwStore
             if ($r->deleted) {
                 $gone[] = [$r->col, $r->id];
             } else {
-                $docs[] = [$r->col, self::clean($r->col, self::decode($r))];
+                $x = self::forStaff($r->col, self::clean($r->col, self::decode($r)), $me);
+                if ($x !== null) {
+                    $docs[] = [$r->col, $x];
+                }
             }
         }
         return ['docs' => $docs, 'gone' => $gone];

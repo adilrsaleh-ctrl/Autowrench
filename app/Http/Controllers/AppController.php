@@ -64,6 +64,14 @@ class AppController extends Controller
         return $me;
     }
 
+    private function withPerms(array $me): array
+    {
+        if (!$me['owner']) {
+            $me['perms'] = (St::get('staff', $me['id']) ?? [])['_perms'] ?? [];
+        }
+        return $me;
+    }
+
     private function deny(string $msg = 'Not allowed', int $code = 403): JsonResponse
     {
         return response()->json(['error' => $msg], $code);
@@ -73,7 +81,7 @@ class AppController extends Controller
     {
         $me = $this->me($r);
         if ($me) {
-            return St::staffSnapshot();
+            return St::staffSnapshotFor($this->withPerms($me));
         }
         $snap = St::publicSnapshot();
         if ($cid = $r->session()->get('aw_cust')) {
@@ -199,7 +207,7 @@ class AppController extends Controller
             // signed-out screens refresh everything they may see (it is small)
             return response()->json(['v' => $this->appVersion(), 'now' => $now, 'me' => null, 'full' => $this->snapshotFor($r)]);
         }
-        return response()->json(['v' => $this->appVersion(), 'now' => $now, 'me' => ['id' => $me['id'], 'owner' => (bool) $me['owner']]] + St::changesSince($since - 2000));
+        return response()->json(['v' => $this->appVersion(), 'now' => $now, 'me' => ['id' => $me['id'], 'owner' => (bool) $me['owner']]] + St::changesSince($since - 2000, $this->withPerms($me)));
     }
 
     /* ---------------- staff PIN sign-in ---------------- */
@@ -360,6 +368,13 @@ class AppController extends Controller
             return $this->deny('Only an owner can change this');
         }
         $old = St::get($c, $doc['id']);
+        // fields this person was never sent are kept as they are, not wiped
+        if ($old && !$me['owner']) {
+            $hidden = St::forStaff($c, $old, $this->withPerms($me));
+            foreach (array_diff_key($old, $hidden ?? []) as $k => $v) {
+                $doc[$k] = $v;
+            }
+        }
         $res = $this->withPins($c, $doc, $old);
         if (isset($res['error'])) {
             return response()->json($res, 422);
