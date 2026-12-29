@@ -81,14 +81,15 @@
     return Object.assign({ _status: r.status }, j || {});
   };
   const fill = (data, replace) => { if (replace) Object.keys(S).forEach((c) => (S[c] = {})); Object.keys(data || {}).forEach((c) => { if (!S[c]) S[c] = {}; Object.values(data[c] || {}).forEach((d) => { S[c][d.id] = d; }); }); };
-  const srvBoot = (j) => { srvSince = j.now || Date.now(); fill(j.data, true); AW.srv.me = j.me; AW.srv.cust = j.cust; AW.srv.fundi = j.fundi; changed(); };
+  let appV = 0; const newVersion = (v) => { if (!v) return; if (!appV) appV = v; else if (v !== appV) { const a = document.activeElement; if (!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.value)) location.reload(); } };
+  const srvBoot = (j) => { newVersion(j.v); srvSince = j.now || Date.now(); fill(j.data, true); AW.srv.me = j.me; AW.srv.cust = j.cust; AW.srv.fundi = j.fundi; changed(); };
   const poll = async () => {
     clearTimeout(srvTimer);
     try {
       const j = await call('GET', 'sync?since=' + srvSince);
       if (j._status === 200) {
-        const wasIn = !!AW.srv.me; AW.srv.me = j.me;
-        if (j.full) { Object.keys(j.full).forEach((c) => { if (!S[c]) S[c] = {}; Object.values(j.full[c] || {}).forEach((d) => { S[c][d.id] = Object.assign({}, S[c][d.id] || {}, d); }); }); if (wasIn) { fill(j.full, true); } changed(); } else { srvSince = j.now; let n = 0; (j.docs || []).forEach(([c, d]) => { if (!S[c]) S[c] = {}; S[c][d.id] = d; n++; }); (j.gone || []).forEach(([c, id]) => { if (S[c] && S[c][id]) { delete S[c][id]; n++; } }); if (n) changed(); }
+        newVersion(j.v); const wasIn = !!AW.srv.me; AW.srv.me = j.me;
+        if (j.full) { const before = JSON.stringify(S); Object.keys(j.full).forEach((c) => { if (!S[c]) S[c] = {}; Object.values(j.full[c] || {}).forEach((d) => { S[c][d.id] = Object.assign({}, S[c][d.id] || {}, d); }); }); if (wasIn) { fill(j.full, true); } if (wasIn || JSON.stringify(S) !== before) changed(); } else { srvSince = j.now; let n = 0; (j.docs || []).forEach(([c, d]) => { if (!S[c]) S[c] = {}; S[c][d.id] = d; n++; }); (j.gone || []).forEach(([c, id]) => { if (S[c] && S[c][id]) { delete S[c][id]; n++; } }); if (n) changed(); }
         if (wasIn && !j.me && AW.me) { AW.me = null; AW.toast('You were signed out'); AW.render(); }
       }
     } catch (e) {}

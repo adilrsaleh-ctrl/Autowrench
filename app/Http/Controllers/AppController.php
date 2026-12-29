@@ -84,10 +84,21 @@ class AppController extends Controller
         return $snap;
     }
 
+    /** changes whenever new app files are put on the server, so open screens can reload themselves */
+    private function appVersion(): int
+    {
+        $v = 0;
+        foreach (glob(public_path('app/*.js')) ?: [] as $f) {
+            $v = max($v, (int) @filemtime($f));
+        }
+        return $v;
+    }
+
     public function boot(Request $r): JsonResponse
     {
         $me = $this->me($r);
         return response()->json([
+            'v' => $this->appVersion(),
             'now' => St::now(),
             'me' => $me ? ['id' => $me['id'], 'owner' => (bool) $me['owner']] : null,
             'cust' => $r->session()->get('aw_cust'),
@@ -103,9 +114,9 @@ class AppController extends Controller
         $now = St::now();
         if (!$me) {
             // signed-out screens refresh everything they may see (it is small)
-            return response()->json(['now' => $now, 'me' => null, 'full' => $this->snapshotFor($r)]);
+            return response()->json(['v' => $this->appVersion(), 'now' => $now, 'me' => null, 'full' => $this->snapshotFor($r)]);
         }
-        return response()->json(['now' => $now, 'me' => ['id' => $me['id'], 'owner' => (bool) $me['owner']]] + St::changesSince($since - 2000));
+        return response()->json(['v' => $this->appVersion(), 'now' => $now, 'me' => ['id' => $me['id'], 'owner' => (bool) $me['owner']]] + St::changesSince($since - 2000));
     }
 
     /* ---------------- staff PIN sign-in ---------------- */
