@@ -120,7 +120,7 @@ class AppController extends Controller
             'me' => $me ? ['id' => $me['id'], 'owner' => (bool) $me['owner']] : null,
             'cust' => $r->session()->get('aw_cust'),
             'fundi' => $r->session()->get('aw_fundi'),
-            'sms' => $me ? ['on' => \App\Support\Sms::on(), 'test' => (bool) config('services.sms.nextsms_test'), 'credit' => cache('sms-balance')] : null,
+            'sms' => $me ? ['on' => \App\Support\Sms::on(), 'test' => (bool) config('services.sms.nextsms_test'), 'credit' => cache('sms-balance'), 'sender' => (string) config('services.sms.sender')] : null,
             'data' => $this->snapshotFor($r),
         ]);
     }
