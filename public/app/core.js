@@ -95,6 +95,8 @@
     } catch (e) {}
     srvTimer = setTimeout(poll, AW.srv.me ? 8000 : 30000);
   };
+  // staff-only links ("Back to ... (staff view)") show inside the staff app only, never on customer pages of the live site
+  AW.staffBar = () => !!AW.me && !(srv && !/^\/admin/.test(location.pathname));
   AW.srv = srv ? {
     me: null,
     boot: async () => { const j = await call('GET', 'boot'); srvBoot(j); return j; },
