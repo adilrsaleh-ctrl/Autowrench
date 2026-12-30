@@ -96,6 +96,14 @@
     srvTimer = setTimeout(poll, AW.srv.me ? 8000 : 30000);
   };
   // staff-only links ("Back to ... (staff view)") show inside the staff app only, never on customer pages of the live site
+  // The live page has <base href="/app/">, so a plain "#/..." link would leave the page for /app/#/... ; keep such links inside the page.
+  if (srv) document.addEventListener('click', (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target === '_blank') return;
+    e.preventDefault();
+    const h = a.getAttribute('href');
+    if (location.hash !== h) location.hash = h; else if (AW.render) AW.render();
+  });
   AW.staffBar = () => !!AW.me && !(srv && !/^\/admin/.test(location.pathname));
   AW.srv = srv ? {
     me: null,

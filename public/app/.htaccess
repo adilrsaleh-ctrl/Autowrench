@@ -1,0 +1,5 @@
+# The staff app opens only through /admin (the server adds the live settings there).
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(index\.html)?$ /admin [R=302,L]
+</IfModule>
