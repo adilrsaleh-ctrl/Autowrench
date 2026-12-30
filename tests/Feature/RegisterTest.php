@@ -40,6 +40,7 @@ class RegisterTest extends TestCase
         $this->assertSame('Website', $all[0]['source']);
         $this->assertNotEmpty(array_filter(St::all('notes'), fn ($n) => $n['title'] === 'New customer registered online'));
         $this->get('/account')->assertOk();
+        $this->get('/book')->assertRedirect('/account');
     }
 
     public function test_existing_number_is_signed_in_not_registered_twice(): void

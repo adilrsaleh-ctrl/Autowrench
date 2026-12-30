@@ -29,7 +29,7 @@ Route::get('admin', [AppController::class, 'page']);
 // addresses in messages sent to customers and fundis open the right screen
 Route::get('portal/{ref}', [SiteController::class, 'portalLink'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
 Route::get('r/{token}', [AppController::class, 'page'])->where('token', '[A-Za-z0-9]{6,64}');
-Route::get('book', [AppController::class, 'page']);
+Route::get('book', [SiteController::class, 'book']);
 Route::get('fundi', [AppController::class, 'page']);
 Route::get('fundi/join', [AppController::class, 'page']);
 Route::prefix('api')->group(function () {

@@ -378,6 +378,15 @@ class SiteController extends Controller
         return redirect('/');
     }
 
+    /** Booking: a signed-in customer books from their own page, with their cars already there. */
+    public function book(Request $r)
+    {
+        if ($r->session()->get('aw_cust') && St::get('customers', $r->session()->get('aw_cust'))) {
+            return redirect('/account');
+        }
+        return app(AppController::class)->page($r);
+    }
+
     /** The signed-in customer's own area: the same screens as before, with only their records. */
     public function account(Request $r)
     {
