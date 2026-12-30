@@ -219,6 +219,158 @@ class SiteController extends Controller
         return redirect('/account');
     }
 
+    /* ---------------- new customers register themselves: details, then the SMS code, then their account ---------------- */
+
+    /** Makes and their models, from the app's own car list (data.js + cars.js), with customer-made ones. */
+    public static function carModels(): array
+    {
+        $files = [public_path('app/data.js'), public_path('app/cars.js')];
+        $stamp = implode('-', array_map(fn ($f) => (int) @filemtime($f), $files));
+        return Cache::remember('site-car-models:' . $stamp, 86400, function () use ($files) {
+            $out = [];
+            foreach ($files as $f) {
+                preg_match_all('/"make":"((?:[^"\\\\]|\\\\.)*)","model":"((?:[^"\\\\]|\\\\.)*)"/', (string) @file_get_contents($f), $m, PREG_SET_ORDER);
+                foreach ($m as [, $mk, $md]) {
+                    $out[json_decode('"' . $mk . '"')][json_decode('"' . $md . '"')] = true;
+                }
+            }
+            foreach (((St::get('settings', 'main') ?? [])['customVariants'] ?? []) as $v) {
+                if (!empty($v['make']) && !empty($v['model'])) {
+                    $out[$v['make']][$v['model']] = true;
+                }
+            }
+            ksort($out, SORT_NATURAL | SORT_FLAG_CASE);
+            return array_map(function ($ms) { $k = array_keys($ms); natcasesort($k); return array_values($k); }, $out);
+        });
+    }
+
+    public function register(Request $r)
+    {
+        if ($r->session()->get('aw_cust')) {
+            return redirect('/account');
+        }
+        return $this->view($r, 'register', ['step' => 'form', 'cars' => self::carModels()]);
+    }
+
+    public function registerSend(Request $r)
+    {
+        $lang = $this->lang($r);
+        $d = $r->validate([
+            'name' => ['required', 'string', 'min:2', 'max:80'],
+            'phone' => ['required', 'string', 'max:20'],
+            'make' => ['required', 'string', 'max:40'],
+            'model' => ['required', 'string', 'max:60'],
+            'year' => ['nullable', 'integer', 'min:1960', 'max:' . (date('Y') + 1)],
+            'engine' => ['nullable', 'string', 'max:60'],
+            'plate' => ['required', 'string', 'min:3', 'max:20'],
+            'email' => ['nullable', 'email', 'max:120'],
+        ], [], ['name' => $this->t($r, 'Your name'), 'phone' => $this->t($r, 'Your phone number'), 'make' => $this->t($r, 'Make'), 'model' => $this->t($r, 'Model'), 'plate' => $this->t($r, 'Plate number')]);
+        $phone = Phone::normalize($d['phone']);
+        if (!Phone::valid($phone)) {
+            return back()->withInput()->withErrors(['phone' => $this->t($r, 'Type the 9 digits after +255, for example 712 345 678.')]);
+        }
+        if (!$this->smsOnOrFail()) {
+            return back()->withInput()->withErrors(['phone' => $this->t($r, 'Registering online is not open yet. Please call or WhatsApp us.')]);
+        }
+        $key = 'site-sms:' . Phone::digits9($phone);
+        $keyIp = 'site-sms-ip:' . $r->ip();
+        if (RateLimiter::tooManyAttempts($key, 3) || RateLimiter::tooManyAttempts($keyIp, 20)) {
+            $min = max(1, (int) ceil(max(RateLimiter::availableIn($key), RateLimiter::availableIn($keyIp)) / 60));
+            return back()->withInput()->withErrors(['phone' => $this->t($r, 'Too many codes asked for. Try again in :min minutes.', ['min' => $min])]);
+        }
+        // Already a customer: just sign them in with a code, no second record.
+        if ($this->findByPhone($phone)) {
+            return $this->sendCode($r->merge(['phone' => $phone]));
+        }
+        RateLimiter::hit($key, 15 * 60);
+        RateLimiter::hit($keyIp, 3600);
+        $code = (string) random_int(100000, 999999);
+        $reg = [
+            'name' => trim($d['name']), 'phone' => $phone, 'email' => trim((string) ($d['email'] ?? '')), 'lang' => $lang,
+            'car' => array_filter(['make' => $d['make'], 'model' => $d['model'], 'year' => isset($d['year']) ? (string) $d['year'] : '', 'engine' => trim((string) ($d['engine'] ?? '')), 'plate' => strtoupper(preg_replace('/\s+/', ' ', trim($d['plate'])))], fn ($v) => $v !== ''),
+        ];
+        Cache::put('site-reg:' . Phone::digits9($phone), ['reg' => $reg, 'hash' => Hash::make($code), 'tries' => 0], now()->addMinutes(self::CODE_MINUTES));
+        Sms::send($phone, $lang === 'sw'
+            ? "AutoWrench: namba yako ya kujisajili ni $code. Inaisha baada ya dakika " . self::CODE_MINUTES . '. Usimpe mtu yeyote.'
+            : "AutoWrench: your registration code is $code. It expires in " . self::CODE_MINUTES . ' minutes. Do not share it.');
+        $r->session()->put('site_reg_phone', $phone);
+        return redirect('/register/code');
+    }
+
+    private function smsOnOrFail(): bool
+    {
+        return Sms::on() || config('services.sms.driver') === 'log';
+    }
+
+    public function registerCode(Request $r)
+    {
+        if (!$r->session()->has('site_reg_phone')) {
+            return redirect('/register');
+        }
+        return $this->view($r, 'register', ['step' => 'code', 'phone' => $r->session()->get('site_reg_phone')]);
+    }
+
+    public function registerVerify(Request $r)
+    {
+        $r->validate(['code' => ['required', 'digits:6']]);
+        $phone = (string) $r->session()->get('site_reg_phone');
+        $ck = 'site-reg:' . Phone::digits9($phone);
+        $row = $phone ? Cache::get($ck) : null;
+        $fail = fn () => back()->withErrors(['code' => $this->t($r, 'That code is not right or has expired. Ask for a new code.')]);
+        if (!$row || $row['tries'] >= self::MAX_TRIES) {
+            return $fail();
+        }
+        if (!Hash::check((string) $r->input('code'), $row['hash'])) {
+            $row['tries']++;
+            Cache::put($ck, $row, now()->addMinutes(self::CODE_MINUTES));
+            return $fail();
+        }
+        Cache::forget($ck);
+        $reg = $row['reg'];
+        $c = $this->findByPhone($reg['phone']);
+        if (!$c) {
+            $c = St::save('customers', [
+                'id' => St::uid('cu'), 'name' => $reg['name'], 'phone' => $reg['phone'], 'email' => $reg['email'], 'cars' => [$reg['car']],
+                'code' => strtoupper(substr(bin2hex(random_bytes(4)), 0, 6)), 'createdAt' => St::now(), 'source' => 'Website', 'selfRegistered' => true, 'lang' => $reg['lang'],
+            ]);
+            $plate = St::slug($reg['car']['plate'] ?? '');
+            $other = null;
+            foreach (St::all('customers') as $o) {
+                if ($o['id'] !== $c['id'] && in_array($plate, array_map(fn ($x) => St::slug($x['plate'] ?? ''), $o['cars'] ?? []), true)) {
+                    $other = $o;
+                    break;
+                }
+            }
+            $car = trim(($reg['car']['make'] ?? '') . ' ' . ($reg['car']['model'] ?? ''));
+            St::save('notes', ['id' => St::uid('no'), 'title' => 'New customer registered online', 'text' => mb_substr($c['name'] . ' (' . $c['phone'] . ') registered on the website: ' . $car . ', ' . ($reg['car']['plate'] ?? '') . '.' . ($other ? ' Note: this plate is also on ' . ($other['name'] ?? 'another customer') . '.' : ''), 0, 500), 'link' => '#/customers', 'at' => St::now(), 'read' => false]);
+            $this->welcome($c);
+        }
+        $r->session()->regenerate();
+        $r->session()->forget(['site_reg_phone', 'site_phone', 'aw_me', 'aw_fundi']);
+        $r->session()->put('aw_cust', $c['id']);
+        return redirect('/account');
+    }
+
+    /** The welcome SMS, in the owner's wording when set (Settings > Message wording). */
+    private function welcome(array $c): void
+    {
+        if (!Sms::on()) {
+            return;
+        }
+        $biz = (St::get('settings', 'main') ?? [])['bizName'] ?? 'AutoWrench';
+        $site = rtrim((string) config('app.url'), '/');
+        $sw = ($c['lang'] ?? 'sw') === 'sw';
+        $first = explode(' ', trim((string) $c['name']))[0];
+        $text = \App\Support\SmsOutbox::tpl('welcome', $sw ? 'sw' : 'en', ['name' => $first, 'biz' => $biz, 'site' => $site])
+            ?? ($sw ? "Habari $first, karibu $biz. Fuatilia gari lako, ona bili na weka miadi kwenye $site - ingia kwa namba yako ya simu."
+                    : "Hello $first, welcome to $biz. Follow your car, see bills and book services at $site - sign in with your phone number.");
+        try {
+            \App\Support\SmsOutbox::queue($c['phone'], $text, ['event' => 'welcome', 'customer_id' => $c['id'], 'name' => $c['name'], 'ref_id' => $c['id'], 'quiet' => true]);
+        } catch (\Throwable $e) {
+            report($e);
+        }
+    }
+
     public function logout(Request $r)
     {
         $r->session()->forget(['aw_cust', 'site_phone']);

@@ -31,7 +31,7 @@ label{font-size:13px;color:var(--mut);font-weight:500}
       @unless ($smsOn)<div class="note">{{ $t('Sign-in by SMS code is being switched on. Until then, open the link we sent you by SMS or WhatsApp.') }}</div>@endunless
       <button class="btn btn-gold" {{ $smsOn ? '' : 'disabled style=opacity:.5;cursor:not-allowed' }}>{{ $t('Send me a code') }}{!! $I['arrow'] !!}</button>
     </form>
-    <a class="alt" href="/book">{{ $t('Not registered yet?') }} {{ $t('New customer? Book a service and your account is made for you.') }}</a>
+    <a class="alt" href="/register">{{ $t('New customer?') }} <b style="color:var(--gold2)">{{ $t('Register') }}</b></a>
   @else
     <h1>{{ $t('Enter the code') }}</h1><p class="mut">{{ $t('If :phone is registered with us, a code is on its way by SMS. It works for 10 minutes.', ['phone' => $phone]) }}</p>
     <form method="post" action="/login/code" style="margin-top:24px">@csrf

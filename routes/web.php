@@ -18,6 +18,10 @@ Route::get('login', [SiteController::class, 'login']);
 Route::post('login', [SiteController::class, 'sendCode']);
 Route::get('login/code', [SiteController::class, 'showCode']);
 Route::post('login/code', [SiteController::class, 'verify'])->middleware('throttle:10,1');
+Route::get('register', [SiteController::class, 'register']);
+Route::post('register', [SiteController::class, 'registerSend'])->middleware('throttle:20,1');
+Route::get('register/code', [SiteController::class, 'registerCode']);
+Route::post('register/code', [SiteController::class, 'registerVerify'])->middleware('throttle:10,1');
 Route::post('logout', [SiteController::class, 'logout']);
 Route::get('account', [SiteController::class, 'account']);
 // The staff app (owner and staff only)

@@ -57,6 +57,7 @@
 .cta h2{font-size:clamp(28px,4vw,44px);margin-bottom:10px}
 .cta p{color:var(--mut);font-size:17px}
 @media (max-width:620px){.cta{padding:42px 26px}}
+.reg-l{margin-top:18px;color:var(--mut);font-size:15px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.reg-l a{display:inline-flex;align-items:center;gap:8px;color:#E8DFC4}.reg-l a:hover{color:var(--gold2)}.reg-l b{color:var(--gold2)}.reg-l svg{width:17px;height:17px}
 </style>
 @endpush
 @section('main')
@@ -70,6 +71,7 @@
     @endif
     <p class="lead">{{ $t('Expert servicing, honest fixed prices and genuine spare parts. Book online in a minute and follow your car from your phone.') }}</p>
     <div class="ctas"><a class="btn btn-gold" href="/book">{!! $I['cal'] !!}{{ $t('Book a service') }}</a><a class="btn btn-line" href="/parts">{!! $I['box'] !!}{{ $t('Find a part') }}</a></div>
+    @unless ($cust)<p class="reg-l"><a href="/register">{!! $I['user'] !!}{{ $t('New customer?') }} <b>{{ $t('Register') }}</b></a> · <a href="/login">{{ $t('My account') }}</a></p>@endunless
     <div class="stats">
       <div><b>{{ $biz['bays'] }}</b><span>{{ $t('Service bays') }}</span></div>
       <div><b>{{ sprintf('%d–%d', $biz['from'], $biz['to']) }}</b><span>{{ $t('Open every day') }}</span></div>
