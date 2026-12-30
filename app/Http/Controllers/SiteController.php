@@ -343,7 +343,7 @@ class SiteController extends Controller
             }
             $car = trim(($reg['car']['make'] ?? '') . ' ' . ($reg['car']['model'] ?? ''));
             St::save('notes', ['id' => St::uid('no'), 'title' => 'New customer registered online', 'text' => mb_substr($c['name'] . ' (' . $c['phone'] . ') registered on the website: ' . $car . ', ' . ($reg['car']['plate'] ?? '') . '.' . ($other ? ' Note: this plate is also on ' . ($other['name'] ?? 'another customer') . '.' : ''), 0, 500), 'link' => '#/customers', 'at' => St::now(), 'read' => false]);
-            $this->welcome($c);
+            self::welcome($c);
         }
         $r->session()->regenerate();
         $r->session()->forget(['site_reg_phone', 'site_phone', 'aw_me', 'aw_fundi']);
@@ -352,7 +352,7 @@ class SiteController extends Controller
     }
 
     /** The welcome SMS, in the owner's wording when set (Settings > Message wording). */
-    private function welcome(array $c): void
+    public static function welcome(array $c): void
     {
         if (!Sms::on()) {
             return;

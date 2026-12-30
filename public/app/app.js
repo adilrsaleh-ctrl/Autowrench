@@ -131,7 +131,7 @@
     if (!AW.me) { app.innerHTML = loginView(); bindLogin(); return; }
     refreshMe(); if (!AW.me) return;
     let pg = AW.pages[r.key];
-    if (!pg || !allowed(pg)) { const f = firstPage(); if ('#/' + r.key !== f) { location.replace(f); return; } pg = AW.pages[f.slice(2)]; }
+    if (!pg || !allowed(pg)) { const f = firstPage(); if ('#/' + r.key !== f) { if (AW.srv) { history.replaceState(null, '', location.pathname + location.search + f); AW.render(); } else location.replace(f); return; } pg = AW.pages[f.slice(2)]; }
     const scroll = lastKey === r.key + r.arg ? window.scrollY : 0;
     let body;
     try { body = pg.render(r); if (AW.pageReportBar) body += AW.pageReportBar(pg.key, r); } catch (e) { console.error(e); body = AW.top(pg.title) + AW.empty('Something went wrong on this page', String(e && e.message || e)); }

@@ -601,6 +601,7 @@ class AppController extends Controller
                     'id' => St::uid('cu'), 'name' => trim($d['name']), 'phone' => '+255 ' . substr($pk, 0, 3) . ' ' . substr($pk, 3, 3) . ' ' . substr($pk, 6, 3),
                     'email' => '', 'cars' => [$car], 'code' => strtoupper(substr(bin2hex(random_bytes(4)), 0, 6)), 'createdAt' => St::now(), 'source' => 'Online', 'lang' => $d['lang'] ?? 'sw',
                 ]);
+                SiteController::welcome($cust);
             } elseif (!in_array(St::slug($plate), array_map(fn ($x) => St::slug($x['plate'] ?? ''), $cust['cars'] ?? []), true)) {
                 $cust['cars'] = array_merge($cust['cars'] ?? [], [$car]);
                 $cust = St::save('customers', $cust);

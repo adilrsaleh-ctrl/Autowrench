@@ -48,6 +48,8 @@
   .pt-chip.on{background:#F6C945;color:#15130F;border-color:transparent}
   .pt-scroll{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px}
   .pt-scroll::-webkit-scrollbar{display:none}
+.pt-scroll{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:40px}
+@media(min-width:600px){.pt-scroll{margin:0;padding:0 40px 2px 0}}
   .pt-search{position:relative;margin:14px 0}
   .pt-search input{width:100%;box-sizing:border-box;min-height:50px;border-radius:999px;border:1px solid rgba(255,240,200,.16);background:rgba(255,248,230,.06);color:#FFF8E6;padding:0 18px 0 46px;font:500 14px Inter;outline:none}
   .pt-search input::placeholder{color:#8C826D} .pt-search input:focus{border-color:#E9B93A;box-shadow:0 0 0 3px rgba(233,185,58,.18)}
@@ -118,7 +120,7 @@
     const q = s.q.trim().toLowerCase(); if (q) list = list.filter((x) => (x.name + ' ' + x.cat).toLowerCase().includes(q)); if (s.cat !== 'All') list = list.filter((x) => x.cat === s.cat);
     const groups = (s.cat === 'All' ? cats : [s.cat]).map((c) => [c, list.filter((x) => x.cat === c)]).filter((g) => g[1].length);
     return `<div class="pt-scroll" style="margin-bottom:6px">${['All'].concat(cats).map((c) => `<button class="pt-chip ${s.cat === c ? 'on' : ''}" data-cat="${esc(c)}">${esc(c === 'All' ? T('All') : c)}</button>`).join('')}</div>` +
-      (groups.length ? groups.slice(0, limit || 99).map(([c, xs]) => `<div class="pt-lbl">${esc(c)}</div><div class="pt-g" style="padding:4px 14px">${xs.map((x) => `<button class="pt-svc" data-svc="${x.id}"><span class="pt-ico">${icon(SICON[x.cat] || 'wrench', 18)}</span><span style="flex:1;min-width:0"><b style="display:block;color:#FFF8E6;font-weight:600">${esc(x.name)}</b><span class="pt-mut">${AW.fmtMin(x.minutes).replace('min', ui().lang === 'sw' ? 'dk' : 'min')}${(x.parts || []).length ? ' · ' + x.parts.length + ' ' + T('Parts').toLowerCase() : ''}</span></span><span class="pt-price">${P(x.price)}</span></button>`).join('')}</div>`).join('') : `<div class="pt-g pt-mut" style="margin-top:12px">${T('Nothing yet')}</div>`);
+      (groups.length ? groups.slice(0, limit || 99).map(([c, xs]) => `<div class="pt-lbl">${esc(c)}</div><div class="pt-g" style="padding:4px 14px">${xs.map((x) => `<button class="pt-svc" data-svc="${x.id}"><span class="pt-ico">${icon(SICON[x.cat] || 'wrench', 18)}</span><span style="flex:1;min-width:0"><b style="display:block;color:#FFF8E6;font-weight:600">${esc(x.name)}</b><span class="pt-mut">${AW.fmtMin(x.minutes).replace('min', ui().lang === 'sw' ? 'dk' : 'min')}${(x.parts || []).length ? ' · ' + x.parts.length + ' ' + (x.parts.length === 1 && ui().lang !== 'sw' ? 'part' : T('Parts').toLowerCase()) : ''}</span></span><span class="pt-price">${P(x.price)}</span></button>`).join('')}</div>`).join('') : `<div class="pt-g pt-mut" style="margin-top:12px">${T('Nothing yet')}</div>`);
   }
   function serviceDetail(r) {
     const s = ui(), x = AW.service(s.svcId); if (!x) { s.svcId = ''; return ''; }
