@@ -129,7 +129,7 @@
   AW.invPaid = (i) => sum(i.payments || [], (p) => p.amount);
   AW.invDue = (i) => Math.max(0, (i.total || 0) - AW.invPaid(i));
   AW.invProfit = (i) => (i.total || 0) - (i.vat || 0) - (i.cost || 0);
-  AW.nextNo = (col, prefix) => { const n = AW.all(col).reduce((a, x) => Math.max(a, Number(String(x.no || '').replace(/\D/g, '')) || 0), 0) + 1; return prefix + String(n).padStart(4, '0'); };
+  AW.nextNo = (col, prefix) => { const n = AW.allRaw(col).reduce((a, x) => Math.max(a, Number(String(x.no || '').replace(/\D/g, '')) || 0), 0) + 1; return prefix + String(n).padStart(4, '0'); };
   AW.inRange = (t, from, to) => t >= from && t < to;
   AW.sampleAt = (now, d, r) => { const s = new Date(now - d * 86400000); s.setHours(8, 0, 0, 0); let at = s.getTime() + Math.floor(r() * 13 * 60) * 60000; if (at > now - 600000) at = Math.max(s.getTime() - 3600000 + 3600000, now - 600000 - Math.floor(r() * 60) * 60000); return at; };
   AW.periodStart = (kind, base) => { const d = new Date(base || Date.now()); d.setHours(0, 0, 0, 0); if (kind === 'week') { const k = (d.getDay() + 6) % 7; d.setDate(d.getDate() - k); } if (kind === 'month') d.setDate(1); if (kind === 'year') { d.setMonth(0, 1); } return d.getTime(); };
@@ -279,7 +279,7 @@
   };
   AW.removeSample = async () => {
     for (const c of ['staff', 'suppliers', 'customers', 'invoices', 'jobs', 'bookings', 'purchases', 'money', 'parts', 'fundis', 'commissions', 'ledger', 'payouts', 'shifts', 'returns', 'quotes', 'specials', 'lost', 'holds']) {
-      const rows = AW.all(c).filter((x) => x.sample);
+      const rows = AW.allRaw(c).filter((x) => x.sample);
       for (let i = 0; i < rows.length; i += 20) await Promise.all(rows.slice(i, i + 20).map((x) => AW.del(c, x.id)));
     }
   };

@@ -142,7 +142,9 @@
     })));
     return 'shared';
   };
-  AW.all = (c) => Object.values(S[c] || {});
+  AW.allRaw = (c) => Object.values(S[c] || {});
+  /* cancelled job cards and voided invoices stay saved but are left out of every list, total and report; use AW.allRaw to see them */
+  AW.all = (c) => { const v = Object.values(S[c] || {}); return c === 'jobs' ? v.filter((x) => x.status !== 'Cancelled') : c === 'invoices' ? v.filter((x) => !x.void) : v; };
   AW.get = (c, id) => (S[c] || {})[id];
   AW.put = async function (c, obj) {
     delete obj._failed;
