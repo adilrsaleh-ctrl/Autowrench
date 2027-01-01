@@ -1,4 +1,4 @@
-@extends('site.layout', ['title' => $t('Services and prices') . ' · ' . $biz['name'], 'desc' => $t('Prices are for labour. Parts, if needed, are priced separately and you approve them first.')])
+@extends($L ?? 'site.layout', ['title' => $t('Services and prices') . ' · ' . $biz['name'], 'desc' => $t('Prices are for labour. Parts, if needed, are priced separately and you approve them first.')])
 @push('head')
 <style>
 .cats{position:sticky;top:72px;z-index:20;background:rgba(250,248,243,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #ECE6D6;padding:14px 0}

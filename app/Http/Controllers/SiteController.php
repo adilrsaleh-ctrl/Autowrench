@@ -82,15 +82,46 @@ class SiteController extends Controller
         return $data['groups'] ?? [];
     }
 
+    /** The new website is shown only to browsers that opened /preview, until the owner approves it. */
+    public static function isPreview(Request $r): bool
+    {
+        return $r->cookie('aw_preview') === '1';
+    }
+
+    public function preview(Request $r)
+    {
+        cookie()->queue('aw_preview', '1', 60 * 24 * 60);
+        return redirect('/');
+    }
+
+    public function previewOff(Request $r)
+    {
+        cookie()->queue(cookie()->forget('aw_preview'));
+        return redirect('/');
+    }
+
+    /** Where to go after signing in: the page that asked for it (only pages of this site). */
+    private function next(Request $r): string
+    {
+        $n = (string) $r->session()->pull('site_next', '/account');
+        return preg_match('#^/(?!/)[A-Za-z0-9/_\-?=&.]*$#', $n) ? $n : '/account';
+    }
+
     private function view(Request $r, string $name, array $more = [])
     {
         $lang = $this->lang($r);
+        $pv = self::isPreview($r);
+        if ($pv && view()->exists('site2.' . $name)) {
+            $name = '../site2/' . $name;
+        }
+        $more['L'] = $pv ? 'site2.layout' : 'site.layout';
+        $more['preview'] = $pv;
         $biz = self::biz();
         $more['waLink'] = fn (string $text = '') => $biz['wa'] ? 'https://wa.me/' . $biz['wa'] . ($text !== '' ? '?text=' . rawurlencode($text) : '') : '';
         $more['tzs'] = fn ($n) => 'TZS ' . number_format((float) $n);
         $more['dur'] = fn ($m) => $m >= 60 ? (intdiv((int) $m, 60) . ' ' . \App\Support\SiteText::t($lang, 'h') . ($m % 60 ? ' ' . ($m % 60) . ' ' . \App\Support\SiteText::t($lang, 'min') : '')) : ((int) $m . ' ' . \App\Support\SiteText::t($lang, 'min'));
-        $res = response()->view('site.' . $name, array_merge([
-            'lang' => $lang, 'biz' => $biz, 'page' => $name, 'I' => \App\Support\SiteIcons::I, 't' => fn (string $en, array $v = []) => \App\Support\SiteText::t($lang, $en, $v),
+        $res = response()->view(str_starts_with($name, '../site2/') ? 'site2.' . substr($name, 9) : 'site.' . $name, array_merge([
+            'lang' => $lang, 'biz' => $biz, 'page' => str_replace('../site2/', '', $name), 'I' => \App\Support\SiteIcons::I, 't' => fn (string $en, array $v = []) => \App\Support\SiteText::t($lang, $en, $v),
             'cust' => $r->session()->get('aw_cust') ? St::get('customers', $r->session()->get('aw_cust')) : null,
             'smsOn' => Sms::on(),
         ], $more));
@@ -131,6 +162,9 @@ class SiteController extends Controller
 
     public function parts(Request $r)
     {
+        if (self::isPreview($r)) {
+            return $this->appPage($r, 'parts');
+        }
         return $this->view($r, 'parts', ['groups' => self::partGroups()]);
     }
 
@@ -216,7 +250,7 @@ class SiteController extends Controller
         $r->session()->regenerate();
         $r->session()->forget(['site_phone', 'aw_me', 'aw_fundi']);
         $r->session()->put('aw_cust', $c['id']);
-        return redirect('/account');
+        return redirect($this->next($r));
     }
 
     /* ---------------- new customers register themselves: details, then the SMS code, then their account ---------------- */
@@ -348,7 +382,7 @@ class SiteController extends Controller
         $r->session()->regenerate();
         $r->session()->forget(['site_reg_phone', 'site_phone', 'aw_me', 'aw_fundi']);
         $r->session()->put('aw_cust', $c['id']);
-        return redirect('/account');
+        return redirect($this->next($r));
     }
 
     /** The welcome SMS, in the owner's wording when set (Settings > Message wording). */
@@ -381,6 +415,13 @@ class SiteController extends Controller
     /** Booking: a signed-in customer books from their own page, with their cars already there. */
     public function book(Request $r)
     {
+        if (self::isPreview($r)) {
+            if (!$this->signedIn($r)) {
+                $r->session()->put('site_next', '/book');
+                return $this->view($r, 'needreg');
+            }
+            return $this->appPage($r, 'book');
+        }
         if ($r->session()->get('aw_cust') && St::get('customers', $r->session()->get('aw_cust'))) {
             return redirect('/account');
         }
@@ -395,7 +436,30 @@ class SiteController extends Controller
             $r->session()->forget('aw_cust');
             return redirect('/login');
         }
+        if (self::isPreview($r)) {
+            return $this->appPage($r, 'account');
+        }
         return app(AppController::class)->page($r, '#/portal/' . ($c['code'] ?? $c['id']));
+    }
+
+    private function signedIn(Request $r): ?array
+    {
+        $id = $r->session()->get('aw_cust');
+        return $id ? St::get('customers', $id) : null;
+    }
+
+    /** A website page whose middle part is live (booking, my account, parts for my car), run by /app/site.js in the browser. */
+    private function appPage(Request $r, string $mode)
+    {
+        $files = ['data.js', 'cars.js', 'supplier_winners.js', 'core.js', 'biz.js', 'shop.js', 'svchist.js', 'site.js'];
+        $v = [];
+        foreach ($files as $f) {
+            $v[$f] = (int) @filemtime(public_path('app/' . $f));
+        }
+        if ($mode === 'parts' && !$this->signedIn($r)) {
+            $r->session()->put('site_next', '/parts');
+        }
+        return $this->view($r, 'app', ['mode' => $mode, 'js' => $v, 'reserveDays' => AppController::reserveDays()]);
     }
 
     /** Links in messages: with SMS sign-in switched on they go to the sign-in page. */

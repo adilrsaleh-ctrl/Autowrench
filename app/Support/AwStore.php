@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\DB;
  */
 class AwStore
 {
-    public const COLS = ['settings', 'staff', 'customers', 'services', 'parts', 'bookings', 'jobs', 'invoices', 'purchases', 'suppliers', 'notes', 'money', 'fundis', 'commissions', 'ledger', 'payouts', 'shifts', 'returns', 'quotes', 'specials', 'lost', 'holds', 'audit', 'messages', 'links', 'expenses', 'petty', 'assets', 'payroll', 'loans'];
+    public const COLS = ['settings', 'staff', 'customers', 'services', 'parts', 'bookings', 'jobs', 'invoices', 'purchases', 'suppliers', 'notes', 'money', 'fundis', 'commissions', 'ledger', 'payouts', 'shifts', 'returns', 'quotes', 'specials', 'lost', 'holds', 'reserves', 'audit', 'messages', 'links', 'expenses', 'petty', 'assets', 'payroll', 'loans'];
 
     /** collections only an owner may change */
     public const OWNER_ONLY = ['settings', 'staff'];
@@ -190,7 +190,11 @@ class AwStore
             $out['settings'][$id] = $s;
         }
         $out['services'] = self::all('services');
+        $held = self::reservedQty();
         foreach (self::all('parts') as $id => $p) {
+            if (isset($p['qty'])) {
+                $p['qty'] = max(0, (float) $p['qty'] - ($held[$id] ?? 0));
+            }
             $out['parts'][$id] = self::publicPart($p);
         }
         foreach (self::all('staff') as $id => $s) {
@@ -211,6 +215,24 @@ class AwStore
             $out['jobs'][$id] = ['id' => $id, 'bay' => $j['bay'], 'status' => $j['status'] ?? '', 'timer' => $j['timer'] ?? null, 'lines' => $lines, 'custId' => ''];
         }
         return $out;
+    }
+
+    /** A reservation still holds its part while it is 'Reserved' and its days are not over. */
+    public static function reserveActive(array $x): bool
+    {
+        return ($x['status'] ?? '') === 'Reserved' && (int) ($x['until'] ?? 0) > self::now();
+    }
+
+    /** How many of each part are kept aside for customers who reserved online. */
+    public static function reservedQty(): array
+    {
+        $m = [];
+        foreach (self::all('reserves') as $x) {
+            if (self::reserveActive($x)) {
+                $m[$x['partId'] ?? ''] = ($m[$x['partId'] ?? ''] ?? 0) + max(1, (int) ($x['qty'] ?? 1));
+            }
+        }
+        return $m;
     }
 
     public static function publicPart(array $p): array
@@ -247,6 +269,12 @@ class AwStore
         foreach (self::all('links') as $lid => $l) {
             if (($l['custId'] ?? '') === $id) {
                 $out['links'][$lid] = $l;
+            }
+        }
+        $out['reserves'] = [];
+        foreach (self::all('reserves') as $rid => $x) {
+            if (($x['custId'] ?? '') === $id) {
+                $out['reserves'][$rid] = $x;
             }
         }
         return $out;

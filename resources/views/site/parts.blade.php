@@ -1,4 +1,4 @@
-@extends('site.layout', ['title' => $t('Spare parts') . ' · ' . $biz['name'], 'desc' => $t('Brakes, filters, suspension, engine parts and more. Tell us your car and we will find the right part.')])
+@extends($L ?? 'site.layout', ['title' => $t('Spare parts') . ' · ' . $biz['name'], 'desc' => $t('Brakes, filters, suspension, engine parts and more. Tell us your car and we will find the right part.')])
 @push('head')
 <style>
 .pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}

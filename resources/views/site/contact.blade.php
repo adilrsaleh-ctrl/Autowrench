@@ -1,4 +1,4 @@
-@extends('site.layout', ['title' => $t('Contact') . ' · ' . $biz['name']])
+@extends($L ?? 'site.layout', ['title' => $t('Contact') . ' · ' . $biz['name']])
 @section('main')
 @include('site._pagehead', ['eyebrow' => $t('Contact'), 'h1' => $t('Visit us'), 'lead' => $biz['address']])
 <section style="padding-top:10px"><div class="wrap">

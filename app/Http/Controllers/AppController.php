@@ -610,7 +610,10 @@ class AppController extends Controller
         if (!$cust) {
             return $this->deny('Not found', 404);
         }
-        $b = array_intersect_key($d['booking'], array_flip(['plate', 'vehicle', 'variantId', 'svcIds', 'parts', 'minutes', 'date', 'start', 'bay', 'tech']));
+        $b = array_intersect_key($d['booking'], array_flip(['plate', 'vehicle', 'variantId', 'svcIds', 'parts', 'minutes', 'date', 'start', 'bay', 'tech', 'note']));
+        if (isset($b['note'])) {
+            $b['note'] = mb_substr(trim((string) $b['note']), 0, 300);
+        }
         $b = array_merge($b, ['id' => St::uid('bo'), 'custId' => $cust['id'], 'name' => $cust['name'], 'phone' => $cust['phone'], 'status' => 'Requested', 'source' => 'Online', 'createdAt' => St::now()]);
         if (!$cid) {
             $b['plate'] = $car['plate'];
@@ -623,6 +626,82 @@ class AppController extends Controller
         }
         RateLimiter::hit($key, 3600);
         return response()->json(['ok' => true, 'booking' => $b]);
+    }
+
+    /* ---------------- parts reserved online: kept aside a few days, paid at the shop ---------------- */
+
+    public static function reserveDays(): int
+    {
+        $s = St::get('settings', 'main') ?? [];
+        return max(1, min(14, (int) (($s['shop'] ?? [])['reserveDays'] ?? 3)));
+    }
+
+    /** A signed-in customer keeps a part that is in stock. The price and stock are checked here, never taken from the browser. */
+    public function reserve(Request $r): JsonResponse
+    {
+        $cid = $r->session()->get('aw_cust');
+        $c = $cid ? St::get('customers', $cid) : null;
+        if (!$c) {
+            return $this->deny('Sign in first', 401);
+        }
+        $d = $r->validate(['partId' => 'required|string|max:80', 'qty' => 'nullable|integer|min:1|max:10', 'plate' => 'nullable|string|max:20', 'vehicle' => 'nullable|string|max:120']);
+        $key = 'aw-reserve:' . $cid;
+        if (RateLimiter::tooManyAttempts($key, 20)) {
+            return $this->deny('Too many reservations today. Please call us.', 429);
+        }
+        $p = St::validId($d['partId']) ? St::get('parts', $d['partId']) : null;
+        if (!$p || !empty($p['hidden'])) {
+            return $this->deny('This part is not available', 404);
+        }
+        $qty = (int) ($d['qty'] ?? 1);
+        $mine = 0;
+        foreach (St::all('reserves') as $x) {
+            if (($x['custId'] ?? '') === $cid && St::reserveActive($x)) {
+                $mine++;
+                if (($x['partId'] ?? '') === $p['id']) {
+                    return response()->json(['ok' => true, 'reserve' => $x, 'again' => true]);
+                }
+            }
+        }
+        if ($mine >= 10) {
+            return $this->deny('You already have 10 parts kept for you. Collect them first.', 422);
+        }
+        $free = (float) ($p['qty'] ?? 0) - (St::reservedQty()[$p['id']] ?? 0);
+        $price = (float) ($p['price'] ?? 0);
+        if ($free < $qty) {
+            return $this->deny('Sorry, this part is not in stock any more', 409);
+        }
+        if ($price <= 0) {
+            return $this->deny('Ask us for the price of this part', 422);
+        }
+        $days = self::reserveDays();
+        $x = St::save('reserves', [
+            'id' => St::uid('rs'), 'custId' => $cid, 'name' => $c['name'] ?? '', 'phone' => $c['phone'] ?? '',
+            'partId' => $p['id'], 'number' => $p['number'] ?? '', 'type' => $p['type'] ?? '', 'brand' => $p['brand'] ?? '',
+            'qty' => $qty, 'price' => $price, 'total' => $price * $qty, 'plate' => strtoupper(trim((string) ($d['plate'] ?? ''))), 'vehicle' => mb_substr((string) ($d['vehicle'] ?? ''), 0, 120),
+            'status' => 'Reserved', 'at' => St::now(), 'until' => St::now() + $days * 86400000, 'days' => $days, 'source' => 'Website',
+        ]);
+        St::save('notes', ['id' => St::uid('no'), 'title' => 'Part reserved online', 'text' => mb_substr(($c['name'] ?? '') . ' (' . ($c['phone'] ?? '') . ') reserved ' . $qty . ' x ' . trim(($p['type'] ?? '') . ' ' . ($p['number'] ?? '')) . ' (TZS ' . number_format($price * $qty) . '). Keep it aside until ' . date('D j M', (int) ($x['until'] / 1000)) . '. They pay at the shop.', 0, 500), 'link' => '#/orders', 'at' => St::now(), 'read' => false]);
+        RateLimiter::hit($key, 86400);
+        return response()->json(['ok' => true, 'reserve' => $x]);
+    }
+
+    /** The customer no longer needs a part they reserved. */
+    public function reserveCancel(Request $r): JsonResponse
+    {
+        $cid = $r->session()->get('aw_cust');
+        $x = St::validId((string) $r->input('id')) ? St::get('reserves', (string) $r->input('id')) : null;
+        if (!$cid || !$x || ($x['custId'] ?? '') !== $cid) {
+            return $this->deny('Not found', 404);
+        }
+        if (($x['status'] ?? '') === 'Reserved') {
+            $x['status'] = 'Cancelled';
+            $x['cancelledAt'] = St::now();
+            $x['cancelledBy'] = 'customer';
+            $x = St::save('reserves', $x);
+            St::save('notes', ['id' => St::uid('no'), 'title' => 'Reservation cancelled', 'text' => mb_substr(($x['name'] ?? '') . ' no longer needs ' . trim(($x['type'] ?? '') . ' ' . ($x['number'] ?? '')) . '. It can go back on the shelf.', 0, 500), 'link' => '#/orders', 'at' => St::now(), 'read' => false]);
+        }
+        return response()->json(['ok' => true, 'reserve' => $x]);
     }
 
     /* ---------------- report links (#/r/<token>) ---------------- */

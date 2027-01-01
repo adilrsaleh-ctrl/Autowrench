@@ -1,4 +1,4 @@
-@extends('site.layout', ['title' => $biz['name'] . ' · ' . $t('Car service and spare parts in :city', ['city' => config('site.city')])])
+@extends($L ?? 'site.layout', ['title' => $biz['name'] . ' · ' . $t('Car service and spare parts in :city', ['city' => config('site.city')])])
 @push('head')
 <style>
 .hero{padding:0;min-height:calc(100svh - 72px);display:flex;align-items:center;overflow:hidden;isolation:isolate}

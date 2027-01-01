@@ -58,7 +58,7 @@
   AW.icon = (k, s, w) => `<svg width="${s || 18}" height="${s || 18}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w || 1.8}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[k] || P.box}"></path></svg>`;
 
   /* ---------- data store: shared db when available, browser storage otherwise ---------- */
-  const COLS = ['settings', 'staff', 'customers', 'services', 'parts', 'bookings', 'jobs', 'invoices', 'purchases', 'suppliers', 'notes', 'money', 'fundis', 'commissions', 'ledger', 'payouts', 'shifts', 'returns', 'quotes', 'specials', 'lost', 'holds', 'audit', 'messages', 'links'];
+  const COLS = ['settings', 'staff', 'customers', 'services', 'parts', 'bookings', 'jobs', 'invoices', 'purchases', 'suppliers', 'notes', 'money', 'fundis', 'commissions', 'ledger', 'payouts', 'shifts', 'returns', 'quotes', 'specials', 'lost', 'holds', 'reserves', 'audit', 'messages', 'links'];
   const S = (AW.S = {}); COLS.forEach((c) => (S[c] = {}));
   let db = null, live = false, listeners = [];
   AW.onChange = (fn) => listeners.push(fn);

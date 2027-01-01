@@ -1,4 +1,4 @@
-@extends('site.layout', ['title' => $t('Sign in') . ' · ' . $biz['name']])
+@extends($L ?? 'site.layout', ['title' => $t('Sign in') . ' · ' . $biz['name']])
 @push('head')<meta name="robots" content="noindex">
 <style>
 .auth{min-height:calc(100svh - 72px);display:grid;place-items:center;padding:60px 0}

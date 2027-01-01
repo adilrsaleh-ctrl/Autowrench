@@ -9,6 +9,9 @@ use Illuminate\Support\Facades\Route;
 // The AutoWrench app screens (public/app) and their server side
 // The public website for customers
 Route::get('/', [SiteController::class, 'home']);
+// private preview of the new website: only browsers that opened /preview see it
+Route::get('preview', [SiteController::class, 'preview']);
+Route::get('preview/off', [SiteController::class, 'previewOff']);
 Route::get('services', [SiteController::class, 'services_']);
 Route::get('parts', [SiteController::class, 'parts']);
 Route::get('contact', [SiteController::class, 'contact']);
@@ -44,6 +47,8 @@ Route::prefix('api')->group(function () {
     Route::get('portal/{ref}', [AppController::class, 'portalHello'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
     Route::post('portal-open', [AppController::class, 'portalOpen']);
     Route::post('book', [AppController::class, 'book']);
+    Route::post('reserve', [AppController::class, 'reserve'])->middleware('throttle:30,1');
+    Route::post('reserve-cancel', [AppController::class, 'reserveCancel'])->middleware('throttle:30,1');
     Route::get('link/{token}', [AppController::class, 'link'])->where('token', '[A-Za-z0-9]{6,64}');
     Route::post('fundi-join', [AppController::class, 'fundiJoin']);
     Route::post('fundi-login', [AppController::class, 'fundiLogin']);
