@@ -179,13 +179,13 @@
         if (s.specialId) { const so = AW.get('specials', s.specialId); if (so) await AW.put('specials', Object.assign({}, so, { status: 'Collected', invId: inv.id, collectedAt: Date.now() })); }
         if (s.quoteId) { const qo = AW.get('quotes', s.quoteId); if (qo) await AW.put('quotes', Object.assign({}, qo, { status: 'Sold', invId: inv.id })); }
         if (f) await AW.accrueInvoice(inv);
-        AW.ui.pos = newCart(); AW.render(); soldModal(inv);
+        AW.ui.pos = newCart(); AW.render(); soldModal(inv, AW.can('payments') ? Math.max(0, paid - T.total) : 0);
       };
     }
   });
-  const soldModal = (inv) => {
+  const soldModal = (inv, change) => {
     const f = inv.fundiId && AW.fundi(inv.fundiId); const comm = f ? sum(AW.all('commissions').filter((c) => c.invId === inv.id), (c) => c.amount) : 0;
-    const change = sum(inv.payments || [], (p) => p.amount) - inv.total;
+    change = change || 0;
     AW.modal(AW.mhead('Sold', `${inv.no} · ${tzs(inv.total)}`) + `<div class="card cream" style="padding:14px;margin-bottom:14px"><div class="row"><b class="grow">${esc(inv.name)}</b><b class="num">${tzs(inv.total)}</b></div><div class="tiny muted">${(inv.payments || []).map((p) => esc(p.method) + ' ' + num(p.amount)).join(' · ')}${change > 0 ? ' · change ' + num(change) : ''}</div>${f ? `<div class="tiny" style="margin-top:6px">Commission for ${esc(f.name)}: <b class="num">${tzs(comm)}</b> pending${f.status !== 'Active' ? ' (on hold until the manager approves this fundi)' : ', ready to pay after ' + AW.fundiSet().returnDays + ' day'}</div>` : ''}</div>
       <div class="row wrap" style="gap:8px;justify-content:flex-end"><button class="btn line" data-r80>${icon('print', 15)} Receipt 80 mm</button>${AW.can('invoices_view') ? `<a class="btn line" href="#/invoice/${inv.id}">${icon('inv', 15)} A4 invoice</a>` : ''}${f && f.phone ? `<a class="btn line" href="${AW.waLink(f.phone, AW.fundiMsg(f, 'sale', { no: inv.no, total: inv.total, comm }))}" target="_blank" rel="noopener" data-wa>${icon('send', 15)} Tell the fundi</a>` : ''}<button class="btn gold" data-close>Next sale</button></div>`, { nofocus: true, bind: (m) => {
       m.querySelector('[data-r80]').onclick = () => AW.saveFile(`${inv.no}-receipt.html`, AW.receipt80(inv));

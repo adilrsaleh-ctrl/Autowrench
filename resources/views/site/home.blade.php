@@ -34,7 +34,10 @@
 .light .svc-card .row{border-color:#F0EBDD}
 .svc-card .cat{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#A67C0E;font-weight:600}
 .svc-card .dur{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:#7A7262}
-.svc-card .dur svg{width:15px;height:15px}
+.svc-card .dur svg{width:15px;height:15px;flex:none}
+.svc-card .dur{white-space:nowrap}
+.svc-card .row{flex-wrap:wrap}
+.svc-card .row>:last-child{margin-left:auto;text-align:right}
 .why .card h3{font-size:19px;margin-bottom:10px}
 .why .card p{color:var(--mut);font-size:14.5px}
 .steps{counter-reset:s}

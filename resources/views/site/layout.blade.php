@@ -82,7 +82,7 @@ img{max-width:100%;display:block}
   .mnav .btn{margin-top:14px}
   .hd-r .book{display:none}
 }
-@media (max-width:420px){.brand small{display:none}.hd .wrap{gap:12px}}
+@media (max-width:420px){.brand small{display:none}.hd .wrap{gap:8px}.brand{flex-shrink:1;gap:8px}.brand img{width:34px;height:34px}.brand b{font-size:16px;letter-spacing:.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>span{min-width:0;overflow:hidden}.brand b{display:block}.hd-r{gap:6px}.lang a{padding:6px 8px}.burger summary{width:40px;height:40px}}
 /* sections */
 section{padding:96px 0;position:relative}
 .sec-h{max-width:720px;margin-bottom:46px}

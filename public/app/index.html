@@ -254,7 +254,7 @@ a.card{display:block;text-decoration:none;color:inherit}
 .vs.goldv{background:var(--goldgrad);color:var(--ink)}
 .sharebar{height:14px;border-radius:999px;background:var(--gold2);overflow:hidden}
 .sharebar i{display:block;height:100%;background:var(--ink);border-radius:999px 0 0 999px;animation:growX .9s cubic-bezier(.2,.8,.2,1) both;transform-origin:left}
-@media (max-width:1100px){[data-dash2],[data-jgrid],[data-posgrid],[data-cmgrid],[data-msgrid],[data-mgrid],[data-stgrid]{grid-template-columns:minmax(0,1fr)!important}.cartc{position:static!important}}
+@media (max-width:1100px){[data-dash2],[data-jgrid],[data-fgrid],[data-posgrid],[data-cmgrid],[data-msgrid],[data-mgrid],[data-stgrid]{grid-template-columns:minmax(0,1fr)!important}.cartc{position:static!important}}
 @media (max-width:900px){[data-catgrid],[data-vsgrid],[data-pgrid]{grid-template-columns:minmax(0,1fr)!important}.photo-big{max-width:180px}.a4{padding:22px 16px}.tl{min-width:calc(110px + var(--cols)*56px)}.tl-h,.tl-r{grid-template-columns:110px 1fr}}
 @media print{body{background:#fff}.side,.top .btn,.burger,.toasts{display:none!important}.main{padding:0;border-radius:0;background:#fff}.top{display:none}.a4{box-shadow:none;max-width:none;padding:0}.shell{display:block}}
 
@@ -303,6 +303,9 @@ body{overflow-wrap:break-word}
 .pe-l{display:flex;gap:10px;align-items:flex-start;flex:1 1 260px;min-width:0}.pe-l>svg{flex:none;margin-top:2px;color:var(--gold,#C99A2E)}.pe-l>div{min-width:0}.pe-l .tiny{overflow-wrap:anywhere}
 .pe-per{display:flex;flex-direction:column;gap:3px;flex:0 1 170px;min-width:0}.pe-per select{min-height:38px}
 .pe-btns{display:flex;gap:8px;flex:0 0 auto}
+.li.nl{flex-wrap:wrap}.li-act{display:flex;gap:6px;align-items:center;margin-left:auto;flex:none}
+@media (max-width:600px){.li.nl>.grow{flex:1 1 calc(100% - 64px)}.li-act{width:100%;justify-content:flex-end}.seg{flex-wrap:wrap;border-radius:18px}.top>.row.wrap{max-width:100%}[data-bays]{grid-template-columns:minmax(0,1fr)!important}}
+.baycard .num{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:560px){.pe-per{flex:1 1 100%}.pe-btns{flex:1 1 100%}.pe-btns .btn{flex:1}}
 </style>
 <div id="app"><div style="min-height:100vh;display:grid;place-items:center;color:#CFC4A8;font:500 14px Inter,sans-serif">Loading AutoWrench…</div></div>

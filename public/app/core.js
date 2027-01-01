@@ -219,6 +219,8 @@
     if (opts && opts.bind) opts.bind(modalEl);
     return modalEl;
   };
+  /* copy text; falls back to the old way when the browser blocks the clipboard */
+  AW.copy = (text) => { const old = () => { try { const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:-100px;opacity:0'; document.body.appendChild(t); t.select(); const ok = document.execCommand('copy'); t.remove(); AW.toast(ok ? 'Copied' : 'Copy is blocked here. Select the text instead.'); } catch (e) { AW.toast('Copy is blocked here. Select the text instead.'); } }; try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(() => AW.toast('Copied'), old); else old(); } catch (e) { old(); } };
   AW.closeModal = () => { if (modalEl) { modalEl.remove(); modalEl = null; } };
   AW.mhead = (title, sub) => `<div class="mhead"><div class="grow"><h2>${esc(title)}</h2>${sub ? `<div class="muted tiny" style="margin-top:3px">${esc(sub)}</div>` : ''}</div><button class="btn line icon" data-close aria-label="Close">${AW.icon('x', 16)}</button></div>`;
   AW.confirm = (title, text, yes) => new Promise((res) => {
