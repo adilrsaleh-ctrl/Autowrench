@@ -1,0 +1,382 @@
+!BMW
+@1 Series
+#E81 / E87 / E82 / E88
+2004-2011|E87 116i / 118i|1.6-2.0 petrol N45 / N46
+2004-2011|E87 120i|2.0 petrol N46 / N43
+2004-2011|E87 118d / 120d|2.0 diesel M47 / N47
+2007-2013|E82 135i|3.0 twin-turbo petrol N54 / N55
+#F20 / F21
+2011-2019|F20 116i / 118i|1.5-1.6 turbo petrol N13 / B38
+2011-2019|F20 120i / 125i|1.6-2.0 turbo petrol N13 / B48
+2011-2019|F20 116d / 118d / 120d|1.5-2.0 diesel N47 / B37 / B47
+2012-2019|F20 M135i / M140i|3.0 turbo petrol N55 / B58
+#F40
+2019-|F40 118i|1.5 turbo petrol B38
+2019-|F40 120i / 128ti|2.0 turbo petrol B48
+2019-|F40 118d / 120d|2.0 diesel B47
+2019-|F40 M135i|2.0 turbo petrol B48 (M135i xDrive)
+grades: 116i, 118i, 120i, 118d, 120d, M Sport, Sport
+@1 Series M
+#E82
+2011-2012|E82 1M|3.0 twin-turbo petrol N54
+grades: 1M Coupe
+@2 Series
+#F22 / F23 / F45 / F46
+2014-2021|F22 220i / 230i|2.0 turbo petrol N20 / B48
+2014-2021|F22 M235i / M240i|3.0 turbo petrol N55 / B58
+2014-2021|F45 218i / 220i|1.5-2.0 turbo petrol B38 / B48 (Active Tourer)
+2014-2021|F45 218d / 220d|2.0 diesel B47
+#G42 / U06 / F44
+2019-|F44 218i / 220i|1.5-2.0 turbo petrol B38 / B48 (Gran Coupe)
+2021-|G42 230i|2.0 turbo petrol B48
+2021-|G42 M240i|3.0 turbo petrol B58
+2022-|U06 218i / 220i|1.5 turbo petrol B38 (Active Tourer)
+2022-|U06 225e|1.5 plug-in hybrid B38
+grades: 218i, 220i, 230i, M235i, M240i, Active Tourer, Gran Tourer, Gran Coupe
+@3 Series
+#E36
+1990-2000|E36 316i / 318i|1.6-1.9 petrol M40 / M43 / M44
+1990-2000|E36 320i / 325i / 328i|2.0-2.8 petrol M50 / M52 (6-cyl)
+1990-2000|E36 318tds / 325tds|1.7-2.5 diesel M41 / M51
+#E46
+1998-2006|E46 316i / 318i|1.8-2.0 petrol N42 / N46
+1998-2006|E46 320i / 325i / 330i|2.2-3.0 petrol M54 (6-cyl)
+1998-2006|E46 318d / 320d / 330d|2.0-3.0 diesel M47 / M57
+#E90 / E91 / E92 / E93
+2005-2012|E90 316i / 318i / 320i|1.6-2.0 petrol N45 / N46 / N43
+2005-2012|E90 325i / 330i|2.5-3.0 petrol N52 / N53
+2005-2012|E90 335i|3.0 twin-turbo petrol N54 / N55
+2005-2012|E90 318d / 320d|2.0 diesel M47 / N47
+2005-2012|E90 325d / 330d / 335d|3.0 diesel M57 / N57
+#F30 / F31 / F34
+2012-2019|F30 316i / 320i|1.6-2.0 turbo petrol N13 / N20 / B48
+2012-2019|F30 328i / 330i|2.0 turbo petrol N20 / B46 / B48
+2012-2019|F30 335i / 340i|3.0 turbo petrol N55 / B58
+2012-2019|F30 318d / 320d|2.0 diesel N47 / B47
+2012-2019|F30 330d / 335d|3.0 diesel N57
+2015-2019|F30 330e|2.0 plug-in hybrid B48
+#G20 / G21
+2019-|G20 318i / 320i / 330i|2.0 turbo petrol B48
+2019-|G20 M340i|3.0 turbo petrol B58
+2019-|G20 318d / 320d|2.0 diesel B47
+2019-|G20 330d|3.0 diesel B57
+2019-|G20 330e|2.0 plug-in hybrid B48
+grades: 316i, 318i, 320i, 325i, 328i, 330i, 335i, 320d, 330d, M Sport, Luxury, Sport
+@3 Series GT
+#F34
+2013-2020|F34 320i / 328i|2.0 turbo petrol N20 / B48
+2013-2020|F34 335i / 340i|3.0 turbo petrol N55 / B58
+2013-2020|F34 320d / 330d|2.0-3.0 diesel N47 / B47 / N57
+grades: 320i GT, 328i GT, 335i GT, 320d GT, M Sport
+@4 Series
+#F32 / F33 / F36
+2013-2020|F32 420i / 428i / 430i|2.0 turbo petrol N20 / B48
+2013-2020|F32 435i / 440i|3.0 turbo petrol N55 / B58
+2013-2020|F32 420d / 430d|2.0-3.0 diesel N47 / B47 / N57
+#G22 / G23 / G26
+2020-|G22 420i / 430i|2.0 turbo petrol B48
+2020-|G22 M440i|3.0 turbo petrol B58
+2020-|G22 420d|2.0 diesel B47
+2021-|G26 i4|Electric (see i4)
+grades: 420i, 430i, 440i, M440i, Coupe, Convertible, Gran Coupe, M Sport
+@5 Series
+#E39
+1995-2003|E39 520i / 523i / 525i / 528i / 530i|2.0-3.0 petrol M52 / M54 (6-cyl)
+1995-2003|E39 535i / 540i|3.5-4.4 petrol M62 V8
+1995-2003|E39 525d / 530d|2.5-3.0 diesel M57
+#E60 / E61
+2003-2010|E60 520i / 523i / 525i / 530i|2.0-3.0 petrol M54 / N52 / N53
+2003-2010|E60 535i|3.0 twin-turbo petrol N54
+2003-2010|E60 545i / 550i|4.4-4.8 petrol N62 V8
+2003-2010|E60 520d / 525d / 530d|2.0-3.0 diesel M47 / N47 / M57
+#F10 / F11 / F07
+2010-2017|F10 520i / 528i|2.0 turbo petrol N20
+2010-2017|F10 523i / 528i (6-cyl)|2.5-3.0 petrol N52 / N53
+2010-2017|F10 535i|3.0 turbo petrol N55
+2010-2017|F10 550i|4.4 twin-turbo petrol N63 V8
+2010-2017|F10 520d / 525d|2.0 diesel N47 / B47
+2010-2017|F10 530d / 535d|3.0 diesel N57
+2011-2016|F10 ActiveHybrid 5|3.0 hybrid N55
+#G30 / G31
+2017-2023|G30 520i / 530i|2.0 turbo petrol B46 / B48
+2017-2023|G30 540i|3.0 turbo petrol B58
+2017-2023|G30 M550i|4.4 twin-turbo petrol N63 V8
+2017-2023|G30 520d / 530d|2.0-3.0 diesel B47 / B57
+2017-2023|G30 530e|2.0 plug-in hybrid B48
+#G60 / G61
+2023-|G60 520i / 530i|2.0 turbo petrol B48
+2023-|G60 520d|2.0 mild hybrid diesel B47
+2023-|G60 i5|Electric, eDrive40 / M60
+2023-|G60 530e / 550e|2.0-3.0 plug-in hybrid B48 / B58
+grades: 520i, 523i, 525i, 528i, 530i, 535i, 540i, 550i, 520d, 530d, M Sport, Luxury
+@5 Series GT
+#F07
+2009-2017|F07 535i|3.0 turbo petrol N55
+2009-2017|F07 550i|4.4 twin-turbo petrol N63 V8
+2009-2017|F07 530d|3.0 diesel N57
+grades: 535i GT, 550i GT, 530d GT
+@6 Series
+#E63 / E64
+2003-2010|E63 630i|3.0 petrol N52
+2003-2010|E63 645Ci / 650i|4.4-4.8 petrol N62 V8
+2003-2010|E63 635d|3.0 diesel M57
+#F12 / F13 / F06
+2011-2018|F12 640i|3.0 turbo petrol N55
+2011-2018|F12 650i|4.4 twin-turbo petrol N63 V8
+2011-2018|F12 640d|3.0 diesel N57
+grades: 630i, 640i, 650i, 640d, Coupe, Convertible, Gran Coupe
+@6 Series GT
+#G32
+2017-2024|G32 630i|2.0 turbo petrol B48
+2017-2024|G32 640i|3.0 turbo petrol B58
+2017-2024|G32 620d / 630d|2.0-3.0 diesel B47 / B57
+grades: 630i GT, 640i GT, 630d GT, M Sport
+@7 Series
+#E38
+1994-2001|E38 728i / 730i|2.8-3.0 petrol M52 / M60
+1994-2001|E38 735i / 740i|3.5-4.4 petrol M62 V8
+1994-2001|E38 750i|5.4 petrol M73 V12
+1994-2001|E38 730d / 740d|2.9-3.9 diesel M57 / M67
+#E65 / E66
+2001-2008|E65 730i / 735i|3.0-3.6 petrol N52 / N62
+2001-2008|E65 740i / 745i / 750i|4.0-4.8 petrol N62 V8
+2001-2008|E65 760i|6.0 petrol N73 V12
+2001-2008|E65 730d / 745d|3.0-4.4 diesel M57 / M67
+#F01 / F02
+2008-2015|F01 730i / 740i|3.0 petrol N52 / N54 / N55
+2008-2015|F01 750i|4.4 twin-turbo petrol N63 V8
+2008-2015|F01 760i|6.0 twin-turbo petrol N74 V12
+2008-2015|F01 730d / 740d / 750d|3.0 diesel N57
+2010-2015|F04 ActiveHybrid 7|4.4-3.0 hybrid N63 / N55
+#G11 / G12
+2015-2022|G11 730i|2.0 turbo petrol B48
+2015-2022|G11 740i|3.0 turbo petrol B58
+2015-2022|G11 750i|4.4 twin-turbo petrol N63 V8
+2015-2022|G11 M760i|6.6 twin-turbo petrol N74 V12
+2015-2022|G11 730d / 740d|3.0 diesel B57
+2016-2022|G11 740e / 745e|2.0-3.0 plug-in hybrid B48 / B58
+#G70
+2022-|G70 735i / 740i|3.0 turbo mild hybrid B58
+2022-|G70 740d|3.0 mild hybrid diesel B57
+2022-|G70 i7|Electric (see i7)
+2022-|G70 750e|3.0 plug-in hybrid B58
+grades: 730i, 735i, 740i, 750i, 760i, 730d, 740Li, M Sport
+@8 Series
+#E31
+1990-1999|E31 840Ci|4.0-4.4 petrol M60 / M62 V8
+1990-1999|E31 850i|5.0-5.4 petrol M70 / M73 V12
+#G14 / G15 / G16
+2018-|G15 840i|3.0 turbo petrol B58
+2018-|G15 M850i|4.4 twin-turbo petrol N63 V8
+2018-|G15 840d|3.0 diesel B57
+grades: 840i, M850i, 840d, Coupe, Convertible, Gran Coupe
+@i3
+#I01
+2013-2022|I01|Electric, 22-42 kWh battery
+2013-2018|I01 REx|Electric with range extender W20 (0.65 petrol)
+grades: i3, i3s, REx
+@i4
+#G26
+2021-|G26 eDrive35 / eDrive40|Electric, rear motor
+2021-|G26 M50|Electric, two motors (AWD)
+grades: eDrive35, eDrive40, M50
+@i7
+#G70
+2022-|G70 eDrive50 / xDrive60|Electric
+2023-|G70 M70|Electric, two motors
+grades: eDrive50, xDrive60, M70
+@i8
+#I12 / I15
+2014-2020|I12|1.5 turbo plug-in hybrid B38
+grades: Coupe, Roadster
+@iX
+#I20
+2021-|I20 xDrive40 / xDrive50|Electric, two motors
+2021-|I20 M60|Electric, two motors
+grades: xDrive40, xDrive50, M60
+@iX1
+#U11
+2022-|U11 eDrive20 / xDrive30|Electric
+grades: eDrive20, xDrive30
+@iX3
+#G08
+2020-|G08|Electric, rear motor, 80 kWh battery
+grades: Premier, M Sport
+@M2
+#F87
+2016-2021|F87|3.0 turbo petrol N55 / S55
+#G87
+2023-|G87|3.0 twin-turbo petrol S58
+grades: M2, M2 Competition, M2 CS
+@M3
+#E36 / E46
+1992-2006|E36 / E46 M3|3.0-3.2 petrol S50 / S52 / S54
+#E90 / E92
+2007-2013|E92 M3|4.0 petrol S65 V8
+#F80
+2014-2018|F80|3.0 twin-turbo petrol S55
+#G80
+2020-|G80|3.0 twin-turbo petrol S58
+grades: M3, Competition, CS
+@M4
+#F82 / F83
+2014-2020|F82|3.0 twin-turbo petrol S55
+#G82 / G83
+2020-|G82|3.0 twin-turbo petrol S58
+grades: M4, Competition, CSL
+@M5
+#E39 / E60
+1998-2010|E39 / E60 M5|4.9-5.0 petrol S62 V8 / S85 V10
+#F10
+2011-2017|F10 M5|4.4 twin-turbo petrol S63 V8
+#F90
+2017-2024|F90|4.4 twin-turbo petrol S63 V8
+#G90
+2024-|G90|4.4 plug-in hybrid S68 V8
+grades: M5, Competition, CS
+@M6
+#E63 / F13
+2005-2010|E63 M6|5.0 petrol S85 V10
+2012-2018|F13 M6|4.4 twin-turbo petrol S63 V8
+grades: Coupe, Convertible, Gran Coupe
+@M8
+#F91 / F92 / F93
+2019-|F92|4.4 twin-turbo petrol S63 V8
+grades: M8, Competition
+@X1
+#E84
+2009-2015|E84 sDrive18i / 20i|2.0 petrol N46 / N20
+2009-2015|E84 xDrive25i / 28i|2.0-3.0 petrol N52 / N20
+2009-2015|E84 18d / 20d|2.0 diesel N47
+#F48
+2015-2022|F48 sDrive18i|1.5 turbo petrol B38
+2015-2022|F48 sDrive20i / xDrive25i|2.0 turbo petrol B48
+2015-2022|F48 18d / 20d|2.0 diesel B47
+2019-2022|F48 xDrive25e|1.5 plug-in hybrid B38
+#U11
+2022-|U11 sDrive18i / 20i|1.5 turbo petrol B38
+2022-|U11 xDrive23i|2.0 turbo petrol B48
+2022-|U11 18d / 20d|2.0 diesel B47
+2022-|U11 xDrive25e / 30e|1.5 plug-in hybrid B38
+grades: sDrive18i, sDrive20i, xDrive20i, xDrive25i, 18d, 20d, M Sport
+@X2
+#F39
+2017-2023|F39 sDrive18i|1.5 turbo petrol B38
+2017-2023|F39 sDrive20i / M35i|2.0 turbo petrol B48
+2017-2023|F39 18d / 20d|2.0 diesel B47
+#U10
+2023-|U10 sDrive20i|1.5 turbo petrol B38
+2023-|U10 M35i|2.0 turbo petrol B48
+grades: sDrive18i, sDrive20i, M35i, M Sport
+@X3
+#E83
+2003-2010|E83 2.0i|2.0 petrol N46
+2003-2010|E83 2.5i / 3.0i|2.5-3.0 petrol M54 / N52
+2003-2010|E83 2.0d / 3.0d|2.0-3.0 diesel M47 / N47 / M57
+#F25
+2010-2017|F25 xDrive20i / 28i|2.0 turbo petrol N20
+2010-2017|F25 xDrive28i / 35i (6-cyl)|3.0 petrol N52 / N55
+2010-2017|F25 xDrive20d|2.0 diesel N47 / B47
+2010-2017|F25 xDrive30d / 35d|3.0 diesel N57
+#G01
+2017-2024|G01 xDrive20i / 30i|2.0 turbo petrol B46 / B48
+2017-2024|G01 M40i|3.0 turbo petrol B58
+2017-2024|G01 xDrive20d|2.0 diesel B47
+2017-2024|G01 xDrive30d|3.0 diesel B57
+2019-2024|G01 xDrive30e|2.0 plug-in hybrid B48
+#G45
+2024-|G45 20 / 20d|2.0 mild hybrid B48 / B47
+2024-|G45 M50|3.0 mild hybrid B58
+2024-|G45 30e|2.0 plug-in hybrid B48
+grades: xDrive20i, xDrive28i, xDrive30i, xDrive35i, M40i, xDrive20d, xDrive30d, M Sport
+@X3 M
+#F97
+2019-2024|F97|3.0 twin-turbo petrol S58
+grades: X3 M, Competition
+@X4
+#F26
+2014-2018|F26 xDrive20i / 28i|2.0 turbo petrol N20
+2014-2018|F26 xDrive35i|3.0 turbo petrol N55
+2014-2018|F26 xDrive20d / 30d|2.0-3.0 diesel N47 / B47 / N57
+#G02
+2018-|G02 xDrive20i / 30i|2.0 turbo petrol B48
+2018-|G02 M40i|3.0 turbo petrol B58
+2018-|G02 xDrive20d / 30d|2.0-3.0 diesel B47 / B57
+grades: xDrive20i, xDrive28i, xDrive30i, M40i, xDrive20d, M Sport
+@X5
+#E53
+1999-2006|E53 3.0i|3.0 petrol M54
+1999-2006|E53 4.4i / 4.6is / 4.8is|4.4-4.8 petrol M62 / N62 V8
+1999-2006|E53 3.0d|3.0 diesel M57
+#E70
+2006-2013|E70 xDrive30i|3.0 petrol N52
+2006-2013|E70 xDrive35i|3.0 turbo petrol N54 / N55
+2006-2013|E70 4.8i / xDrive50i|4.4-4.8 petrol N62 / N63 V8
+2006-2013|E70 xDrive30d / 35d / 40d|3.0 diesel M57 / N57
+#F15
+2013-2018|F15 xDrive35i|3.0 turbo petrol N55
+2013-2018|F15 xDrive50i|4.4 twin-turbo petrol N63 V8
+2013-2018|F15 xDrive25d / 30d / 40d|2.0-3.0 diesel N47 / B47 / N57
+2015-2018|F15 xDrive40e|2.0 plug-in hybrid N20
+#G05
+2018-|G05 xDrive40i|3.0 turbo petrol B58
+2018-|G05 M50i / M60i|4.4 twin-turbo petrol N63 V8
+2018-|G05 xDrive30d / 40d|3.0 diesel B57
+2019-|G05 xDrive45e / 50e|3.0 plug-in hybrid B58
+grades: xDrive30i, xDrive35i, xDrive40i, xDrive50i, xDrive30d, xDrive40d, M50d, M Sport
+@X5 eDrive
+#F15 / G05
+2015-2018|F15 xDrive40e|2.0 plug-in hybrid N20
+2019-|G05 xDrive45e / 50e|3.0 plug-in hybrid B58
+grades: xDrive40e, xDrive45e, xDrive50e
+@X5 M
+#E70 / F85 / F95
+2009-2013|E70 X5 M|4.4 twin-turbo petrol S63 V8
+2014-2018|F85|4.4 twin-turbo petrol S63 V8
+2019-|F95|4.4 twin-turbo petrol S63 V8
+grades: X5 M, Competition
+@X6
+#E71
+2008-2014|E71 xDrive35i|3.0 turbo petrol N54 / N55
+2008-2014|E71 xDrive50i|4.4 twin-turbo petrol N63 V8
+2008-2014|E71 xDrive30d / 40d|3.0 diesel M57 / N57
+#F16
+2014-2019|F16 xDrive35i|3.0 turbo petrol N55
+2014-2019|F16 xDrive50i|4.4 twin-turbo petrol N63 V8
+2014-2019|F16 xDrive30d / 40d|3.0 diesel N57
+#G06
+2019-|G06 xDrive40i|3.0 turbo petrol B58
+2019-|G06 M50i / M60i|4.4 twin-turbo petrol N63 V8
+2019-|G06 xDrive30d|3.0 diesel B57
+grades: xDrive35i, xDrive40i, xDrive50i, xDrive30d, M50d, M Sport
+@X6 M
+#E71 / F86 / F96
+2009-2014|E71 X6 M|4.4 twin-turbo petrol S63 V8
+2015-2019|F86|4.4 twin-turbo petrol S63 V8
+2020-|F96|4.4 twin-turbo petrol S63 V8
+grades: X6 M, Competition
+@X7
+#G07
+2019-|G07 xDrive40i|3.0 turbo petrol B58
+2019-|G07 M50i / M60i|4.4 twin-turbo petrol N63 V8
+2019-|G07 xDrive30d / 40d|3.0 diesel B57
+grades: xDrive40i, M50i, M60i, xDrive30d, Alpina XB7
+@XM
+#G09
+2023-|G09|4.4 plug-in hybrid S68 V8
+grades: XM, Label Red
+@Z3
+#E36/7
+1995-2002|E36/7 1.8 / 1.9|1.8-1.9 petrol M43 / M44
+1995-2002|E36/7 2.0 / 2.8 / 3.0|2.0-3.0 petrol M52 / M54
+grades: Roadster, Coupe, M Roadster
+@Z4
+#E85 / E86
+2002-2008|E85 2.0i / 2.2i / 2.5i / 3.0i|2.0-3.0 petrol N46 / M54 / N52
+#E89
+2009-2016|E89 sDrive20i / 28i|2.0 turbo petrol N20
+2009-2016|E89 sDrive23i / 30i / 35i|2.5-3.0 petrol N52 / N54
+#G29
+2018-|G29 sDrive20i / 30i|2.0 turbo petrol B48
+2018-|G29 M40i|3.0 turbo petrol B58
+grades: sDrive20i, sDrive30i, sDrive35i, M40i

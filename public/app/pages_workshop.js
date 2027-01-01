@@ -30,12 +30,13 @@
   /* ---------- vehicle picker (make > model > variant) ---------- */
   AW.carFields = (car) => {
     car = car || {}; const makes = AW.makes(); const make = car.make || ''; const models = make ? AW.models(make) : []; const model = car.model || '';
-    const vs = make && model ? AW.variants().filter((v) => v.make === make && v.model === model) : [];
+    const cur = AW.vPick(car.variantId); const vs = make && model ? AW.vlist(make, model, cur) : []; const gr = make && model ? AW.grades(make, model) : [];
     return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">
       ${AW.field('Plate number', 'plate', car.plate, 'placeholder="T 123 ABC" style="text-transform:uppercase"')}
       <label class="field"><span>Make</span><select class="in" name="make" data-carmake><option value="">Choose make</option>${makes.map((m) => `<option ${m === make ? 'selected' : ''}>${esc(m)}</option>`).join('')}<option value="Other" ${make === 'Other' ? 'selected' : ''}>Other</option></select></label>
       <label class="field"><span>Model</span>${make === 'Other' ? `<input class="in" name="model" value="${esc(model)}">` : `<select class="in" name="model" data-carmodel><option value="">Choose model</option>${models.map((m) => `<option ${m === model ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select>`}</label>
-      <label class="field"><span>Variant (engine, years)</span><select class="in" name="variantId"><option value="">Not sure</option>${vs.map((v) => `<option value="${v.id}" ${v.id === car.variantId ? 'selected' : ''}>${esc(AW.vj(String(v.chassis||'').split(' / ')[0], v.engine, v.years))}</option>`).join('')}</select></label>
+      <label class="field" style="grid-column:1/-1"><span>Year and engine</span><select class="in" name="variantId"><option value="">Not sure</option>${vs.map((v) => `<option value="${v.id}" ${v.id === cur ? 'selected' : ''}>${esc(AW.vopt(v))}</option>`).join('')}</select></label>
+      ${make && model ? `<label class="field"><span>Grade <span class="muted">(optional)</span></span><input class="in" name="grade" list="grl-${esc(AW.slug(make + model))}" value="${esc(car.grade || '')}" placeholder="${esc(gr.slice(0, 2).join(', ') || 'e.g. G, Sport')}"><datalist id="grl-${esc(AW.slug(make + model))}">${gr.map((g) => `<option value="${esc(g)}">`).join('')}</datalist></label>` : ''}
     </div>`;
   };
   AW.bindCarFields = (root, rerender) => {
@@ -72,7 +73,7 @@
         h += `<div class="card cream" style="padding:14px;margin-bottom:14px"><div class="row"><span class="av">${esc(AW.initials(c.name))}</span><div class="grow"><b>${esc(c.name)}</b><div class="tiny muted">${esc(c.phone || '')}</div></div>${preset && preset.custId ? '' : `<button class="btn ghost sm" data-chg>Change</button>`}</div>
           <div class="row wrap" style="margin-top:12px;gap:6px">${(c.cars || []).map((x, i) => `<button class="chip ${i === st.carIdx && !st.addCar ? 'on' : ''}" data-car="${i}">${icon('car', 14)} ${esc(AW.carLabel(x))}</button>`).join('')}${st.addCar ? '' : `<button class="btn line sm" data-addcar>${icon('plus', 14)} Add new car</button>`}</div>
           ${st.addCar ? `<div data-ac style="margin-top:12px;padding:12px;border:1px dashed var(--line);border-radius:14px;background:#fff"><b style="display:block;margin-bottom:8px">New car for ${esc(c.name)}</b>${AW.carFields(st.addCar)}<div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn line sm" data-acx>Cancel</button><button class="btn dark sm" data-acs>Save car</button></div></div>` : ''}
-          ${car.variantId && !st.addCar ? `<div class="tiny muted" style="margin-top:8px">${esc(AW.vj(AW.vlabel(AW.variant(car.variantId)), AW.variant(car.variantId).years))}</div>` : ''}</div>
+          ${car.variantId && !st.addCar ? `<div class="tiny muted" style="margin-top:8px">${esc(AW.vj(car.make + ' ' + car.model, AW.vopt(AW.variant(car.variantId)), car.grade))}</div>` : ''}</div>
           <div class="field" style="margin-bottom:8px"><span>Services</span></div><div class="row wrap" style="gap:6px;margin-bottom:10px"><button class="chip ${st.svcCat ? '' : 'on'}" data-scat="">All</button>${svcCats.map((g) => { const n = st.svc.filter((id) => (AW.service(id) || {}).cat === g).length; return `<button class="chip ${st.svcCat === g ? 'on' : ''}" data-scat="${esc(g)}">${esc(g)}${n ? ` <b>${n}</b>` : ''}</button>`; }).join('')}</div>${AW.searchBox('svq', 'Search services', st.svcQ)}
           <div style="max-height:230px;overflow:auto;margin:8px 0 12px;border:1px solid var(--line);border-radius:14px;padding:4px 10px;background:#fff">${svcs.map((s) => `<label class="li" style="cursor:pointer"><input type="checkbox" data-svc="${s.id}" ${st.svc.includes(s.id) ? 'checked' : ''} style="accent-color:#15130F;width:17px;height:17px"><div class="grow"><b style="font-weight:600">${esc(s.name)}</b><div class="tiny muted">${esc(s.cat)} · ${AW.fmtMin(s.minutes)}${s.machine ? ' · ' + esc(s.machine) : ''}</div></div><span class="num">${s.price ? tzs(s.price) : 'Free'}</span></label>`).join('')}</div>
           <div class="row tiny muted" style="margin-bottom:12px"><span class="grow">${chosen.length} chosen · about ${AW.fmtMin(mins)}</span><b class="num" style="color:var(--ink);font-size:14px">${tzs(sum(chosen, (s) => s.price))}</b></div>
@@ -99,7 +100,7 @@
       const ncs = box.querySelector('[data-ncsave]'); if (ncs) ncs.onclick = async () => {
         const o = AW.formData(ncr); if (!o.name.trim()) return AW.toast('Enter the customer name'); if (!AW.phoneOk(o.phone)) return AW.toast('Enter the customer\'s 9-digit phone number after +255. A customer cannot be registered without it.');
         if (o.plate && AW.custByPlate(o.plate)) return AW.toast('That plate is already registered to ' + AW.custByPlate(o.plate).name);
-        const cust = await AW.put('customers', { name: o.name.trim(), phone: AW.fullPhone(o.phone), email: o.email.trim(), cars: o.plate ? [{ plate: o.plate.toUpperCase().trim(), make: o.make, model: o.model, variantId: o.variantId }] : [], code: Math.random().toString(36).slice(2, 8).toUpperCase(), createdAt: Date.now() });
+        const cust = await AW.put('customers', { name: o.name.trim(), phone: AW.fullPhone(o.phone), email: o.email.trim(), cars: o.plate ? [{ plate: o.plate.toUpperCase().trim(), make: o.make, model: o.model, variantId: o.variantId, grade: (o.grade || '').trim() }] : [], code: Math.random().toString(36).slice(2, 8).toUpperCase(), createdAt: Date.now() });
         st.custId = cust.id; st.newCust = null; st.step = 2; AW.toast('Customer registered'); paint();
       };
       const chg = box.querySelector('[data-chg]'); if (chg) chg.onclick = () => { st.step = 1; st.custId = ''; paint('#nwq'); };
@@ -111,7 +112,7 @@
         const o = AW.formData(acr); const plate = (o.plate || '').toUpperCase().trim();
         if (!plate) return AW.toast('Enter the plate number');
         const other = AW.custByPlate(plate); if (other) return AW.toast('That plate is already registered to ' + other.name);
-        const cc = AW.clone(AW.get('customers', st.custId)); cc.cars = (cc.cars || []).concat({ plate, make: o.make || '', model: o.model || '', variantId: o.variantId || '' });
+        const cc = AW.clone(AW.get('customers', st.custId)); cc.cars = (cc.cars || []).concat({ plate, make: o.make || '', model: o.model || '', variantId: o.variantId || '', grade: (o.grade || '').trim() });
         await AW.put('customers', cc); st.carIdx = cc.cars.length - 1; st.addCar = null; AW.toast('Car added to ' + cc.name); paint();
       };
       box.querySelectorAll('[data-scat]').forEach((b) => (b.onclick = () => { st.svcCat = b.dataset.scat; paint(); }));
@@ -304,7 +305,7 @@
         let ps = AW.parts(); const q = st.q.toLowerCase();
         if (q) ps = ps.filter((p) => (p.number + ' ' + p.type + ' ' + (p.other || '')).toLowerCase().includes(q)); else ps = car ? AW.partsFor(car.id) : AW.stock();
         ps.sort(by((p) => -(p.qty || 0)));
-        rows = ps.slice(0, 40).map((p) => `<button class="li pickrow" data-add="${p.id}">${p.photo ? `<img src="${p.photo}" alt="" class="thumb">` : `<span class="thumb ph">${icon('box', 16)}</span>`}<div class="grow"><b>${esc(p.type)}</b><div class="tiny muted">${esc(p.number)}${(p.fits || []).includes(j.variantId) ? ' · fits this car' : ''}</div></div><div style="text-align:right"><b class="num">${p.price ? tzs(AW.workshopPartPrice(p)) : 'No price'}</b><div class="tiny ${p.qty > 0 ? '' : 'muted'}">${p.qty > 0 ? p.qty + ' in stock' : 'Not in stock'}</div></div></button>`);
+        rows = ps.slice(0, 40).map((p) => `<button class="li pickrow" data-add="${p.id}">${p.photo ? `<img src="${p.photo}" alt="" class="thumb">` : `<span class="thumb ph">${icon('box', 16)}</span>`}<div class="grow"><b>${esc(p.type)}</b><div class="tiny muted">${esc(p.number)}${AW.fitsCar(p, j.variantId) ? ' · fits this car' : ''}</div></div><div style="text-align:right"><b class="num">${p.price ? tzs(AW.workshopPartPrice(p)) : 'No price'}</b><div class="tiny ${p.qty > 0 ? '' : 'muted'}">${p.qty > 0 ? p.qty + ' in stock' : 'Not in stock'}</div></div></button>`);
       }
       return AW.mhead(kind === 'service' ? 'Add a service' : 'Add a part', kind === 'part' && car ? 'Showing parts matched to ' + AW.vlabel(car) : '') + AW.searchBox('alq', kind === 'service' ? 'Search services' : 'Search part number or part type', st.q) + `<div class="list" style="margin-top:10px;max-height:52vh;overflow:auto">${rows.join('') || AW.empty(kind === 'part' ? 'No matched parts for this car yet' : 'Nothing found', kind === 'part' ? 'Search by part number, or match parts to this car in the Parts catalogue.' : '')}</div>`;
     };
@@ -369,7 +370,7 @@
       const ins = j.inspection || { items: {} }; const car = AW.variant(j.variantId);
       const total = AW.jobTotal(j); const inv = j.invoiceId && AW.get('invoices', j.invoiceId);
       const stepIdx = AW.JOB_STEPS.indexOf(j.status);
-      return AW.top(`${j.plate || 'No plate'} · ${j.vehicle || ''}`, `${esc(j.no)} · ${esc(j.name || 'Walk-in')}${j.phone ? ' · ' + esc(j.phone) : ''}${car ? ' · ' + esc(String(car.chassis||'').split(' / ')[0]) + ' ' + esc(car.engine) + ' ' + esc(car.years) : ''}`, `<a class="btn line" href="#/jobs">${icon('back', 16)} All jobs</a>${AW.canCancelJob() && !cancelled ? `<button class="btn ghost" data-jcancel>${icon('trash', 15)} Cancel job card</button>` : ''}`) +
+      return AW.top(`${j.plate || 'No plate'} · ${j.vehicle || ''}`, `${esc(j.no)} · ${esc(j.name || 'Walk-in')}${j.phone ? ' · ' + esc(j.phone) : ''}${car ? ' · ' + esc(AW.vopt(car)) : ''}`, `<a class="btn line" href="#/jobs">${icon('back', 16)} All jobs</a>${AW.canCancelJob() && !cancelled ? `<button class="btn ghost" data-jcancel>${icon('trash', 15)} Cancel job card</button>` : ''}`) +
         (cancelled ? AW.jobCancelBanner(j) : '') +
         `<div class="steps" ${cancelled ? 'style="opacity:.45;pointer-events:none"' : ''}>${AW.JOB_STEPS.map((s, i) => `<button class="step ${i < stepIdx ? 'done' : ''} ${i === stepIdx ? 'on' : ''}" ${edit ? `data-step="${s}"` : 'disabled'}><i>${i < stepIdx ? icon('check', 12, 3) : i + 1}</i><span>${s}</span></button>`).join('')}</div>
         <div class="grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);margin-top:16px" data-jgrid>

@@ -102,7 +102,7 @@
     const idx = Math.min(s.shCar || 0, cars.length - 1); const car = cars[idx]; const h = AW.svcHistory(c, car.plate);
     const list = s.shType ? h.visits.filter((j) => AW.svcWorkType(j) === s.shType) : h.visits;
     const v = car.variantId && AW.variant ? AW.variant(car.variantId) : null;
-    const spec = [car.year, v && v.engine, car.colour].filter(Boolean).join(' \u00b7 ');
+    const spec = [car.year || (v && AW.yrs ? AW.yrs(v) : ''), v && v.engine, car.grade, car.colour].filter(Boolean).join(' \u00b7 ');
     let x = `<h2 style="font-size:26px;margin:0 0 4px">${Tw('Service history', T)}</h2><div class="pt-mut" style="margin-bottom:14px;overflow-wrap:anywhere">${esc(c.name)} \u00b7 ${esc(c.phone || '')}${c.phone2 ? ' \u00b7 ' + esc(c.phone2) : ''}</div>`;
     if (cars.length > 1) x += `<div class="sh-cars">${cars.map((cc, i) => `<button class="pt-chip ${i === idx ? 'on' : ''}" data-shcar="${i}">${esc(cc.plate || cc.model || 'Car')}</button>`).join('')}</div>`;
     x += `<div class="pt-g sh-hero"><div class="sh-top"><div style="min-width:0"><div class="sh-name">${esc([car.make, car.model].filter(Boolean).join(' ') || 'Car')}</div>${spec ? `<div class="sh-sub">${esc(spec)}</div>` : ''}</div>${car.plate ? `<span class="sh-plate">${esc(car.plate)}</span>` : ''}</div>

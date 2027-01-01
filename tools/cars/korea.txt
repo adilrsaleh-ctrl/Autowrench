@@ -1,0 +1,598 @@
+!Hyundai
+@Accent
+#X3 / LC
+1994-2005|X3 / LC 1.3 / 1.5 / 1.6|1.3-1.6 petrol G4EH / G4EB / G4ED
+2002-2005|LC 1.5 CRDi|1.5 diesel D3EA
+#MC
+2005-2011|MC 1.4 / 1.6|1.4-1.6 petrol G4EE / G4ED
+2005-2011|MC 1.5 CRDi|1.5 diesel D4FA
+#RB
+2010-2017|RB 1.4 / 1.6|1.4-1.6 petrol G4FA / G4FC
+2010-2017|RB 1.6 CRDi|1.6 diesel D4FB
+#HC / HCI
+2017-|HC 1.4 / 1.6|1.4-1.6 petrol G4LC / G4FG
+2017-|HC 1.6 CRDi|1.6 diesel D4FB
+grades: GL, GLS, GS, SE, Sedan, Hatchback
+@Verna
+#MC / RB / HCI / BN7i
+2005-2011|MC Verna|1.4-1.6 petrol G4EE / G4ED / 1.5 CRDi D4FA
+2011-2017|RB Verna|1.4-1.6 petrol G4FA / G4FC / 1.4-1.6 CRDi D4FC / D4FB
+2017-2023|HCI Verna|1.4-1.6 petrol G4LC / G4FG / 1.5 CRDi D4FE
+2023-|BN7i Verna|1.5 petrol G4FL / 1.5 turbo G4FP
+grades: E, EX, S, SX, SX(O)
+@Alcazar
+#SU2i
+2021-|SU2i 1.5 / 2.0|1.5 turbo petrol G4FP / 2.0 petrol G4NA
+2021-|SU2i 1.5 CRDi|1.5 diesel D4FE
+grades: Prestige, Platinum, Signature
+@Atos
+#MX
+1997-2014|MX 1.0 / 1.1|1.0-1.1 petrol G4HC / G4HG
+grades: GL, GLS, Prime
+@Santro
+#MX / AH2
+1998-2014|MX Santro|1.0-1.1 petrol G4HC / G4HG
+2018-2022|AH2 Santro|1.1 petrol G4HG
+grades: Era, Magna, Sportz, Asta
+@Aura
+#AI3
+2020-|AI3 1.2 Kappa|1.2 petrol G4LA
+2020-|AI3 1.0 turbo|1.0 turbo petrol G3LC
+2020-|AI3 1.2 CRDi|1.2 diesel D3FA
+grades: E, S, SX, SX(O)
+@Azera
+#TG / HG / IG
+2005-2011|TG 2.4 / 3.3|2.4 petrol G4KC / 3.3 V6 G6DB
+2011-2017|HG 2.4 / 3.0 / 3.3|2.4 petrol G4KJ / 3.0-3.3 V6 G6DG / G6DH
+2016-2022|IG 2.4 / 3.0 / 3.3|2.4 petrol G4KJ / 3.0-3.3 V6 G6DG / G6DH
+2019-2022|IG Hybrid|2.4 hybrid G4KK
+grades: Base, Limited, Grandeur
+@Bayon
+#BC3 CUV
+2021-|BC3 1.0 T-GDi|1.0 turbo petrol G3LE / mild hybrid
+2021-|BC3 1.2 MPi|1.2 petrol G4LH
+grades: Select, SE, Premium, Ultimate
+@County
+#County
+1998-|County 3.9 D4DB / D4DD|3.9 diesel D4DB / D4DD
+grades: Short, Long, Deluxe
+@Coupe
+#RD / GK
+1996-2002|RD 1.6 / 2.0|1.6-2.0 petrol G4GR / G4GF
+2001-2009|GK 1.6 / 2.0|1.6-2.0 petrol G4ED / G4GC
+2001-2009|GK 2.7 V6|2.7 petrol G6BA
+grades: FX, SE, Tiburon
+@Creta
+#GS
+2015-2020|GS 1.6 Gamma|1.6 petrol G4FG
+2015-2020|GS 1.4 / 1.6 CRDi|1.4-1.6 diesel D4FC / D4FB
+#SU2
+2020-|SU2 1.5 MPi|1.5 petrol G4FL
+2020-|SU2 1.4 / 1.5 T-GDi|1.4-1.5 turbo petrol G4LD / G4FP
+2020-|SU2 1.5 CRDi|1.5 diesel D4FE
+grades: E, EX, S, SX, SX(O), N Line
+@Elantra
+#XD
+2000-2006|XD 1.6 / 1.8 / 2.0|1.6-2.0 petrol G4ED / G4GB / G4GC
+2000-2006|XD 2.0 CRDi|2.0 diesel D4EA
+#HD
+2006-2011|HD 1.6 / 2.0|1.6-2.0 petrol G4FC / G4GC
+#MD / UD
+2010-2015|MD 1.6 / 1.8|1.6 petrol G4FG / 1.8 petrol G4NB
+#AD
+2015-2020|AD 1.6 / 2.0|1.6 petrol G4FG / 2.0 petrol G4NH / 1.4-1.6 turbo G4LD / G4FJ
+#CN7
+2020-|CN7 1.6 / 2.0|1.6 petrol G4FM / 2.0 petrol G4NS
+2020-|CN7 Hybrid|1.6 hybrid G4LE
+2020-|CN7 N / N Line|1.6-2.0 turbo petrol G4FP / G4KH
+grades: GL, GLS, SE, Limited, Sport, N Line, N, Avante
+@Eon
+#HA
+2011-2019|HA 0.8 / 1.0|0.8-1.0 petrol G3HA / G3LA
+grades: D-Lite, Era, Magna, Sportz
+@Equus
+#VI / DH
+2009-2016|VI 3.8 / 4.6 / 5.0|3.8 V6 G6DJ / 4.6-5.0 V8 G8BA / G8BE
+grades: Signature, Ultimate
+@Exter
+#AI3 CUV
+2023-|AI3 1.2 Kappa|1.2 petrol G4LA / CNG
+grades: EX, S, SX, SX(O)
+@Galloper
+#Galloper
+1991-2003|Galloper 2.5 TD|2.5 diesel D4BH 4WD
+1991-2003|Galloper 3.0 V6|3.0 petrol G6AT 4WD
+grades: Exceed, Innovation, Short, Long
+@Genesis
+#BH / DH
+2008-2014|BH 3.8 / 4.6|3.8 V6 G6DJ / 4.6 V8 G8BA
+2014-2016|DH 3.3 / 3.8 / 5.0|3.3-3.8 V6 G6DH / G6DJ / 5.0 V8 G8BE
+2009-2016|BK Genesis Coupe|2.0 turbo petrol G4KF / 3.8 V6 G6DA
+grades: 3.8, 5.0, Coupe, Ultimate
+@Getz
+#TB
+2002-2011|TB 1.1 / 1.3 / 1.4 / 1.6|1.1-1.6 petrol G4HD / G4EA / G4EE / G4ED
+2002-2011|TB 1.5 CRDi|1.5 diesel D3EA / D4FA
+grades: GL, GLS, Cross
+@i10
+#PA
+2007-2013|PA 1.1 / 1.2|1.1 petrol G4HG / 1.2 petrol G4LA
+2007-2013|PA 1.1 CRDi|1.1 diesel D3FA
+#IA
+2013-2019|IA 1.0 / 1.2|1.0 petrol G3LA / 1.2 petrol G4LA
+#AC3
+2019-|AC3 1.0 / 1.2|1.0 petrol G3LD / 1.0 turbo G3LC / 1.2 petrol G4LA
+grades: GL, GLS, Classic, Premium, N Line
+@Grand i10
+#BA / AI3
+2013-2019|BA 1.0 / 1.2|1.0 petrol G3LA / 1.2 petrol G4LA
+2013-2019|BA 1.1 CRDi|1.1 diesel D3FA
+grades: Era, Magna, Sportz, Asta, Sedan
+@Grand i10 Nios
+#AI3
+2019-|AI3 1.2 Kappa|1.2 petrol G4LA
+2019-|AI3 1.0 turbo|1.0 turbo petrol G3LC
+2019-|AI3 1.2 CRDi|1.2 diesel D3FA
+grades: Era, Magna, Sportz, Asta
+@i20
+#PB
+2008-2014|PB 1.2 / 1.4 / 1.6|1.2-1.6 petrol G4LA / G4FA / G4FC
+2008-2014|PB 1.1 / 1.4 / 1.6 CRDi|1.1-1.6 diesel D3FA / D4FC / D4FB
+#GB / IB
+2014-2020|GB 1.2 / 1.4|1.2 petrol G4LA / 1.4 petrol G4LC / 1.0 turbo G3LC
+2014-2020|GB 1.1 / 1.4 CRDi|1.1-1.4 diesel D3FA / D4FC
+#BC3
+2020-|BC3 1.0 / 1.2|1.0 turbo petrol G3LE / 1.2 petrol G4LH
+2021-|BC3 i20 N|1.6 turbo petrol G4FP
+grades: Classic, Comfort, Elite, Active, N Line, N
+@i30
+#FD
+2007-2012|FD 1.4 / 1.6 / 2.0|1.4-2.0 petrol G4FA / G4FC / G4GC
+2007-2012|FD 1.6 / 2.0 CRDi|1.6-2.0 diesel D4FB / D4EA
+#GD
+2011-2017|GD 1.4 / 1.6 / 1.8|1.4-1.8 petrol G4FA / G4FD / G4NB
+2011-2017|GD 1.4 / 1.6 CRDi|1.4-1.6 diesel D4FC / D4FB
+#PD
+2016-|PD 1.0 / 1.4 / 1.5 T-GDi|1.0-1.5 turbo petrol G3LC / G4LD / G4LF
+2016-|PD 1.6 / 2.0|1.6 CRDi D4FE / 2.0 petrol G4NH
+2017-|PD i30 N|2.0 turbo petrol G4KH
+grades: Active, Elite, Premium, SR, N Line, N, Tourer, Fastback
+@i40
+#VF
+2011-2019|VF 1.6 / 2.0|1.6 petrol G4FD / 2.0 petrol G4NA / G4NC
+2011-2019|VF 1.7 CRDi|1.7 diesel D4FD
+grades: Active, Elite, Premium, Tourer, Sedan
+@Ioniq
+#AE
+2016-2022|AE Hybrid / Plug-in|1.6 hybrid G4LE
+2016-2022|AE Electric|Electric, 28-38 kWh battery
+grades: Hybrid, Plug-in, Electric, SE, Premium
+@Ioniq 5
+#NE
+2021-|NE RWD|Electric, rear motor, 58-84 kWh battery
+2021-|NE AWD|Electric, two motors
+2023-|NE Ioniq 5 N|Electric, two motors, 84 kWh battery
+grades: Standard, Long Range, AWD, N
+@Ioniq 6
+#CE
+2022-|CE RWD|Electric, rear motor, 53-77 kWh battery
+2022-|CE AWD|Electric, two motors
+grades: Standard, Long Range, AWD
+@ix35
+#LM
+2009-2015|LM 2.0 / 2.4|2.0 petrol G4KD / 2.4 petrol G4KE
+2009-2015|LM 2.0 CRDi|2.0 diesel D4HA 4WD
+2009-2015|LM 1.6 GDi / 1.7 CRDi|1.6 petrol G4FD / 1.7 diesel D4FD
+grades: Active, Elite, Highlander, 2WD, 4WD
+@Kona
+#OS
+2017-2023|OS 1.0 / 1.6 T-GDi|1.0-1.6 turbo petrol G3LC / G4FJ
+2017-2023|OS 2.0 MPi|2.0 petrol G4NH
+2017-2023|OS 1.6 CRDi|1.6 diesel D4FE
+2018-2023|OS Electric|Electric, 39-64 kWh battery
+2019-2023|OS Hybrid|1.6 hybrid G4LE
+#SX2
+2023-|SX2 1.0 / 1.6 T-GDi|1.0-1.6 turbo petrol G3LF / G4FP
+2023-|SX2 2.0 MPi|2.0 petrol G4NS
+2023-|SX2 Hybrid / Electric|1.6 hybrid G4LL / Electric
+grades: Active, Elite, Highlander, N Line, N, Electric
+@Lavita
+#FC
+2001-2007|FC 1.6 / 1.8|1.6-1.8 petrol G4ED / G4GB
+2001-2007|FC 1.5 CRDi|1.5 diesel D3EA
+grades: GL, GLS, Matrix
+@Matrix
+#FC
+2001-2010|FC 1.6 / 1.8|1.6-1.8 petrol G4ED / G4GB
+2001-2010|FC 1.5 CRDi|1.5 diesel D3EA / D4FA
+grades: GL, GLS
+@Mighty
+#HD / QT
+1998-|Mighty 3.3 / 3.9|3.3-3.9 diesel D4AL / D4DB
+2015-|QT Mighty|3.9 diesel D4GA
+grades: Cargo, Chassis Cab, Dump
+@HD65
+#HD65
+2004-|HD65 3.9|3.9 diesel D4DD / D4GA
+grades: Cargo, Chassis Cab, Dump
+@HD72
+#HD72
+2004-|HD72 3.9|3.9 diesel D4DB / D4GA
+grades: Cargo, Chassis Cab, Dump
+@HD78
+#HD78
+2010-|HD78 3.9|3.9 diesel D4DD / D4GA
+grades: Cargo, Chassis Cab, Dump
+@Palisade
+#LX2
+2018-2025|LX2 3.5 / 3.8 V6|3.5-3.8 petrol G6DU / G6DN
+2018-2025|LX2 2.2 CRDi|2.2 diesel D4HE
+#LX3
+2025-|LX3 2.5 turbo / Hybrid|2.5 turbo petrol G4KR / hybrid
+grades: Elite, Highlander, Calligraphy, 8-seat, 7-seat
+@Porter
+#HR
+1996-2004|HR Porter 2.5 / 2.6 D|2.5-2.6 diesel D4BF / D4BB
+#Porter II
+2004-|Porter II 2.5 CRDi|2.5 diesel D4CB
+2019-|Porter II Electric|Electric, 58.8 kWh battery
+grades: Single Cab, Super Cab, Double Cab, 4WD
+@H100
+#H100
+1993-2004|H100 2.5 D / TD|2.5 diesel D4BF / D4BH
+1993-2004|H100 2.4|2.4 petrol G4CS
+2004-|H100 Porter 2.5 CRDi|2.5 diesel D4CB
+grades: Van, Truck, Bus
+@H1
+#A1 / TQ
+1997-2007|A1 H1 2.5 TD / 2.4|2.5 diesel D4BH / 2.4 petrol G4JS
+2007-2021|TQ H1 2.5 CRDi|2.5 diesel D4CB
+2007-2021|TQ H1 2.4|2.4 petrol G4KC / G4KG
+grades: Van, Bus, iLoad, iMax, 9-seat, 12-seat
+@Starex
+#A1
+1997-2007|A1 Starex 2.5 TD / CRDi|2.5 diesel D4BH / D4CB
+1997-2007|A1 Starex 2.4|2.4 petrol G4JS
+grades: Van, Bus, 4WD
+@Grand Starex
+#TQ
+2007-2021|TQ 2.5 CRDi|2.5 diesel D4CB
+2007-2021|TQ 2.4|2.4 petrol G4KG
+grades: Van, Bus, 9-seat, 12-seat, Urban
+@Staria
+#US4
+2021-|US4 2.2 CRDi|2.2 diesel D4HE
+2021-|US4 3.5|3.5 petrol G6DU / LPG
+grades: Load, Lounge, Highlander, 9-seat, 11-seat
+@H350
+#H350
+2014-|H350 2.5 CRDi|2.5 diesel D4CB
+grades: Van, Chassis Cab, Bus
+@Santa Cruz
+#NX4a OB
+2021-|NX4a 2.5|2.5 petrol G4KN
+2021-|NX4a 2.5 turbo|2.5 turbo petrol G4KP
+grades: SE, SEL, XRT, Limited
+@Santa Fe
+#SM
+2000-2006|SM 2.4 / 2.7 V6|2.4 petrol G4JS / 2.7 V6 G6BA
+2000-2006|SM 2.0 CRDi|2.0 diesel D4EA
+#CM
+2006-2012|CM 2.4 / 2.7 V6|2.4 petrol G4KC / G4KE / 2.7 V6 G6EA
+2006-2012|CM 2.2 CRDi|2.2 diesel D4EB / D4HB
+#DM
+2012-2018|DM 2.4 / 3.3 V6|2.4 petrol G4KJ / 3.3 V6 G6DH
+2012-2018|DM 2.0 / 2.2 CRDi|2.0-2.2 diesel D4HA / D4HB
+#TM
+2018-2023|TM 2.4 / 2.5 / 3.5|2.4 petrol G4KJ / 2.5 G4KN / 3.5 V6 G6DU
+2018-2023|TM 2.0 / 2.2 CRDi|2.0-2.2 diesel D4HA / D4HB
+2020-2023|TM Hybrid / Plug-in|1.6 turbo hybrid G4FT
+#MX5
+2023-|MX5 2.5 turbo|2.5 turbo petrol G4KP
+2023-|MX5 Hybrid|1.6 turbo hybrid G4FT
+grades: Active, Elite, Highlander, 2WD, 4WD, 5-seat, 7-seat
+@Grand Santa Fe
+#NC
+2013-2018|NC 3.3 V6|3.3 petrol G6DH
+2013-2018|NC 2.2 CRDi|2.2 diesel D4HB
+grades: Premium, Premium Plus, Maxcruz
+@Sonata
+#EF
+1998-2005|EF 2.0 / 2.4 / 2.7 V6|2.0-2.4 petrol G4JP / G4JS / 2.7 V6 G6BA
+#NF
+2004-2010|NF 2.0 / 2.4|2.0 petrol G4KA / 2.4 petrol G4KC
+2004-2010|NF 3.3 V6|3.3 petrol G6DB
+2004-2010|NF 2.0 CRDi|2.0 diesel D4EA
+#YF
+2009-2014|YF 2.0 / 2.4|2.0 petrol G4KD / 2.4 G4KJ / 2.0 turbo G4KH
+2011-2014|YF Hybrid|2.4 hybrid G4KK
+#LF
+2014-2019|LF 2.0 / 2.4|2.0 petrol G4NA / 2.4 G4KJ / 1.6 turbo G4FJ / 2.0 turbo G4KH
+2015-2019|LF Hybrid / Plug-in|2.0 hybrid G4NG
+#DN8
+2019-|DN8 2.0 / 2.5|2.0 petrol G4NR / 2.5 G4KN / 1.6 turbo G4FP / 2.5 turbo G4KP
+2019-|DN8 Hybrid|2.0 hybrid G4NS
+grades: GL, GLS, SE, Limited, Sport, N Line
+@Terracan
+#HP
+2001-2007|HP 2.5 / 2.9 CRDi|2.5 diesel D4BH / 2.9 diesel J3 4WD
+2001-2007|HP 3.5 V6|3.5 petrol G6CU 4WD
+grades: GL, GLS, JX
+@Trajet
+#FO
+1999-2008|FO 2.0 / 2.7 V6|2.0 petrol G4GC / 2.7 V6 G6BA
+1999-2008|FO 2.0 CRDi|2.0 diesel D4EA
+grades: GL, GLS
+@Tucson
+#JM
+2004-2010|JM 2.0 / 2.7 V6|2.0 petrol G4GC / 2.7 V6 G6BA
+2004-2010|JM 2.0 CRDi|2.0 diesel D4EA
+#LM (ix35)
+2009-2015|LM 2.0 / 2.4|2.0 petrol G4KD / 2.4 G4KE
+2009-2015|LM 2.0 CRDi|2.0 diesel D4HA
+#TL
+2015-2020|TL 2.0 / 2.4|2.0 petrol G4NA / 2.4 G4KJ
+2015-2020|TL 1.6 T-GDi|1.6 turbo petrol G4FJ
+2015-2020|TL 1.7 / 2.0 CRDi|1.7 diesel D4FD / 2.0 diesel D4HA
+#NX4
+2020-|NX4 2.0 / 2.5|2.0 petrol G4NS / 2.5 G4KN
+2020-|NX4 1.6 T-GDi|1.6 turbo petrol G4FT
+2020-|NX4 Hybrid / Plug-in|1.6 turbo hybrid G4FT
+2020-|NX4 1.6 / 2.0 CRDi|1.6 diesel D4FE / 2.0 diesel D4HA
+grades: GL, GLS, Active, Elite, Highlander, N Line, 2WD, 4WD
+@Veloster
+#FS / JS
+2011-2017|FS 1.6 / 1.6 turbo|1.6 petrol G4FD / 1.6 turbo G4FJ
+2018-2022|JS 1.6 / 2.0|1.6 turbo petrol G4FJ / 2.0 petrol G4NH
+2018-2022|JS Veloster N|2.0 turbo petrol G4KH
+grades: Base, Turbo, N
+@Venue
+#QX
+2019-|QX 1.0 turbo|1.0 turbo petrol G3LC
+2019-|QX 1.2 / 1.6|1.2 petrol G4LA / 1.6 petrol G4FG
+2019-|QX 1.5 CRDi|1.5 diesel D4FE
+grades: E, S, SX, SX(O), N Line
+!Kia
+@Bongo
+#Bongo III
+2004-|Bongo III 2.5 / 2.9 / 3.0 CRDi|2.5-3.0 diesel D4CB / J3 / J3
+2019-|Bongo III EV|Electric, 58.8 kWh battery
+grades: Single Cab, King Cab, Double Cab, 4WD
+@K2500
+#K2500
+2004-|K2500 2.5 TCI / CRDi|2.5 diesel D4BH / D4CB
+grades: Single Cab, Double Cab, Dropside
+@K2700
+#K2700
+1997-|K2700 2.7 D|2.7 diesel J2
+grades: Single Cab, Double Cab, Dropside
+@Carens
+#RS / FC / UN / RP
+1999-2006|RS / FC 1.8 / 2.0|1.8-2.0 petrol T8 / S6 / G4GC
+2006-2012|UN 2.0 / 2.0 CRDi|2.0 petrol G4KA / 2.0 diesel D4EA
+2013-2019|RP 1.6 / 2.0|1.6 petrol G4FD / 2.0 petrol G4NC / 1.7 CRDi D4FD
+#KY (India)
+2022-|KY 1.5 / 1.5 turbo|1.5 petrol G4FL / 1.5 turbo G4FP / 1.5 CRDi D4FE
+grades: LX, EX, Premium, Prestige, Luxury
+@Carnival
+#UP / GQ
+1998-2006|UP / GQ 2.5 V6|2.5 petrol K5
+1998-2006|UP / GQ 2.9 CRDi|2.9 diesel J3
+#VQ
+2006-2014|VQ 2.7 / 3.5 V6|2.7 petrol G6EA / 3.5 petrol G6DC
+2006-2014|VQ 2.9 / 2.2 CRDi|2.9 diesel J3 / 2.2 diesel D4HB
+#YP
+2014-2020|YP 3.3 V6|3.3 petrol G6DH
+2014-2020|YP 2.2 CRDi|2.2 diesel D4HB
+#KA4
+2020-|KA4 3.5 V6|3.5 petrol G6DU
+2020-|KA4 2.2 CRDi|2.2 diesel D4HE
+2024-|KA4 Hybrid|1.6 turbo hybrid G4FT
+grades: LX, EX, SX, SLX, Platinum, 7-seat, 8-seat, 11-seat
+@Sedona
+#GQ / VQ / YP
+2002-2006|GQ Sedona|2.5 V6 petrol / 2.9 CRDi
+2006-2014|VQ Sedona|3.5-3.8 V6 petrol G6DC / G6DA
+2014-2020|YP Sedona|3.3 V6 petrol G6DH
+grades: LX, EX, SX, SXL
+@Ceed
+#ED
+2006-2012|ED 1.4 / 1.6 / 2.0|1.4-2.0 petrol G4FA / G4FC / G4GC
+2006-2012|ED 1.6 / 2.0 CRDi|1.6 diesel D4FB / 2.0 diesel D4EA
+#JD
+2012-2018|JD 1.0 / 1.4 / 1.6|1.0 turbo G3LC / 1.4 G4FA / 1.6 G4FD / 1.6 turbo G4FJ
+2012-2018|JD 1.4 / 1.6 CRDi|1.4-1.6 diesel D4FC / D4FB
+#CD
+2018-|CD 1.0 / 1.4 / 1.5 T-GDi|1.0-1.5 turbo petrol G3LC / G4LD / G4LF
+2018-|CD 1.6 CRDi|1.6 diesel D4FE
+2019-|CD 1.6 Plug-in / mild hybrid|1.6 hybrid G4LE
+grades: LX, EX, GT-Line, GT, Sportswagon, ProCeed, XCeed
+@Cerato
+#LD
+2003-2008|LD 1.5 / 1.6 / 2.0|1.5-2.0 petrol G4ED / G4GC
+2003-2008|LD 1.5 / 2.0 CRDi|1.5-2.0 diesel D4FA / D4EA
+#TD
+2008-2013|TD 1.6 / 2.0|1.6 petrol G4FC / 2.0 petrol G4GC / G4KD
+2008-2013|TD 1.6 CRDi|1.6 diesel D4FB
+#YD
+2013-2018|YD 1.6 / 1.8 / 2.0|1.6 petrol G4FG / 1.8 G4NB / 2.0 G4NA
+#BD
+2018-|BD 1.6 / 2.0|1.6 petrol G4FG / 2.0 petrol G4NH / G4NR
+2018-|BD 1.6 turbo (GT)|1.6 turbo petrol G4FJ
+grades: LX, EX, SX, GT-Line, GT, Koup, Sedan, Hatch
+@Forte
+#TD / YD / BD
+2008-2013|TD Forte|1.6 petrol G4FC / 2.0 petrol G4KD / 2.4 G4KE
+2013-2018|YD Forte|1.8 petrol G4NB / 2.0 petrol G4NA / 1.6 turbo G4FJ
+2018-|BD Forte|2.0 petrol G4NH / G4NR / 1.6 turbo G4FJ
+grades: LX, LXS, EX, GT-Line, GT, Koup
+@Spectra
+#SD / LD
+2000-2004|SD 1.5 / 1.6 / 1.8|1.5-1.8 petrol B5 / BF / T8
+2004-2009|LD Spectra|2.0 petrol G4GC
+grades: LS, EX, SX, Wagon
+@EV6
+#CV
+2021-|CV RWD|Electric, rear motor, 58-84 kWh battery
+2021-|CV AWD|Electric, two motors
+2022-|CV EV6 GT|Electric, two motors, 77-84 kWh battery
+grades: Air, Wind, GT-Line, GT
+@EV9
+#MV
+2023-|MV RWD|Electric, rear motor, 76-100 kWh battery
+2023-|MV AWD|Electric, two motors
+grades: Light, Wind, Land, GT-Line
+@K5
+#DL3
+2019-|DL3 2.0 / 2.5|2.0 petrol G4NR / 2.5 petrol G4KN
+2019-|DL3 1.6 turbo / 2.5 turbo|1.6 turbo G4FP / 2.5 turbo G4KP
+2019-|DL3 Hybrid|2.0 hybrid G4NS
+grades: LX, LXS, GT-Line, EX, GT
+@Optima
+#MS / MG
+2000-2010|MS / MG 2.0 / 2.4 / 2.7 V6|2.0-2.4 petrol G4JP / G4KA / G4KC / 2.7 V6 G6BA
+#TF
+2010-2015|TF 2.0 / 2.4|2.0 petrol G4KD / 2.4 G4KJ / 2.0 turbo G4KH
+2011-2015|TF Hybrid|2.4 hybrid G4KK
+#JF
+2015-2020|JF 2.0 / 2.4|2.0 petrol G4NA / 2.4 G4KJ / 1.6 turbo G4FJ / 2.0 turbo G4KH
+2016-2020|JF Hybrid / Plug-in|2.0 hybrid G4NG
+2015-2020|JF 1.7 CRDi|1.7 diesel D4FD
+grades: LX, EX, SX, SXL, GT-Line, GT, Sportswagon
+@Magentis
+#MS / MG
+2000-2005|MS 2.0 / 2.5 V6|2.0 petrol G4JP / 2.5 V6 G6BV
+2005-2010|MG 2.0 / 2.4 / 2.7 V6|2.0-2.4 petrol G4KA / G4KC / 2.7 V6 G6EA
+2005-2010|MG 2.0 CRDi|2.0 diesel D4EA
+grades: LX, EX
+@Mohave
+#HM
+2008-|HM 3.0 V6 CRDi|3.0 diesel S2 4WD
+2008-|HM 3.8 V6|3.8 petrol G6DA 4WD
+grades: Platinum, Masters, Gravity, Limited
+@Mohave Borrego
+#HM
+2008-2016|HM Borrego 3.8 V6|3.8 petrol G6DA 4WD
+2008-2016|HM Borrego 4.6 V8|4.6 petrol G8BA 4WD
+grades: LX, EX, Limited
+@Niro
+#DE
+2016-2022|DE Hybrid / Plug-in|1.6 hybrid G4LE
+2018-2022|DE e-Niro|Electric, 39-64 kWh battery
+#SG2
+2022-|SG2 Hybrid / Plug-in|1.6 hybrid G4LL
+2022-|SG2 EV|Electric, 64.8 kWh battery
+grades: LX, EX, Touring, 2, 3, 4
+@Pegas
+#JB-II
+2018-2023|Pegas 1.4|1.4 petrol G4LC
+grades: LX, EX
+@Picanto
+#SA
+2004-2011|SA 1.0 / 1.1|1.0 petrol G4HE / 1.1 petrol G4HG
+2004-2011|SA 1.1 CRDi|1.1 diesel D3FA
+#TA
+2011-2017|TA 1.0 / 1.2|1.0 petrol G3LA / 1.2 petrol G4LA
+#JA
+2017-|JA 1.0 / 1.2|1.0 petrol G3LA / 1.0 turbo G3LC / 1.2 petrol G4LA
+grades: LX, EX, Morning, GT-Line, X-Line
+@Pregio
+#Pregio
+1995-2006|Pregio 2.7 D / 3.0 D|2.7 diesel J2 / 3.0 diesel JT
+1995-2006|Pregio 2.5 TCI|2.5 diesel D4BH
+grades: Van, Bus, Grand
+@Pride
+#DA
+1987-2000|DA Pride 1.1 / 1.3|1.1-1.3 petrol B1 / B3
+grades: CD5, Wagon, Sedan
+@Quoris
+#KH / RJ
+2012-2018|KH 3.8 V6 / 5.0 V8|3.8 V6 G6DJ / 5.0 V8 G8BE
+2018-|RJ 3.3 turbo / 3.8 V6|3.3 turbo V6 G6DP / 3.8 V6 G6DN
+grades: Premium, Limited, K900
+@Rio
+#DC
+2000-2005|DC 1.3 / 1.5|1.3-1.5 petrol A3E / A5D
+#JB
+2005-2011|JB 1.4 / 1.6|1.4-1.6 petrol G4EE / G4ED
+2005-2011|JB 1.5 CRDi|1.5 diesel D4FA
+#UB
+2011-2017|UB 1.2 / 1.4 / 1.6|1.2 petrol G4LA / 1.4 G4FA / 1.6 G4FD
+2011-2017|UB 1.1 / 1.4 CRDi|1.1 diesel D3FA / 1.4 diesel D4FC
+#YB / SC
+2017-|YB 1.0 / 1.2 / 1.4|1.0 turbo G3LC / 1.2 G4LA / 1.4 G4LC
+2017-|YB 1.4 CRDi|1.4 diesel D4FC
+grades: LX, EX, SX, GT-Line, Sedan, Hatch
+@Seltos
+#SP2
+2019-|SP2 1.5 / 1.6 / 2.0|1.5 petrol G4FL / 1.6 G4FG / 2.0 G4NA
+2019-|SP2 1.4 / 1.5 / 1.6 T-GDi|1.4-1.6 turbo petrol G4LD / G4FP / G4FJ
+2019-|SP2 1.5 CRDi|1.5 diesel D4FE
+grades: LX, EX, HTE, HTK, GT-Line, X-Line
+@Sonet
+#QY
+2020-|QY 1.2|1.2 petrol G4LA
+2020-|QY 1.0 turbo|1.0 turbo petrol G3LC
+2020-|QY 1.5 CRDi|1.5 diesel D4FE
+grades: HTE, HTK, HTX, GTX+, X-Line
+@Sorento
+#BL
+2002-2009|BL 2.4 / 3.5 V6|2.4 petrol G4JS / 3.5 V6 G6CU 4WD
+2002-2009|BL 2.5 CRDi|2.5 diesel D4CB 4WD
+#XM
+2009-2014|XM 2.4 / 3.5 V6|2.4 petrol G4KE / 3.5 V6 G6DC
+2009-2014|XM 2.2 CRDi|2.2 diesel D4HB
+#UM
+2014-2020|UM 2.4 / 3.3 V6|2.4 petrol G4KJ / 3.3 V6 G6DH
+2014-2020|UM 2.0 / 2.2 CRDi|2.0-2.2 diesel D4HA / D4HB
+#MQ4
+2020-|MQ4 2.5 / 2.5 turbo|2.5 petrol G4KN / 2.5 turbo G4KP
+2020-|MQ4 2.2 CRDi|2.2 diesel D4HE
+2020-|MQ4 Hybrid / Plug-in|1.6 turbo hybrid G4FT
+grades: LX, EX, SX, GT-Line, X-Line, 2WD, 4WD
+@Soul
+#AM
+2008-2013|AM 1.6 / 2.0|1.6 petrol G4FC / 2.0 petrol G4GC
+2008-2013|AM 1.6 CRDi|1.6 diesel D4FB
+#PS
+2014-2019|PS 1.6 / 2.0|1.6 petrol G4FD / 2.0 petrol G4NC / 1.6 turbo G4FJ
+2014-2019|PS Soul EV|Electric, 27-30 kWh battery
+#SK3
+2019-|SK3 1.6 / 2.0|1.6 turbo petrol G4FJ / 2.0 petrol G4NH
+2019-|SK3 e-Soul|Electric, 39-64 kWh battery
+grades: Base, Plus, Exclaim, GT-Line, EV
+@Sportage
+#JA (1st gen)
+1993-2004|JA 2.0|2.0 petrol FE 4WD
+1993-2004|JA 2.0 TD|2.0 diesel RF 4WD
+#KM
+2004-2010|KM 2.0 / 2.7 V6|2.0 petrol G4GC / 2.7 V6 G6BA
+2004-2010|KM 2.0 CRDi|2.0 diesel D4EA
+#SL
+2010-2015|SL 2.0 / 2.4|2.0 petrol G4KD / 2.4 G4KE / 2.0 turbo G4KF
+2010-2015|SL 1.7 / 2.0 CRDi|1.7 diesel D4FD / 2.0 diesel D4HA
+#QL
+2015-2021|QL 1.6 / 2.0 / 2.4|1.6 petrol G4FD / 2.0 G4NA / 2.4 G4KJ / 1.6 turbo G4FJ
+2015-2021|QL 1.7 / 2.0 CRDi|1.7 diesel D4FD / 2.0 diesel D4HA
+#NQ5
+2021-|NQ5 2.0 / 2.5|2.0 petrol G4NS / 2.5 G4KN
+2021-|NQ5 1.6 T-GDi / Hybrid|1.6 turbo petrol / hybrid G4FT
+2021-|NQ5 1.6 / 2.0 CRDi|1.6 diesel D4FE / 2.0 diesel D4HA
+grades: LX, EX, SX, GT-Line, X-Line, 2WD, AWD
+@Stinger
+#CK
+2017-2023|CK 2.0 turbo|2.0 turbo petrol G4KL
+2017-2023|CK 2.5 turbo|2.5 turbo petrol G4KR
+2017-2023|CK 3.3 twin-turbo|3.3 twin-turbo petrol G6DP V6
+2017-2023|CK 2.2 CRDi|2.2 diesel D4HB
+grades: GT-Line, GT, GT1, GT2
+@Stonic
+#YB CUV
+2017-|YB 1.0 T-GDi|1.0 turbo petrol G3LC / mild hybrid
+2017-|YB 1.2 / 1.4|1.2 petrol G4LA / 1.4 G4LC
+2017-|YB 1.6 CRDi|1.6 diesel D4FE
+grades: LX, EX, GT-Line
+@Telluride
+#ON
+2019-|ON 3.8 V6|3.8 petrol G6DN
+grades: LX, S, EX, SX, X-Line, X-Pro

@@ -1,0 +1,338 @@
+!Land Rover
+@Series
+#Series I / II / III
+1948-1985|Series I / II / IIA / III|2.0-2.6 petrol / 2.25 diesel 4WD
+grades: 88, 109, Station Wagon, Pickup
+@Defender
+#L316 (90 / 110 / 130)
+1983-1994|L316 2.5 / 3.5 V8|2.5 petrol / 3.5 V8 petrol 4WD
+1983-1998|L316 200Tdi / 300Tdi|2.5 diesel 200Tdi / 300Tdi 4WD
+1998-2007|L316 Td5|2.5 diesel 10P / 15P Td5 4WD
+2007-2011|L316 2.4 TDCi (Puma)|2.4 diesel 224DT 4WD
+2012-2016|L316 2.2 TDCi|2.2 diesel 224DT 4WD
+#L663
+2020-|L663 P300 / P400|2.0 turbo petrol PT204 / 3.0 mild hybrid PT306 4WD
+2020-|L663 D200 / D250 / D300|3.0 mild hybrid diesel DT306 4WD
+2021-|L663 P400e|2.0 plug-in hybrid PT204 4WD
+2021-|L663 V8|5.0 supercharged petrol 508PS 4WD
+grades: 90, 110, 130, S, SE, HSE, X-Dynamic, X, V8
+@Defender 90
+#L316 / L663
+1983-2016|L316 90|2.5 Tdi / Td5 / 2.2-2.4 TDCi diesel 4WD
+2020-|L663 90|2.0-3.0 petrol / 3.0 diesel mild hybrid 4WD
+grades: S, SE, HSE, X, Hard Top
+@Defender 110
+#L316 / L663
+1983-2016|L316 110|2.5 Tdi / Td5 / 2.2-2.4 TDCi diesel 4WD
+2020-|L663 110|2.0-3.0 petrol / 3.0 diesel mild hybrid / P400e 4WD
+grades: S, SE, HSE, X, Hard Top, Station Wagon
+@Defender 130
+#L316 / L663
+1983-2016|L316 130|2.5 Tdi / Td5 / 2.4 TDCi diesel 4WD
+2022-|L663 130|3.0 mild hybrid petrol / diesel 4WD
+grades: SE, HSE, X, Outbound
+@Discovery
+#Series I / II
+1989-2004|Series I 3.5 / 3.9 / 4.0 V8|3.5-4.0 petrol V8 4WD
+1989-1998|Series I 200Tdi / 300Tdi|2.5 diesel 200Tdi / 300Tdi 4WD
+1998-2004|Series II Td5|2.5 diesel 10P / 15P Td5 4WD
+#L319 (3 / 4)
+2004-2009|L319 Discovery 3 TDV6|2.7 diesel 276DT 4WD
+2004-2009|L319 Discovery 3 V8|4.4 petrol 448PN 4WD
+2009-2016|L319 Discovery 4 SDV6|3.0 diesel 306DT 4WD
+2009-2016|L319 Discovery 4 V8|5.0 petrol 508PN 4WD
+#L462 (5)
+2017-|L462 Sd4 / Td4|2.0 diesel 204DTA / 204DTD 4WD
+2017-|L462 Td6 / Sd6 / D300|3.0 diesel 306DT / DT306 4WD
+2017-|L462 Si4 / Si6 / P360|2.0-3.0 petrol PT204 / 306PS 4WD
+grades: S, SE, HSE, HSE Luxury, Landmark, R-Dynamic, Metropolitan
+@Discovery 3
+#L319
+2004-2009|L319 TDV6|2.7 diesel 276DT 4WD
+2004-2009|L319 V8|4.4 petrol 448PN 4WD
+2004-2009|L319 V6|4.0 petrol Ford Cologne V6 4WD
+grades: S, SE, HSE
+@Discovery 4
+#L319
+2009-2016|L319 TDV6|2.7 diesel 276DT 4WD
+2009-2016|L319 SDV6|3.0 diesel 306DT 4WD
+2009-2013|L319 V8|5.0 petrol 508PN 4WD
+grades: S, SE, HSE, HSE Luxury, Landmark
+@Discovery 5
+#L462
+2017-|L462 Sd4 / Td4|2.0 diesel 204DTA / 204DTD 4WD
+2017-|L462 Td6 / Sd6 / D250 / D300|3.0 diesel 306DT / DT306 4WD
+2017-|L462 Si6 / P360|3.0 supercharged / mild hybrid petrol 306PS / PT306 4WD
+grades: S, SE, HSE, HSE Luxury, R-Dynamic, Metropolitan
+@Discovery Sport
+#L550
+2014-2019|L550 TD4 / SD4|2.0-2.2 diesel 204DTD / 224DT 4WD
+2014-2019|L550 Si4|2.0 turbo petrol 204PT 4WD
+2019-|L550 D150 / D165 / D200|2.0 mild hybrid diesel 204DTD 4WD
+2019-|L550 P200 / P250|2.0 turbo petrol PT204 4WD
+2020-|L550 P300e|1.5 plug-in hybrid PT153 4WD
+grades: S, SE, HSE, HSE Luxury, R-Dynamic
+@Freelander
+#L314
+1997-2006|L314 1.8|1.8 petrol K-series 18K4F 4WD
+1997-2006|L314 2.5 V6|2.5 petrol KV6 25K4F 4WD
+1997-2000|L314 2.0 Di|2.0 diesel 20T2N 4WD
+2000-2006|L314 Td4|2.0 diesel BMW M47 204D3 4WD
+grades: S, SE, HSE, Sport, 3-door, 5-door
+@Freelander 2
+#L359
+2006-2014|L359 3.2 i6|3.2 petrol B6324S 4WD
+2006-2014|L359 TD4 / SD4|2.2 diesel 224DT 4WD
+2011-2014|L359 eD4|2.2 diesel 224DT (2WD)
+2012-2014|L359 Si4|2.0 turbo petrol 204PT 4WD
+grades: S, SE, HSE, XS, Dynamic
+@Range Rover Classic
+#Classic
+1970-1996|Classic V8|3.5-4.2 petrol Rover V8 4WD
+1986-1996|Classic Tdi|2.4-2.5 diesel VM / 200Tdi / 300Tdi 4WD
+grades: 2-door, 4-door, Vogue, LSE
+@Range Rover
+#P38A
+1994-2002|P38A 4.0 / 4.6 V8|4.0-4.6 petrol Rover V8 4WD
+1994-2002|P38A 2.5 DT / DSE|2.5 diesel BMW M51 4WD
+#L322
+2002-2012|L322 4.4 V8 (BMW)|4.4 petrol BMW M62 4WD
+2002-2012|L322 4.2 SC / 4.4 / 5.0 V8|4.2-5.0 petrol AJ-V8 428PS / 448PN / 508PS 4WD
+2002-2006|L322 3.0 Td6|3.0 diesel BMW M57 306D1 4WD
+2006-2012|L322 3.6 TDV8|3.6 diesel 368DT 4WD
+2010-2012|L322 4.4 TDV8|4.4 diesel 448DT 4WD
+#L405
+2012-2021|L405 3.0 TDV6 / SDV6|3.0 diesel 306DT 4WD
+2012-2021|L405 4.4 SDV8|4.4 diesel 448DT 4WD
+2012-2021|L405 3.0 V6 SC|3.0 supercharged petrol 306PS 4WD
+2012-2021|L405 5.0 V8 SC|5.0 supercharged petrol 508PS 4WD
+2018-2021|L405 P400e|2.0 plug-in hybrid PT204 4WD
+#L460
+2022-|L460 D300 / D350|3.0 mild hybrid diesel DT306 4WD
+2022-|L460 P400 / P440e / P510e|3.0 mild hybrid / plug-in hybrid petrol PT306 4WD
+2022-|L460 P530|4.4 twin-turbo petrol BMW N63 V8 4WD
+grades: Vogue, HSE, Autobiography, SV, LWB, First Edition
+@Range Rover Vogue
+#L322 / L405 / L460
+2002-2012|L322 Vogue|4.4-5.0 petrol V8 / 3.0 Td6 / 3.6 TDV8 / 4.4 TDV8 diesel 4WD
+2012-2021|L405 Vogue|3.0 SDV6 / 4.4 SDV8 diesel / 3.0-5.0 petrol SC 4WD
+2022-|L460 Vogue|3.0 mild hybrid petrol / diesel 4WD
+grades: Vogue, Vogue SE
+@Range Rover Autobiography
+#L322 / L405 / L460
+2002-2012|L322 Autobiography|5.0 supercharged petrol / 4.4 TDV8 diesel 4WD
+2012-2021|L405 Autobiography|4.4 SDV8 diesel / 5.0 supercharged petrol 4WD
+2022-|L460 Autobiography|3.0 mild hybrid / 4.4 twin-turbo V8 4WD
+grades: Autobiography, Autobiography LWB, SVAutobiography
+@Range Rover Sport
+#L320
+2005-2013|L320 2.7 / 3.0 TDV6|2.7-3.0 diesel 276DT / 306DT 4WD
+2005-2013|L320 3.6 TDV8|3.6 diesel 368DT 4WD
+2005-2013|L320 4.2 SC / 4.4 V8|4.2-4.4 petrol 428PS / 448PN 4WD
+2009-2013|L320 5.0 V8 / SC|5.0 petrol 508PN / 508PS 4WD
+#L494
+2013-2022|L494 3.0 TDV6 / SDV6|3.0 diesel 306DT 4WD
+2013-2022|L494 4.4 SDV8|4.4 diesel 448DT 4WD
+2013-2022|L494 2.0 Si4 / P300|2.0 turbo petrol PT204 4WD
+2013-2022|L494 3.0 V6 SC / 5.0 V8 SC|3.0-5.0 supercharged petrol 306PS / 508PS 4WD
+2018-2022|L494 P400e|2.0 plug-in hybrid PT204 4WD
+#L461
+2022-|L461 D250 / D300|3.0 mild hybrid diesel DT306 4WD
+2022-|L461 P400 / P440e / P510e|3.0 mild hybrid / plug-in hybrid petrol PT306 4WD
+2023-|L461 P530 / SV|4.4 twin-turbo petrol BMW S63 V8 4WD
+grades: S, SE, HSE, HSE Dynamic, Autobiography Dynamic, SVR, SV
+@Range Rover Sport SVR
+#L494
+2015-2022|L494 SVR|5.0 supercharged petrol 508PS 4WD
+grades: SVR, Carbon Edition
+@Range Rover Evoque
+#L538
+2011-2019|L538 Si4|2.0 turbo petrol 204PT 4WD
+2011-2019|L538 TD4 / SD4 / eD4|2.0-2.2 diesel 204DTD / 224DT
+#L551
+2019-|L551 D150 / D180 / D200|2.0 mild hybrid diesel 204DTD 4WD
+2019-|L551 P200 / P250 / P300|2.0 turbo petrol PT204 4WD
+2020-|L551 P300e|1.5 plug-in hybrid PT153 4WD
+grades: Pure, SE, HSE, Dynamic, Autobiography, R-Dynamic, Coupe
+@Range Rover Evoque Convertible
+#L538
+2016-2019|L538 Convertible Si4 / TD4|2.0 turbo petrol 204PT / 2.0 diesel 204DTD 4WD
+grades: SE Dynamic, HSE Dynamic
+@Range Rover Velar
+#L560
+2017-|L560 D180 / D240 / D200|2.0 diesel 204DTD / mild hybrid 4WD
+2017-|L560 D275 / D300|3.0 diesel 306DT / DT306 4WD
+2017-|L560 P250 / P300|2.0 turbo petrol PT204 4WD
+2017-|L560 P380 / P400|3.0 supercharged / mild hybrid petrol 306PS / PT306 4WD
+2017-2023|L560 SVAutobiography|5.0 supercharged petrol 508PS 4WD
+2020-|L560 P400e|2.0 plug-in hybrid PT204 4WD
+grades: S, SE, HSE, R-Dynamic, First Edition, Dynamic
+!Volvo
+@240
+#240
+1974-1993|240 B21 / B23 / B230|2.1-2.3 petrol B21 / B23 / B230
+1974-1993|240 D24|2.4 diesel D24
+grades: DL, GL, GLT, Estate
+@740
+#740
+1984-1992|740 B230 / B23 turbo|2.3 petrol B230F / B230FT turbo
+1984-1992|740 D24|2.4 diesel D24T
+grades: GL, GLE, Turbo, Estate
+@940
+#940
+1990-1998|940 B230 / turbo|2.0-2.3 petrol B230F / B230FT
+1990-1998|940 TD|2.4 diesel D24TIC
+grades: GL, SE, Turbo, Estate
+@C30
+#M
+2006-2013|M 1.6 / 1.8 / 2.0|1.6-2.0 petrol B4164S3 / B4184S11 / B4204S3
+2006-2013|M T5|2.5 turbo petrol B5254T7
+2006-2013|M 1.6 / 2.0 D|1.6-2.0 diesel D4164T / D4204T
+grades: Kinetic, SE, R-Design
+@C40
+#Recharge
+2021-|C40 single motor|Electric, one motor
+2021-|C40 twin motor|Electric, two motors (AWD)
+grades: Core, Plus, Ultimate
+@EX30
+#EX30
+2023-|EX30 single motor|Electric, rear motor
+2023-|EX30 twin motor|Electric, two motors (AWD)
+grades: Core, Plus, Ultra, Cross Country
+@EX90
+#EX90
+2024-|EX90 twin motor|Electric, two motors (AWD)
+grades: Plus, Ultra, Performance
+@S40
+#VS (1st gen)
+1995-2004|VS 1.6 / 1.8 / 2.0|1.6-2.0 petrol B4164S / B4184S / B4204S
+1995-2004|VS T4|1.9 turbo petrol B4194T
+1995-2004|VS 1.9 TD / D|1.9 diesel D4192T
+#MS (2nd gen)
+2004-2012|MS 1.6 / 1.8 / 2.0|1.6-2.0 petrol B4164S3 / B4184S11 / B4204S3
+2004-2012|MS 2.4 / T5|2.4-2.5 petrol B5244S / B5254T3
+2004-2012|MS 1.6 / 2.0 / 2.4 D|1.6-2.4 diesel D4164T / D4204T / D5244T
+grades: Kinetic, SE, Sport, R-Design
+@S60
+#P2 (1st gen)
+2000-2009|P2 2.4 / 2.4T / 2.5T|2.4-2.5 petrol B5244S / B5244T / B5254T2
+2000-2009|P2 T5 / R|2.3-2.5 turbo petrol B5234T / B5254T4
+2000-2009|P2 D5 / 2.4D|2.4 diesel D5244T
+#P3 (2nd gen)
+2010-2018|P3 T3 / T4 / T5|1.5-2.0 turbo petrol B4164T / B4204T
+2010-2018|P3 T6|3.0 turbo petrol B6304T
+2010-2018|P3 D2 / D3 / D4 / D5|1.6-2.4 diesel D4162T / D5204T / D5244T / D4204T
+#SPA (3rd gen)
+2018-|SPA B4 / B5 / T5|2.0 turbo petrol / mild hybrid B420
+2019-|SPA T8 Recharge|2.0 plug-in hybrid B4204T
+grades: Momentum, Inscription, R-Design, Plus, Ultimate, Polestar
+@S80
+#P2 (1st gen)
+1998-2006|P2 2.4 / 2.5T / 2.9 / T6|2.4-2.9 petrol B5244S / B5254T2 / B6294S / B6294T
+1998-2006|P2 D5 / 2.5 TDI|2.4-2.5 diesel D5244T / D5252T
+#P3 (2nd gen)
+2006-2016|P3 2.5T / T5 / T6 / 3.2|2.0-3.2 petrol B5254T6 / B4204T / B6304T / B6324S
+2006-2016|P3 4.4 V8|4.4 petrol B8444S
+2006-2016|P3 D3 / D4 / D5|2.0-2.4 diesel D5204T / D5244T / D4204T
+grades: SE, Executive, Summum, R-Design
+@S90
+#P80 (1997-1998)
+1997-1998|P80 S90|2.9 petrol B6304S
+#SPA
+2016-|SPA T5 / B5 / T6|2.0 turbo petrol / mild hybrid B420
+2016-|SPA D4 / D5|2.0 diesel D4204T
+2017-|SPA T8 Recharge|2.0 plug-in hybrid B4204T
+grades: Momentum, Inscription, R-Design, Plus, Ultimate
+@V40
+#VW (1st gen)
+1995-2004|VW 1.6 / 1.8 / 2.0 / T4|1.6-2.0 petrol B4164S / B4184S / B4194T
+1995-2004|VW 1.9 TD / D|1.9 diesel D4192T
+#P1 (2nd gen)
+2012-2019|P1 T2 / T3 / T4 / T5|1.5-2.5 turbo petrol B4154T / B4164T / B4204T / B5254T
+2012-2019|P1 D2 / D3 / D4|1.6-2.0 diesel D4162T / D4204T / D5204T
+grades: Kinetic, SE, R-Design, Cross Country, Inscription
+@V60
+#P3 (1st gen)
+2010-2018|P3 T3 / T4 / T5 / T6|1.5-3.0 turbo petrol B4164T / B4204T / B6304T
+2010-2018|P3 D2 / D3 / D4 / D5|1.6-2.4 diesel D4162T / D5204T / D4204T
+2012-2018|P3 D6 Plug-in|2.4 diesel plug-in hybrid D5244T
+#SPA (2nd gen)
+2018-|SPA T5 / B4 / B5|2.0 turbo petrol / mild hybrid B420
+2018-|SPA D3 / D4|2.0 diesel D4204T
+2019-|SPA T6 / T8 Recharge|2.0 plug-in hybrid B4204T
+grades: Momentum, Inscription, R-Design, Cross Country, Polestar
+@V70
+#P80 / P2 / P3
+1996-2000|P80 V70|2.4-2.5 petrol B5244S / B5254T / 2.5 TDI
+2000-2007|P2 V70|2.4 / 2.5T / T5 petrol / D5 diesel
+2007-2016|P3 V70|2.0-3.2 petrol / D3 / D4 / D5 diesel
+grades: SE, Sport, R-Design, XC
+@V90
+#SPA
+2016-|SPA T5 / B5 / T6|2.0 turbo petrol / mild hybrid B420
+2016-|SPA D4 / D5|2.0 diesel D4204T
+2017-|SPA T8 Recharge|2.0 plug-in hybrid B4204T
+grades: Momentum, Inscription, Cross Country
+@XC40
+#CMA
+2017-|CMA T2 / T3 / B3|1.5 turbo petrol B3154T
+2017-|CMA T4 / T5 / B4 / B5|2.0 turbo petrol / mild hybrid B4204T
+2017-|CMA D3 / D4|2.0 diesel D4204T
+2019-|CMA T5 Recharge|1.5 plug-in hybrid B3154T
+2020-|CMA Recharge Electric|Electric, one or two motors
+grades: Momentum, Inscription, R-Design, Plus, Ultimate
+@XC60
+#P3 (1st gen)
+2008-2017|P3 T5 / T6|2.0-3.0 turbo petrol B4204T / B6304T
+2008-2017|P3 3.2|3.2 petrol B6324S
+2008-2017|P3 D3 / D4 / D5|2.0-2.4 diesel D5204T / D5244T / D4204T
+#SPA (2nd gen)
+2017-|SPA T5 / T6 / B5 / B6|2.0 turbo petrol / mild hybrid B420
+2017-|SPA D4 / D5|2.0 diesel D4204T
+2017-|SPA T8 Recharge|2.0 plug-in hybrid B4204T
+grades: Momentum, Inscription, R-Design, Plus, Ultimate, Polestar
+@XC70
+#P2 / P3
+2000-2007|P2 XC70 2.5T|2.5 turbo petrol B5254T2 4WD
+2000-2007|P2 XC70 D5|2.4 diesel D5244T 4WD
+2007-2016|P3 XC70 3.2 / T6|3.0-3.2 petrol B6324S / B6304T 4WD
+2007-2016|P3 XC70 D4 / D5|2.0-2.4 diesel D5244T / D4204T 4WD
+grades: SE, SE Lux, Ocean Race
+@XC90
+#P2 (1st gen)
+2002-2014|P2 2.5T / T6|2.5-2.9 turbo petrol B5254T2 / B6294T 4WD
+2002-2014|P2 3.2|3.2 petrol B6324S 4WD
+2002-2014|P2 4.4 V8|4.4 petrol B8444S 4WD
+2002-2014|P2 D5|2.4 diesel D5244T 4WD
+#SPA (2nd gen)
+2015-|SPA T5 / T6 / B5 / B6|2.0 turbo petrol / mild hybrid B420 4WD
+2015-|SPA D4 / D5|2.0 diesel D4204T
+2015-|SPA T8 Recharge|2.0 plug-in hybrid B4204T 4WD
+grades: Momentum, Inscription, R-Design, Plus, Ultimate, Excellence
+@FE
+#FE
+2006-|FE D7 / D8|7.2-7.7 diesel D7E / D8K
+grades: 4x2, 6x2, Rigid
+@FL
+#FL
+1985-|FL D6 / D7 / D8|5.5-7.7 diesel D6 / D7E / D8K
+grades: 4x2, Rigid, Tipper
+@FM
+#FM
+1998-|FM D12 / D13|12.1-12.8 diesel D12 / D13
+1998-|FM D11|10.8 diesel D11
+grades: 4x2, 6x4, 8x4, Tractor, Tipper
+@FMX
+#FMX
+2010-|FMX D11 / D13|10.8-12.8 diesel D11K / D13K
+grades: 6x4, 8x4, Tipper, Tractor
+@FH
+#FH
+1993-|FH D12 / D13|12.1-12.8 diesel D12 / D13
+1993-|FH D16|16.1 diesel D16
+grades: FH12, FH13, FH16, 4x2, 6x4, Tractor
+@B Series Bus
+#B7 / B9 / B11 / B12
+1997-|B7R / B9R / B11R|7.1-10.8 diesel D7 / D9 / D11
+1997-|B12 / B13R|12.1-12.8 diesel D12 / D13
+grades: B7R, B9R, B11R, B12B, B13R

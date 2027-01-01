@@ -52,6 +52,45 @@ class RegisterTest extends TestCase
         $this->assertCount(1, St::all('customers'));
     }
 
+    public function test_register_picks_one_year_and_engine_version(): void
+    {
+        $j = $this->getJson('/cars/versions?make=Toyota&model=Vitz')->assertOk()->json();
+        $this->assertNotEmpty($j['versions']);
+        $this->assertNotEmpty($j['grades']);
+        [$id, $label] = $j['versions'][0];
+        $this->assertMatchesRegularExpression('/^\d{4}\x{2013}\d{4} · .+ · .+/u', $label);
+
+        Sms::$sent = [];
+        $this->post('/register', $this->form(['model' => 'Vitz', 'variantId' => $id, 'grade' => 'RS']))->assertRedirect('/register/code');
+        preg_match('/\b(\d{6})\b/', Sms::$sent[0]['message'], $m);
+        $this->post('/register/code', ['code' => $m[1]])->assertRedirect('/account');
+        $car = array_values(St::all('customers'))[0]['cars'][0];
+        $this->assertSame($id, $car['variantId']);
+        $this->assertSame('RS', $car['grade']);
+    }
+
+    public function test_car_not_in_the_list_tells_the_owner(): void
+    {
+        Sms::$sent = [];
+        $this->post('/register', $this->form(['variantId' => 'none', 'engine' => '2015, 1.5 hybrid']))->assertRedirect('/register/code');
+        preg_match('/\b(\d{6})\b/', Sms::$sent[0]['message'], $m);
+        $this->post('/register/code', ['code' => $m[1]])->assertRedirect('/account');
+        $car = array_values(St::all('customers'))[0]['cars'][0];
+        $this->assertArrayNotHasKey('variantId', $car);
+        $this->assertSame('2015, 1.5 hybrid', $car['notListed']);
+        $this->assertStringContainsString('2015, 1.5 hybrid', implode(' ', array_column(St::all('notes'), 'text')));
+    }
+
+    public function test_a_version_of_another_model_is_dropped(): void
+    {
+        $other = $this->getJson('/cars/versions?make=Toyota&model=Hilux')->json('versions.0.0');
+        Sms::$sent = [];
+        $this->post('/register', $this->form(['variantId' => $other]))->assertRedirect('/register/code');
+        preg_match('/\b(\d{6})\b/', Sms::$sent[0]['message'], $m);
+        $this->post('/register/code', ['code' => $m[1]]);
+        $this->assertArrayNotHasKey('variantId', array_values(St::all('customers'))[0]['cars'][0]);
+    }
+
     public function test_details_are_checked(): void
     {
         Sms::$sent = [];

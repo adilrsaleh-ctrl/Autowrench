@@ -282,6 +282,61 @@ class SiteController extends Controller
         });
     }
 
+    /** Each model's versions for the "Year and engine" box: [["id","1999–2005 · 1.3 petrol 2NZ-FE · NCP10"], ...], oldest first, plus grade names. */
+    public static function carVersions(): array
+    {
+        $f = public_path('app/cars.js');
+        return Cache::remember('site-car-versions:' . (int) @filemtime($f), 86400, function () use ($f) {
+            $js = (string) @file_get_contents($f);
+            $grab = function (string $key) use ($js) {
+                $tag = 'window.AW_DATA.' . $key . '=';
+                $at = strpos($js, $tag);
+                if ($at === false) {
+                    return [];
+                }
+                $at += strlen($tag);
+                $end = strpos($js, ";\n", $at);
+                return json_decode(substr($js, $at, ($end === false ? strlen(rtrim($js, ";\n ")) : $end) - $at), true) ?: [];
+            };
+            $out = [];
+            $add = function (array $v) use (&$out) {
+                if (!empty($v['hidden']) || empty($v['make']) || empty($v['model']) || empty($v['id'])) {
+                    return;
+                }
+                $out[$v['make'] . '|' . $v['model']][] = ['id' => $v['id'], 'label' => self::versionLabel($v), 'y' => (int) substr((string) ($v['years'] ?? ''), 0, 4)];
+            };
+            array_map($add, $grab('variants'));
+            array_map($add, ((St::get('settings', 'main') ?? [])['customVariants'] ?? []));
+            foreach ($out as &$list) {
+                usort($list, fn ($a, $b) => (($a['y'] ?: 9999) <=> ($b['y'] ?: 9999)) ?: strnatcasecmp($a['label'], $b['label']));
+                $list = array_map(fn ($x) => [$x['id'], $x['label']], $list);
+            }
+            unset($list);
+            return ['versions' => $out, 'grades' => $grab('grades')];
+        });
+    }
+
+    /** "1999–2005 · 1.3 petrol 2NZ-FE · NCP10" (the same words as AW.vopt in biz.js). */
+    public static function versionLabel(array $v): string
+    {
+        $y = (string) ($v['years'] ?? '');
+        if (preg_match('/(\d{4})\s*[-–]\s*(\d{4})?/u', $y, $m)) {
+            $y = !empty($m[2]) ? $m[1] . '–' . $m[2] : $m[1] . ' – now';
+        }
+        $chassis = trim(explode(' / ', (string) ($v['chassis'] ?? ''))[0]);
+        $eng = trim((string) ($v['engine'] ?? ''));
+        return implode(' · ', array_filter([$y, $eng, $chassis, (($v['drive'] ?? '') === '4WD' && !str_contains($eng, '4WD')) ? '4WD' : ''], fn ($x) => $x !== ''));
+    }
+
+    /** GET /cars/versions?make=&model= for the register form. */
+    public function versions(Request $r)
+    {
+        $k = (string) $r->query('make') . '|' . (string) $r->query('model');
+        $all = self::carVersions();
+        return response()->json(['versions' => $all['versions'][$k] ?? [], 'grades' => $all['grades'][$k] ?? []])
+            ->header('Cache-Control', 'public, max-age=3600');
+    }
+
     public function register(Request $r)
     {
         if ($r->session()->get('aw_cust')) {
@@ -299,7 +354,9 @@ class SiteController extends Controller
             'make' => ['required', 'string', 'max:40'],
             'model' => ['required', 'string', 'max:60'],
             'year' => ['nullable', 'integer', 'min:1960', 'max:' . (date('Y') + 1)],
-            'engine' => ['nullable', 'string', 'max:60'],
+            'engine' => ['nullable', 'string', 'max:80'],
+            'variantId' => ['nullable', 'string', 'max:40'],
+            'grade' => ['nullable', 'string', 'max:40'],
             'plate' => ['required', 'string', 'min:3', 'max:20'],
             'email' => ['nullable', 'email', 'max:120'],
         ], [], ['name' => $this->t($r, 'Your name'), 'phone' => $this->t($r, 'Your phone number'), 'make' => $this->t($r, 'Make'), 'model' => $this->t($r, 'Model'), 'plate' => $this->t($r, 'Plate number')]);
@@ -322,10 +379,16 @@ class SiteController extends Controller
         }
         RateLimiter::hit($key, 15 * 60);
         RateLimiter::hit($keyIp, 3600);
+        // The version must belong to the chosen model; anything else is dropped ("Not sure").
+        $vid = (string) ($d['variantId'] ?? '');
+        $typed = $vid === 'none' ? trim((string) ($d['engine'] ?? '')) : '';
+        if ($vid === 'none' || ($vid !== '' && !in_array($vid, array_column(self::carVersions()['versions'][$d['make'] . '|' . $d['model']] ?? [], 0), true))) {
+            $vid = '';
+        }
         $code = (string) random_int(100000, 999999);
         $reg = [
             'name' => trim($d['name']), 'phone' => $phone, 'email' => trim((string) ($d['email'] ?? '')), 'lang' => $lang,
-            'car' => array_filter(['make' => $d['make'], 'model' => $d['model'], 'year' => isset($d['year']) ? (string) $d['year'] : '', 'engine' => trim((string) ($d['engine'] ?? '')), 'plate' => strtoupper(preg_replace('/\s+/', ' ', trim($d['plate'])))], fn ($v) => $v !== ''),
+            'car' => array_filter(['make' => $d['make'], 'model' => $d['model'], 'variantId' => $vid, 'grade' => trim((string) ($d['grade'] ?? '')), 'year' => isset($d['year']) ? (string) $d['year'] : '', 'notListed' => $typed, 'plate' => strtoupper(preg_replace('/\s+/', ' ', trim($d['plate'])))], fn ($v) => $v !== ''),
         ];
         Cache::put('site-reg:' . Phone::digits9($phone), ['reg' => $reg, 'hash' => Hash::make($code), 'tries' => 0], now()->addMinutes(self::CODE_MINUTES));
         Sms::send($phone, $lang === 'sw'
@@ -380,7 +443,7 @@ class SiteController extends Controller
                 }
             }
             $car = trim(($reg['car']['make'] ?? '') . ' ' . ($reg['car']['model'] ?? ''));
-            St::save('notes', ['id' => St::uid('no'), 'title' => 'New customer registered online', 'text' => mb_substr($c['name'] . ' (' . $c['phone'] . ') registered on the website: ' . $car . ', ' . ($reg['car']['plate'] ?? '') . '.' . ($other ? ' Note: this plate is also on ' . ($other['name'] ?? 'another customer') . '.' : ''), 0, 500), 'link' => '#/customers', 'at' => St::now(), 'read' => false]);
+            St::save('notes', ['id' => St::uid('no'), 'title' => 'New customer registered online', 'text' => mb_substr($c['name'] . ' (' . $c['phone'] . ') registered on the website: ' . $car . ', ' . ($reg['car']['plate'] ?? '') . '.' . (!empty($reg['car']['notListed']) ? ' Their car version is not in the list. They typed: "' . $reg['car']['notListed'] . '". Add it in Car matching and pick it on their car.' : '') . ($other ? ' Note: this plate is also on ' . ($other['name'] ?? 'another customer') . '.' : ''), 0, 500), 'link' => '#/customers', 'at' => St::now(), 'read' => false]);
             self::welcome($c);
         }
         $r->session()->regenerate();

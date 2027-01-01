@@ -1,0 +1,756 @@
+!Audi
+@80
+#B3 / B4
+1986-1996|B3 / B4 80|1.6-2.8 petrol ABT / ABK / AAH V6
+1986-1996|B4 80 TDI|1.9 diesel 1Z
+grades: Sedan, Avant, Quattro
+@100
+#C3 / C4
+1982-1994|C3 / C4 100|2.0-2.8 petrol NF / AAR / AAH V6
+1990-1994|C4 100 TDI|2.5 diesel AAT
+grades: Sedan, Avant, Quattro
+@A1
+#8X
+2010-2018|8X 1.0 / 1.2 / 1.4 TFSI|1.0-1.4 turbo petrol CHZ / CBZ / CAX
+2010-2018|8X 1.6 TDI|1.4-1.6 diesel CUS / CAY
+#GB
+2018-|GB 25 / 30 / 35 / 40 TFSI|1.0-2.0 turbo petrol DKL / DAD / DNP
+grades: 25 TFSI, 30 TFSI, 35 TFSI, 40 TFSI, S line, Sportback, Citycarver
+@A2
+#8Z
+1999-2005|8Z 1.4 / 1.6 FSI|1.4-1.6 petrol AUA / BAD
+1999-2005|8Z 1.4 TDI|1.4 diesel AMF
+grades: Standard, Sport
+@A3
+#8L
+1996-2003|8L 1.6 / 1.8 / 1.8T|1.6-1.8 petrol AKL / AGN / AGU turbo
+1996-2003|8L 1.9 TDI|1.9 diesel AHF / ASV
+#8P
+2003-2013|8P 1.6 / 2.0 FSI|1.6-2.0 petrol BGU / AXW
+2003-2013|8P 1.4 / 1.8 / 2.0 TFSI|1.4-2.0 turbo petrol CAX / BYT / BWA
+2003-2013|8P 1.9 / 2.0 TDI|1.9-2.0 diesel BKC / BKD / CFF
+2006-2013|8P 3.2 V6|3.2 petrol BMJ V6
+#8V
+2012-2020|8V 1.0 / 1.4 / 1.5 TFSI|1.0-1.5 turbo petrol CHZ / CZE / DAD
+2012-2020|8V 1.8 / 2.0 TFSI|1.8-2.0 turbo petrol CJS / CJX
+2012-2020|8V 1.6 / 2.0 TDI|1.6-2.0 diesel CLH / CRB
+2014-2020|8V e-tron|1.4 plug-in hybrid CUK
+#8Y
+2020-|8Y 30 / 35 TFSI|1.0-1.5 turbo petrol DLA / DPC
+2020-|8Y 40 TFSI|2.0 turbo petrol DNP
+2020-|8Y 30 / 35 TDI|2.0 diesel DTT
+2020-|8Y 40 / 45 TFSIe|1.4 plug-in hybrid DGE
+grades: 1.4 TFSI, 1.8 TFSI, 30 TFSI, 35 TFSI, 40 TFSI, S line, Sportback, Sedan, Cabriolet
+@S3
+#8L / 8P / 8V / 8Y
+1999-2003|8L S3|1.8 turbo petrol APY / AMK
+2006-2013|8P S3|2.0 turbo petrol BHZ / CDL
+2013-2020|8V S3|2.0 turbo petrol CJX
+2020-|8Y S3|2.0 turbo petrol DNF
+grades: Sportback, Sedan
+@RS3
+#8P / 8V / 8Y
+2011-2012|8P RS3|2.5 turbo petrol CEP 5-cyl
+2015-2020|8V RS3|2.5 turbo petrol CZG / DAZ 5-cyl
+2021-|8Y RS3|2.5 turbo petrol DNW 5-cyl
+grades: Sportback, Sedan
+@A4
+#B5
+1994-2001|B5 1.6 / 1.8 / 1.8T|1.6-1.8 petrol ADP / ADR / AEB turbo
+1994-2001|B5 2.4 / 2.8 V6|2.4-2.8 petrol ALF / AGA V6
+1994-2001|B5 1.9 TDI|1.9 diesel AFN / AVG
+#B6
+2000-2004|B6 1.8T|1.8 turbo petrol AMB / BFB
+2000-2004|B6 2.0|2.0 petrol ALT
+2000-2004|B6 3.0 V6|3.0 petrol ASN V6
+2000-2004|B6 1.9 / 2.5 TDI|1.9-2.5 diesel AWX / AKE
+#B7
+2004-2008|B7 1.8T / 2.0 TFSI|1.8-2.0 turbo petrol BFB / BWE / BUL
+2004-2008|B7 3.2 FSI|3.2 petrol AUK V6
+2004-2008|B7 2.0 / 2.7 / 3.0 TDI|2.0-3.0 diesel BLB / BPP / BKN
+#B8
+2008-2016|B8 1.8 TFSI|1.8 turbo petrol CDH / CJE
+2008-2016|B8 2.0 TFSI|2.0 turbo petrol CDN / CAE
+2008-2016|B8 3.2 FSI / 3.0 TFSI|3.0-3.2 petrol CAL / CAK V6
+2008-2016|B8 2.0 TDI|2.0 diesel CAG / CJC
+2008-2016|B8 2.7 / 3.0 TDI|2.7-3.0 diesel CGK / CCW V6
+#B9
+2015-2024|B9 1.4 TFSI / 35 TFSI|1.4 turbo petrol CVN
+2015-2024|B9 2.0 TFSI / 40 / 45 TFSI|2.0 turbo petrol CVK / DEM / CYR
+2015-2024|B9 2.0 TDI / 35 / 40 TDI|2.0 diesel DEU / DET
+2015-2024|B9 3.0 TDI|3.0 diesel CSW V6
+grades: 1.8T, 2.0 TFSI, 35 TFSI, 40 TFSI, 45 TFSI, TDI, Avant, Quattro, S line
+@A4 allroad
+#B8 / B9
+2009-2016|B8 allroad 2.0 TFSI / TDI|2.0 turbo petrol / diesel CDN / CGL
+2016-|B9 allroad 45 TFSI / 40 TDI|2.0 turbo petrol / diesel CYR / DEU
+grades: allroad quattro
+@S4
+#B5 / B6 / B7 / B8 / B9
+1997-2001|B5 S4|2.7 twin-turbo petrol AGB V6
+2003-2008|B6 / B7 S4|4.2 petrol BBK V8
+2009-2016|B8 S4|3.0 supercharged petrol CAK V6
+2016-|B9 S4|3.0 turbo petrol CWG / TDI diesel
+grades: Sedan, Avant
+@RS4
+#B7 / B8 / B9
+2006-2008|B7 RS4|4.2 petrol BNS V8
+2012-2015|B8 RS4|4.2 petrol CFS V8
+2017-|B9 RS4|2.9 twin-turbo petrol DEC V6
+grades: Avant, Sedan, Cabriolet
+@A5
+#8T
+2007-2017|8T 1.8 / 2.0 TFSI|1.8-2.0 turbo petrol CJE / CDN
+2007-2017|8T 3.2 FSI / 3.0 TFSI|3.0-3.2 petrol CAL / CCB
+2007-2017|8T 2.0 / 2.7 / 3.0 TDI|2.0-3.0 diesel CAG / CGK / CCW
+#F5
+2016-|F5 35 / 40 / 45 TFSI|2.0 turbo petrol CVK / DEM / CYR
+2016-|F5 35 / 40 TDI|2.0 diesel DEU
+2016-|F5 50 TDI|3.0 diesel CSW
+grades: Coupe, Sportback, Cabriolet, S line
+@S5
+#8T / F5
+2007-2017|8T S5|4.2 petrol CAU V8 / 3.0 supercharged CGW V6
+2017-|F5 S5|3.0 turbo petrol CWG V6
+grades: Coupe, Sportback, Cabriolet
+@RS5
+#8T / F5
+2010-2015|8T RS5|4.2 petrol CFS V8
+2017-|F5 RS5|2.9 twin-turbo petrol DECA V6
+grades: Coupe, Sportback
+@A6
+#C5
+1997-2004|C5 1.8T / 2.4 / 2.8|1.8-2.8 petrol AEB / APS / ACK
+1997-2004|C5 2.7T / 4.2|2.7-4.2 petrol ARE / ARS
+1997-2004|C5 1.9 / 2.5 TDI|1.9-2.5 diesel AVF / AKE
+#C6
+2004-2011|C6 2.0 TFSI|2.0 turbo petrol BPJ
+2004-2011|C6 2.4 / 2.8 / 3.2 FSI|2.4-3.2 petrol BDW / CCE / AUK V6
+2004-2011|C6 3.0 TFSI / 4.2|3.0-4.2 petrol CAJ / BAT
+2004-2011|C6 2.0 / 2.7 / 3.0 TDI|2.0-3.0 diesel BRE / BPP / ASB
+#C7
+2011-2018|C7 1.8 / 2.0 TFSI|1.8-2.0 turbo petrol CYG / CDN
+2011-2018|C7 2.8 / 3.0 TFSI|2.8-3.0 petrol CHV / CGW V6
+2011-2018|C7 2.0 TDI|2.0 diesel CGL
+2011-2018|C7 3.0 TDI|3.0 diesel CDU / CRT
+#C8
+2018-|C8 40 / 45 TFSI|2.0 turbo mild hybrid DKN / DLH
+2018-|C8 55 TFSI|3.0 turbo mild hybrid DLZ
+2018-|C8 40 TDI|2.0 mild hybrid diesel DFB
+2018-|C8 50 TDI|3.0 mild hybrid diesel DDV
+2019-|C8 55 TFSIe|2.0 plug-in hybrid DLH
+grades: 2.0 TFSI, 2.8 FSI, 3.0 TFSI, 40 TFSI, 45 TFSI, 55 TFSI, TDI, Avant, Quattro, S line
+@A6 allroad
+#C5 / C6 / C7 / C8
+2000-2005|C5 allroad|2.7-4.2 petrol / 2.5 TDI
+2006-2011|C6 allroad|3.0-4.2 petrol / 2.7-3.0 TDI
+2012-2018|C7 allroad|3.0 TFSI / 3.0 TDI
+2019-|C8 allroad|3.0 TDI / 55 TFSI mild hybrid
+grades: allroad quattro
+@S6
+#C5 / C6 / C7 / C8
+1999-2004|C5 S6|4.2 petrol ANK V8
+2006-2011|C6 S6|5.2 petrol BXA V10
+2012-2018|C7 S6|4.0 twin-turbo petrol CEU V8
+2019-|C8 S6|2.9 twin-turbo petrol / 3.0 TDI
+grades: Sedan, Avant
+@RS6
+#C5 / C6 / C7 / C8
+2002-2004|C5 RS6|4.2 twin-turbo petrol BCY V8
+2008-2010|C6 RS6|5.0 twin-turbo petrol BUH V10
+2013-2018|C7 RS6|4.0 twin-turbo petrol CRD V8
+2019-|C8 RS6|4.0 twin-turbo mild hybrid DJP V8
+grades: Avant, Performance
+@A7
+#4G
+2010-2018|4G 3.0 TFSI|3.0 supercharged petrol CGW / CREC V6
+2010-2018|4G 3.0 TDI|3.0 diesel CDU / CRT V6
+2010-2018|4G 1.8 / 2.0 TFSI|1.8-2.0 turbo petrol CYG / CYP
+#4K
+2018-|4K 45 TFSI|2.0 turbo mild hybrid DKN
+2018-|4K 55 TFSI|3.0 turbo mild hybrid DLZ
+2018-|4K 45 / 50 TDI|3.0 mild hybrid diesel DDV
+2019-|4K 55 TFSIe|2.0 plug-in hybrid DLH
+grades: Sportback, S line, Quattro
+@RS7
+#4G / 4K
+2013-2018|4G RS7|4.0 twin-turbo petrol CRD V8
+2019-|4K RS7|4.0 twin-turbo mild hybrid DJP V8
+grades: Sportback, Performance
+@A8
+#D2
+1994-2002|D2 2.8 / 3.7 / 4.2|2.8-4.2 petrol AMX / AKJ / ABZ
+1994-2002|D2 2.5 TDI / 3.3 TDI|2.5-3.3 diesel AKN / AKF
+#D3
+2002-2010|D3 3.0 / 3.2 FSI|3.0-3.2 petrol ASN / BPK V6
+2002-2010|D3 4.2 / 6.0 W12|4.2-6.0 petrol BFM / BHT
+2002-2010|D3 3.0 / 4.2 TDI|3.0-4.2 diesel ASB / BVN
+#D4
+2010-2017|D4 3.0 TFSI|3.0 supercharged petrol CGW / CREG
+2010-2017|D4 4.0 TFSI / 4.2 FSI|4.0-4.2 petrol CTG / CDR V8
+2010-2017|D4 6.3 W12|6.3 petrol CTNA W12
+2010-2017|D4 3.0 / 4.2 TDI|3.0-4.2 diesel CDT / CTE
+#D5
+2017-|D5 55 TFSI|3.0 turbo mild hybrid CZSE
+2017-|D5 60 TFSI|4.0 twin-turbo mild hybrid DDTA V8
+2017-|D5 50 TDI|3.0 mild hybrid diesel DDVC
+2019-|D5 60 TFSIe|3.0 plug-in hybrid CZS
+grades: A8, A8 L, Quattro, S8
+@S8
+#D2 / D3 / D4 / D5
+1996-2002|D2 S8|4.2 petrol AQH V8
+2006-2010|D3 S8|5.2 petrol BSM V10
+2012-2017|D4 S8|4.0 twin-turbo petrol CGT V8
+2019-|D5 S8|4.0 twin-turbo mild hybrid EA825 V8
+grades: S8, S8 Plus
+@Q2
+#GA
+2016-|GA 30 TFSI / 1.0 TFSI|1.0 turbo petrol CHZ / DKR
+2016-|GA 35 TFSI / 1.4-1.5 TFSI|1.4-1.5 turbo petrol CZE / DAD
+2016-|GA 40 TFSI|2.0 turbo petrol DKZ
+2016-|GA 1.6 / 2.0 TDI|1.6-2.0 diesel DDY / DFG
+grades: 30 TFSI, 35 TFSI, 40 TFSI, S line, SQ2
+@Q3
+#8U
+2011-2018|8U 1.4 TFSI|1.4 turbo petrol CZD
+2011-2018|8U 2.0 TFSI|2.0 turbo petrol CCZ / CPS
+2011-2018|8U 2.0 TDI|2.0 diesel CFF / CUV
+#F3
+2018-|F3 35 TFSI|1.5 turbo petrol DPC
+2018-|F3 40 / 45 TFSI|2.0 turbo petrol DKT
+2018-|F3 35 / 40 TDI|2.0 diesel DFG / DTT
+2021-|F3 45 TFSIe|1.4 plug-in hybrid DGE
+grades: 35 TFSI, 40 TFSI, 45 TFSI, TDI, Sportback, S line
+@Q4 e-tron
+#F4
+2021-|F4 35 / 40 e-tron|Electric, rear motor
+2021-|F4 45 / 50 e-tron quattro|Electric, two motors
+grades: 35 e-tron, 40 e-tron, 50 e-tron, Sportback
+@Q5
+#8R
+2008-2017|8R 2.0 TFSI|2.0 turbo petrol CDN / CNC
+2008-2017|8R 3.2 FSI / 3.0 TFSI|3.0-3.2 petrol CALB / CTU V6
+2008-2017|8R 2.0 TDI|2.0 diesel CAH / CGL
+2008-2017|8R 3.0 TDI|3.0 diesel CCW / CDU V6
+2011-2016|8R hybrid quattro|2.0 hybrid CHJ
+#FY
+2016-2024|FY 40 / 45 TFSI|2.0 turbo petrol DAX / DKN
+2016-2024|FY 35 / 40 TDI|2.0 diesel DETA / DFB
+2016-2024|FY 50 TDI|3.0 diesel DCP V6
+2019-2024|FY 50 / 55 TFSIe|2.0 plug-in hybrid DAXB
+#GU (FY successor)
+2024-|GU TFSI / TDI|2.0 turbo mild hybrid / diesel
+grades: 2.0 TFSI, 40 TFSI, 45 TFSI, TDI, Sportback, S line
+@SQ5
+#8R / FY
+2013-2017|8R SQ5|3.0 diesel / 3.0 TFSI V6
+2017-|FY SQ5|3.0 turbo petrol CWGD / 3.0 TDI
+grades: SQ5, Sportback
+@Q6
+#e-tron (PPE)
+2024-|Q6 e-tron|Electric, two motors
+grades: Q6 e-tron, SQ6
+@Q7
+#4L
+2005-2015|4L 3.6 FSI|3.6 petrol BHK V6
+2005-2015|4L 3.0 TFSI|3.0 supercharged petrol CJT V6
+2005-2015|4L 4.2 FSI|4.2 petrol BAR V8
+2005-2015|4L 3.0 TDI|3.0 diesel CASA / BUG V6
+2005-2015|4L 4.2 / 6.0 TDI|4.2-6.0 diesel BTR / CCGA V8 / V12
+#4M
+2015-|4M 2.0 / 45 TFSI|2.0 turbo petrol CYR / DKN
+2015-|4M 3.0 / 55 TFSI|3.0 turbo petrol CREC / CZS V6
+2015-|4M 45 / 50 TDI|3.0 diesel DCB / DHX V6
+2016-|4M e-tron / 55 TFSIe|3.0 plug-in hybrid CZSE
+grades: 3.0 TFSI, 45 TFSI, 55 TFSI, 45 TDI, 50 TDI, S line, SQ7
+@SQ7
+#4M
+2016-2019|4M SQ7 TDI|4.0 twin-turbo diesel CZAC V8
+2020-|4M SQ7 TFSI|4.0 twin-turbo petrol DHXA V8
+grades: SQ7
+@Q8
+#4M
+2018-|4M 45 TDI / 50 TDI|3.0 mild hybrid diesel DDVB
+2018-|4M 55 TFSI|3.0 turbo mild hybrid DCBE
+2020-|4M 60 TFSIe|3.0 plug-in hybrid DLS
+grades: 45 TDI, 50 TDI, 55 TFSI, S line
+@SQ8
+#4M
+2019-|4M SQ8|4.0 twin-turbo petrol DJPB / diesel
+grades: SQ8
+@RS Q8
+#4M
+2020-|4M RS Q8|4.0 twin-turbo mild hybrid DHUA V8
+grades: RS Q8, Performance
+@e-tron
+#GE
+2019-2022|GE 50 / 55 quattro|Electric, two motors, 71-95 kWh battery
+grades: 50 quattro, 55 quattro, S, Sportback
+@Q8 e-tron
+#GE
+2023-|GE 50 / 55 quattro|Electric, two motors, 89-114 kWh battery
+grades: 50 quattro, 55 quattro, SQ8, Sportback
+@e-tron GT
+#F8
+2021-|F8 e-tron GT / RS e-tron GT|Electric, two motors, 93 kWh battery
+grades: e-tron GT quattro, RS e-tron GT
+@R8
+#42 / 4S
+2006-2015|42 R8 4.2|4.2 petrol BYH V8
+2008-2015|42 R8 5.2|5.2 petrol BUJ V10
+2015-2024|4S R8 V10|5.2 petrol CSP / DKA V10
+grades: V8, V10, V10 Plus, Performance, Spyder
+@TT
+#8N
+1998-2006|8N 1.8T|1.8 turbo petrol APX / BAM / AJQ
+1998-2006|8N 3.2 V6|3.2 petrol BHE V6
+#8J
+2006-2014|8J 1.8 / 2.0 TFSI|1.8-2.0 turbo petrol CDA / CCZ
+2006-2014|8J 3.2 V6|3.2 petrol BUB V6
+2008-2014|8J 2.0 TDI|2.0 diesel CBB
+2009-2014|8J TT RS|2.5 turbo petrol CEP 5-cyl
+#FV
+2014-2023|FV 1.8 / 2.0 TFSI / 40 / 45 TFSI|1.8-2.0 turbo petrol CJS / CHH / DKZ
+2014-2023|FV 2.0 TDI|2.0 diesel CUN
+2014-2023|FV TTS / TT RS|2.0-2.5 turbo petrol CJX / DAZ
+grades: Coupe, Roadster, TTS, TT RS, S line
+!Volkswagen
+@Amarok
+#2H
+2010-2020|2H 2.0 TDI|2.0 diesel CDC / CNF / CSH
+2010-2020|2H 2.0 TSI|2.0 turbo petrol CDB
+2016-2020|2H 3.0 TDI V6|3.0 diesel DDX / CXF
+#ST (Ford Ranger based)
+2022-|ST 2.0 TDI|2.0 diesel (Ford Panther)
+2022-|ST 3.0 TDI V6|3.0 diesel (Ford Lion V6)
+grades: Trendline, Comfortline, Highline, Aventura, Canyon, PanAmericana
+@Arteon
+#3H
+2017-|3H 1.5 TSI|1.5 turbo petrol DADA
+2017-|3H 2.0 TSI|2.0 turbo petrol DKZ / CHH
+2017-|3H 2.0 TDI|2.0 diesel DFH / DTT
+2020-|3H eHybrid|1.4 plug-in hybrid DGE
+grades: Elegance, R-Line, Shooting Brake, R
+@Atlas
+#CA1
+2017-|CA1 2.0 TSI|2.0 turbo petrol DGU
+2017-|CA1 3.6 VR6|3.6 petrol CDVC VR6
+grades: S, SE, SEL, Cross Sport
+@Teramont
+#CA1
+2017-|CA1 2.0 TSI|2.0 turbo petrol DGU
+2017-|CA1 2.5 V6 / 3.6 VR6|2.5-3.6 petrol DPK / CDV
+grades: Comfortline, Highline, Cross Sport
+@Beetle
+#1C / 9C (New Beetle)
+1997-2011|1C 1.6 / 2.0|1.6-2.0 petrol AEH / AZJ
+1997-2011|1C 1.8T|1.8 turbo petrol AWU / APH
+1997-2011|1C 1.9 TDI|1.9 diesel ALH / BEW
+#5C (Beetle A5)
+2011-2019|5C 1.2 / 1.4 TSI|1.2-1.4 turbo petrol CBZ / CZD
+2011-2019|5C 2.0 TSI|2.0 turbo petrol CCZ / CPL
+2011-2019|5C 1.6 / 2.0 TDI|1.6-2.0 diesel CAY / CFF
+#Type 1 (classic)
+1938-2003|Type 1|1.2-1.6 petrol air-cooled flat-4
+grades: Base, Sport, Design, Dune, Cabriolet
+@Bora
+#1J
+1998-2005|1J 1.6 / 2.0|1.6-2.0 petrol AKL / AZJ
+1998-2005|1J 1.8T|1.8 turbo petrol AUM
+1998-2005|1J 1.9 TDI|1.9 diesel ASZ / AXR
+grades: Comfortline, Highline, Variant
+@Caddy
+#9K / 2K
+1995-2003|9K 1.4 / 1.6|1.4-1.6 petrol AEX / AEE
+1995-2003|9K 1.9 D / SDI|1.9 diesel 1Y / AEY
+#2K / 2C
+2003-2020|2K 1.2 / 1.4 TSI|1.2-1.4 turbo petrol CBZ / CZC
+2003-2020|2K 1.6|1.6 petrol BSE
+2003-2020|2K 1.6 / 1.9 / 2.0 TDI|1.6-2.0 diesel CAY / BLS / CFH
+#SB
+2020-|SB 1.5 TSI|1.5 turbo petrol DPB
+2020-|SB 2.0 TDI|2.0 diesel DTR
+grades: Panel Van, Maxi, Life, Kombi
+@Caravelle
+#T4
+1990-2003|T4 2.0 / 2.5|2.0-2.5 petrol AAC / ACU
+1990-2003|T4 1.9 / 2.4 D / 2.5 TDI|1.9-2.5 diesel ABL / AAB / ACV
+#T5
+2003-2015|T5 2.0|2.0 petrol AXA
+2003-2015|T5 1.9 / 2.5 TDI|1.9-2.5 diesel AXB / AXD
+2009-2015|T5 2.0 TDI|2.0 diesel CAA / CFC
+#T6 / T6.1
+2015-|T6 2.0 TSI|2.0 turbo petrol CJK
+2015-|T6 2.0 TDI|2.0 diesel CXH / CXF
+grades: Trendline, Comfortline, Highline, Long
+@Crafter
+#2E
+2006-2016|2E 2.5 TDI|2.5 diesel BJK / CEB
+2011-2016|2E 2.0 TDI|2.0 diesel CKT / CKU
+#SY / SZ
+2016-|SY 2.0 TDI|2.0 diesel DAU / DAV
+2018-|e-Crafter|Electric, 35.8 kWh battery
+grades: Panel Van, Kombi, Chassis Cab, High Roof, Long
+@Fox
+#5Z
+2003-2021|5Z 1.2 / 1.4 / 1.6|1.2-1.6 petrol BMD / BKR / BAH
+grades: Base, Trendline, Urban
+@Gol
+#G3 / G4 / G5 / G6 / G7
+1994-2023|Gol 1.0 / 1.6|1.0-1.6 petrol EA111 / EA211
+grades: Trend, Power, Rallye, Track
+@Golf
+#Mk3 (1H)
+1991-1998|1H 1.4 / 1.6 / 1.8 / 2.0|1.4-2.0 petrol AEX / AEE / AAM / 2E
+1991-1998|1H 1.9 D / TDI|1.9 diesel 1Y / 1Z / AHU
+1991-1998|1H VR6|2.8 petrol AAA VR6
+#Mk4 (1J)
+1997-2006|1J 1.4 / 1.6 / 2.0|1.4-2.0 petrol AXP / AKL / AZJ
+1997-2006|1J 1.8T|1.8 turbo petrol AGU / AUM
+1997-2006|1J 1.9 TDI / SDI|1.9 diesel ALH / ASZ / AQM
+1997-2006|1J V5 / V6|2.3-2.8 petrol AGZ / BDE
+#Mk5 (1K)
+2003-2008|1K 1.4 / 1.6|1.4-1.6 petrol BCA / BSE
+2003-2008|1K 1.4 TSI / 2.0 FSI|1.4-2.0 petrol BMY / AXW
+2003-2008|1K 1.9 / 2.0 TDI|1.9-2.0 diesel BXE / BKD
+2004-2008|1K GTI|2.0 turbo petrol AXX / BWA
+#Mk6 (5K)
+2008-2013|5K 1.2 / 1.4 TSI|1.2-1.4 turbo petrol CBZ / CAX / CAV
+2008-2013|5K 1.4 / 1.6|1.4-1.6 petrol CGG / BSE
+2008-2013|5K 1.6 / 2.0 TDI|1.6-2.0 diesel CAY / CBA / CFF
+2009-2013|5K GTI|2.0 turbo petrol CCZ
+#Mk7 (5G)
+2012-2020|5G 1.0 / 1.2 / 1.4 / 1.5 TSI|1.0-1.5 turbo petrol CHZ / CJZ / CZD / DAD
+2012-2020|5G 1.6 / 2.0 TDI|1.6-2.0 diesel CLH / CRB
+2013-2020|5G GTI|2.0 turbo petrol CHH / DLB
+2014-2020|5G GTE|1.4 plug-in hybrid CUK
+2014-2020|5G e-Golf|Electric, 24-35.8 kWh battery
+#Mk8 (CD)
+2019-|CD 1.0 / 1.5 TSI / eTSI|1.0-1.5 turbo petrol DLA / DPC / DFY
+2019-|CD 2.0 TDI|2.0 diesel DTT
+2019-|CD GTI|2.0 turbo petrol DNF
+2020-|CD GTE / eHybrid|1.4 plug-in hybrid DGE
+grades: Trendline, Comfortline, Highline, GTI, GTD, GTE, R-Line
+@Golf GTI
+#Mk5 / Mk6 / Mk7 / Mk8
+2004-2008|1K GTI|2.0 turbo petrol AXX / BWA
+2009-2013|5K GTI|2.0 turbo petrol CCZ
+2013-2020|5G GTI|2.0 turbo petrol CHH / DLB
+2020-|CD GTI|2.0 turbo petrol DNF
+grades: GTI, Performance, Clubsport
+@Golf R
+#Mk6 / Mk7 / Mk8
+2009-2013|5K Golf R|2.0 turbo petrol CDL
+2013-2020|5G Golf R|2.0 turbo petrol CJX / DJH
+2021-|CD Golf R|2.0 turbo petrol DNF
+grades: R, R Performance
+@Golf Plus
+#5M
+2005-2014|5M 1.4 / 1.6|1.4-1.6 petrol BUD / BSE
+2005-2014|5M 1.2 / 1.4 TSI|1.2-1.4 turbo petrol CBZ / CAX
+2005-2014|5M 1.6 / 1.9 / 2.0 TDI|1.6-2.0 diesel CAY / BXE / BKD
+grades: Trendline, Comfortline, Highline, Cross
+@Golf Variant
+#1J / 1K / 5K / 5G / CD
+1999-2006|1J Variant|1.4-2.0 petrol / 1.9 TDI
+2007-2014|1K / 5K Variant|1.2-1.4 TSI / 1.6-2.0 TDI
+2013-2020|5G Variant|1.0-1.5 TSI / 1.6-2.0 TDI
+2020-|CD Variant|1.0-1.5 TSI / eTSI / 2.0 TDI
+grades: Trendline, Comfortline, Highline, Alltrack
+@ID. Buzz
+#EB
+2022-|EB|Electric, rear motor, 77-86 kWh battery
+grades: Pro, GTX, Cargo, LWB
+@ID.3
+#E1
+2020-|E1|Electric, rear motor, 45-77 kWh battery
+grades: Pure, Pro, Pro S, GTX
+@ID.4
+#E2
+2020-|E2 Pure / Pro|Electric, rear motor
+2021-|E2 GTX|Electric, two motors (AWD)
+grades: Pure, Pro, Pro S, GTX, Crozz
+@Jetta
+#A5 (1K)
+2005-2010|1K 1.4 TSI / 1.6 / 2.0 FSI|1.4-2.0 petrol CAX / BSE / BLR
+2005-2010|1K 2.5|2.5 petrol BGP 5-cyl
+2005-2010|1K 1.9 / 2.0 TDI|1.9-2.0 diesel BXE / BKD / CBE
+#A6 (1B / 16)
+2010-2018|16 1.2 / 1.4 TSI|1.2-1.4 turbo petrol CBZ / CZD
+2010-2018|16 1.6 / 2.0 / 2.5|1.6-2.5 petrol CLR / CBP / CBT
+2010-2018|16 1.6 / 2.0 TDI|1.6-2.0 diesel CAY / CLCA
+2013-2018|16 Hybrid|1.4 hybrid CNLA
+#A7 (BU)
+2018-|BU 1.4 / 1.5 TSI|1.4-1.5 turbo petrol CZDA / DXDB
+2018-|BU GLI 2.0 TSI|2.0 turbo petrol DKT
+grades: Trendline, Comfortline, Highline, GLI, Sport
+@Vento
+#1H / 60 (Polo sedan)
+1992-1998|1H Vento|1.6-2.0 petrol / 1.9 diesel
+2010-2022|60 Vento|1.2 TSI / 1.5-1.6 petrol / 1.5-1.6 TDI
+grades: Trendline, Comfortline, Highline
+@Kombi
+#T1 / T2
+1950-2013|T1 / T2 Kombi|1.4-2.0 petrol air-cooled / 1.4 water-cooled EA111
+grades: Standard, Last Edition
+@Multivan
+#T5 / T6 / T7
+2003-2015|T5 Multivan|2.0 petrol / 1.9-2.5 TDI / 2.0 TDI
+2015-|T6 Multivan|2.0 TSI / 2.0 TDI
+2021-|T7 Multivan|1.5-2.0 TSI / 2.0 TDI / 1.4 eHybrid
+grades: Startline, Trendline, Comfortline, Highline, California
+@Transporter
+#T4
+1990-2003|T4 2.0 / 2.5|2.0-2.5 petrol AAC / ACU
+1990-2003|T4 1.9 / 2.4 D / 2.5 TDI|1.9-2.5 diesel ABL / AAB / ACV / AJT
+#T5
+2003-2015|T5 2.0|2.0 petrol AXA
+2003-2015|T5 1.9 TDI|1.9 diesel AXB / BRR
+2003-2015|T5 2.5 TDI|2.5 diesel AXD / BNZ
+2009-2015|T5 2.0 TDI|2.0 diesel CAA / CAAC / CFCA
+#T6 / T6.1
+2015-|T6 2.0 TSI|2.0 turbo petrol CJK
+2015-|T6 2.0 TDI|2.0 diesel CXH / CXG / DCC
+grades: Panel Van, Kombi, Pickup, Chassis Cab, Shuttle, Long
+@Passat
+#B3 / B4
+1988-1997|B3 / B4 1.6 / 1.8 / 2.0|1.6-2.0 petrol RP / PB / 2E / ADY
+1988-1997|B4 VR6|2.8 petrol AAA VR6
+1988-1997|B4 1.9 TD / TDI|1.9 diesel AAZ / 1Z / AHU
+#B5 (3B)
+1996-2005|3B 1.6 / 1.8 / 2.0|1.6-2.0 petrol AHL / ADR / ALT
+1996-2005|3B 1.8T|1.8 turbo petrol AEB / AWT
+1996-2005|3B 2.3 V5 / 2.8 V6|2.3-2.8 petrol AZX / ATQ
+1996-2005|3B 1.9 / 2.5 TDI|1.9-2.5 diesel AFN / AWX / AKN / BDG
+#B6 (3C)
+2005-2010|3C 1.6 / 1.8 / 2.0 TSI / FSI|1.6-2.0 petrol BSE / BZB / BWA / BLR
+2005-2010|3C 3.2 / 3.6 V6|3.2-3.6 petrol AXZ / BLV VR6
+2005-2010|3C 1.9 / 2.0 TDI|1.9-2.0 diesel BXE / BKP / CBAB
+#B7
+2010-2015|B7 1.4 / 1.8 / 2.0 TSI|1.4-2.0 turbo petrol CAX / CDA / CCZ
+2010-2015|B7 1.6 / 2.0 TDI|1.6-2.0 diesel CAY / CFF / CFG
+#B8
+2014-|B8 1.4 / 1.5 / 1.8 / 2.0 TSI|1.4-2.0 turbo petrol CZC / DPC / CJS / CHH
+2014-|B8 1.6 / 2.0 TDI|1.6-2.0 diesel DCX / CRL / CUA
+2015-|B8 GTE|1.4 plug-in hybrid CUK
+#B9
+2023-|B9 1.5 eTSI / 2.0 TSI|1.5-2.0 turbo petrol DXDB / DNP
+2023-|B9 2.0 TDI|2.0 diesel DTR
+2023-|B9 eHybrid|1.5 plug-in hybrid DXJ
+#NMS (North America / China)
+2011-2022|A32 Passat|1.8-2.5 petrol CPK / CBT / 2.0 TDI / 3.6 VR6
+grades: Trendline, Comfortline, Highline, R-Line, Variant, Alltrack, CC
+@Phaeton
+#3D
+2002-2016|3D 3.2 / 3.6 V6|3.2-3.6 petrol BKL / BWN VR6
+2002-2016|3D 4.2 V8 / 6.0 W12|4.2-6.0 petrol BGH / BAN
+2002-2016|3D 3.0 V6 TDI / 5.0 V10 TDI|3.0-5.0 diesel BMK / AJS
+grades: V6, V8, W12, TDI, Long
+@Polo
+#6N
+1994-2001|6N 1.0 / 1.4 / 1.6|1.0-1.6 petrol AER / AEX / AEE
+1994-2001|6N 1.9 D / SDI|1.9 diesel AEF / AGD
+#9N
+2001-2009|9N 1.2 / 1.4 / 1.6|1.2-1.6 petrol BMD / BKY / BTS
+2001-2009|9N 1.4 / 1.9 TDI|1.4-1.9 diesel BNM / ATD
+#6R / 6C
+2009-2017|6R 1.2 / 1.4 / 1.6|1.2-1.6 petrol CGP / CGG / CLS
+2009-2017|6R 1.2 / 1.4 TSI|1.2-1.4 turbo petrol CBZ / CTH / CZE
+2009-2017|6R 1.2 / 1.6 TDI|1.2-1.6 diesel CFW / CAY
+2010-2017|6R GTI|1.4-1.8 turbo petrol CAV / CZEA
+#AW
+2017-|AW 1.0 MPI|1.0 petrol CHY
+2017-|AW 1.0 TSI|1.0 turbo petrol DKL / DLA
+2017-|AW 1.6 TDI|1.6 diesel DGT
+2017-|AW GTI|2.0 turbo petrol DKZ
+grades: Trendline, Comfortline, Highline, GTI, Beats, Sedan
+@Polo Vivo
+#9N / 6R / AW
+2010-2018|Polo Vivo 1.4 / 1.6|1.4-1.6 petrol BBY / BTS / CLS
+2018-|Polo Vivo 1.4 / 1.6|1.4-1.6 petrol CLP / CLS
+2018-|Polo Vivo GT|1.0 turbo petrol DKL
+grades: Trendline, Comfortline, Highline, GT
+@Saveiro
+#G5 / G6 / G7
+2009-|Saveiro 1.6|1.6 petrol EA111 / EA211
+grades: Robust, Trendline, Cross, Extreme
+@Scirocco
+#13
+2008-2017|13 1.4 / 2.0 TSI|1.4-2.0 turbo petrol CAV / CCZ
+2008-2017|13 2.0 TDI|2.0 diesel CBD / CFG
+2009-2017|13 Scirocco R|2.0 turbo petrol CDL
+grades: Base, GT, R
+@Sharan
+#7M
+1995-2010|7M 1.8T / 2.0|1.8-2.0 petrol AWC / ATM
+1995-2010|7M 2.8 VR6|2.8 petrol AYL VR6
+1995-2010|7M 1.9 TDI|1.9 diesel AUY / ASZ
+#7N
+2010-2022|7N 1.4 / 2.0 TSI|1.4-2.0 turbo petrol CAV / CCZ
+2010-2022|7N 2.0 TDI|2.0 diesel CFF / DFL
+grades: Trendline, Comfortline, Highline
+@T-Cross
+#C1
+2019-|C1 1.0 TSI|1.0 turbo petrol DKR
+2019-|C1 1.5 TSI|1.5 turbo petrol DADA
+2019-|C1 1.6 TDI|1.6 diesel DGT
+grades: Trendline, Comfortline, Highline, R-Line
+@T-Roc
+#A1
+2017-|A1 1.0 / 1.5 TSI|1.0-1.5 turbo petrol DKR / DADA
+2017-|A1 2.0 TSI|2.0 turbo petrol DKZ
+2017-|A1 1.6 / 2.0 TDI|1.6-2.0 diesel DGT / DFF
+2019-|A1 T-Roc R|2.0 turbo petrol DNFC
+grades: Trendline, Comfortline, Highline, R-Line, R, Cabriolet
+@Taigo
+#CS
+2021-|CS 1.0 / 1.5 TSI|1.0-1.5 turbo petrol DLA / DPC
+grades: Life, Style, R-Line
+@Tiguan
+#5N
+2007-2016|5N 1.4 TSI|1.4 turbo petrol CAV / CTH
+2007-2016|5N 2.0 TSI|2.0 turbo petrol CAWB / CCZ
+2007-2016|5N 2.0 TDI|2.0 diesel CBA / CFF
+#AD / BW
+2016-2024|AD 1.4 / 1.5 TSI|1.4-1.5 turbo petrol CZD / DADA
+2016-2024|AD 2.0 TSI|2.0 turbo petrol CZP / DKT
+2016-2024|AD 2.0 TDI|2.0 diesel DFG / DFH
+2020-2024|AD eHybrid|1.4 plug-in hybrid DGE
+#CT
+2024-|CT 1.5 eTSI / 2.0 TSI|1.5-2.0 turbo petrol DXD / DNF
+2024-|CT 2.0 TDI|2.0 diesel DTR
+2024-|CT eHybrid|1.5 plug-in hybrid DXJ
+grades: Trendline, Comfortline, Highline, R-Line, Allspace
+@Tiguan Allspace
+#BW
+2017-|BW 1.4 / 1.5 TSI|1.4-1.5 turbo petrol CZE / DADA
+2017-|BW 2.0 TSI|2.0 turbo petrol DKT / CZP
+2017-|BW 2.0 TDI|2.0 diesel DFG / DFH
+grades: Trendline, Comfortline, Highline, R-Line
+@Touareg
+#7L
+2002-2010|7L 3.2 / 3.6 V6|3.2-3.6 petrol AZZ / BHK VR6
+2002-2010|7L 4.2 V8 / 6.0 W12|4.2-6.0 petrol AXQ / BJN
+2002-2010|7L 2.5 / 3.0 TDI|2.5-3.0 diesel BAC / BKS
+2002-2010|7L 5.0 V10 TDI|5.0 diesel AYH
+#7P
+2010-2018|7P 3.6 V6|3.6 petrol CGRA VR6
+2010-2018|7P 3.0 TDI|3.0 diesel CASD / CRCA V6
+2010-2018|7P 4.2 V8 TDI|4.2 diesel CKDA
+2010-2018|7P Hybrid|3.0 supercharged hybrid CGEA
+#CR
+2018-|CR 3.0 TSI|3.0 turbo petrol CZSE
+2018-|CR 3.0 TDI|3.0 diesel DCBE / DHXA
+2020-|CR eHybrid|3.0 plug-in hybrid DCB
+grades: V6, V8, TDI, R-Line, R, Elegance
+@Touran
+#1T
+2003-2015|1T 1.4 TSI / 1.6|1.4-1.6 petrol CAV / BSE
+2003-2015|1T 1.9 / 2.0 TDI|1.9-2.0 diesel BKC / BMM / CFF
+#5T
+2015-|5T 1.2 / 1.4 / 1.5 TSI|1.2-1.5 turbo petrol CJZ / CZD / DADA
+2015-|5T 1.6 / 2.0 TDI|1.6-2.0 diesel DCX / CRL
+grades: Trendline, Comfortline, Highline, Cross
+@Up
+#AA / 121
+2011-2023|AA 1.0 MPI|1.0 petrol CHY / CHYB
+2011-2023|AA 1.0 TSI (GTI)|1.0 turbo petrol CHZ / DKR
+2013-2023|e-Up|Electric, 18.7-32.3 kWh battery
+grades: Take Up, Move Up, High Up, Cross Up, GTI
+!Porsche
+@911
+#993
+1993-1998|993|3.6 petrol M64 flat-6 / turbo
+#996
+1997-2005|996|3.4-3.6 petrol M96 flat-6 / turbo
+#997
+2004-2012|997|3.6-3.8 petrol M97 / MA1 flat-6 / turbo
+#991
+2011-2019|991|3.4-3.8 petrol MA1 flat-6 / 3.0 twin-turbo MA2
+#992
+2019-|992|3.0 twin-turbo petrol MA2 flat-6 / 4.0 GT3
+grades: Carrera, Carrera S, Carrera 4, Targa, Turbo, Turbo S, GT3, GT2 RS
+@924
+#924
+1976-1988|924|2.0-2.5 petrol Audi EA831 / turbo
+grades: 924, Turbo, S
+@928
+#928
+1977-1995|928|4.5-5.4 petrol M28 V8
+grades: 928, S, S4, GT, GTS
+@944
+#944
+1982-1991|944|2.5-3.0 petrol M44 / turbo
+grades: 944, S, S2, Turbo
+@968
+#968
+1991-1995|968|3.0 petrol M44/43
+grades: Coupe, Cabriolet, CS
+@918 Spyder
+#918
+2013-2015|918|4.6 plug-in hybrid V8
+grades: 918 Spyder, Weissach Package
+@Boxster
+#986
+1996-2004|986|2.5-3.2 petrol M96 flat-6
+#987
+2004-2012|987|2.7-3.4 petrol M97 / MA1 flat-6
+#981
+2012-2016|981|2.7-3.4 petrol MA1 flat-6
+#982 (718)
+2016-|982|2.0-2.5 turbo petrol MA2 flat-4 / 4.0 GTS
+grades: Boxster, S, GTS, Spyder, 718
+@Cayman
+#987C
+2005-2012|987C|2.7-3.4 petrol M97 / MA1 flat-6
+#981C
+2013-2016|981C|2.7-3.8 petrol MA1 flat-6
+#982C (718)
+2016-|982C|2.0-2.5 turbo petrol flat-4 / 4.0 GTS / GT4
+grades: Cayman, S, GTS, GT4, 718
+@Carrera GT
+#980
+2003-2006|980|5.7 petrol M80 V10
+grades: Carrera GT
+@Cayenne
+#9PA (955 / 957)
+2002-2010|9PA V6|3.2-3.6 petrol M02.2Y / M55.01 VR6
+2002-2010|9PA S / GTS|4.5-4.8 petrol M48.00 / M48.01 V8
+2002-2010|9PA Turbo|4.5-4.8 twin-turbo petrol M48.50 V8
+2009-2010|9PA Diesel|3.0 diesel M05.9D V6
+#92A (958)
+2010-2017|92A V6|3.6 petrol M55.02 VR6
+2010-2017|92A S / GTS|4.8 petrol M48.02 V8 / 3.6 twin-turbo V6
+2010-2017|92A Turbo|4.8 twin-turbo petrol M48.52 V8
+2010-2017|92A Diesel|3.0-4.2 diesel M05.9E V6 / V8
+2010-2017|92A S E-Hybrid|3.0 plug-in hybrid supercharged V6
+#9YA (E3)
+2017-|9YA V6|3.0 turbo petrol DCB V6
+2017-|9YA S|2.9 twin-turbo petrol DCU V6
+2017-|9YA GTS / Turbo|4.0 twin-turbo petrol DCZ V8
+2018-|9YA E-Hybrid|3.0 plug-in hybrid DCB V6
+grades: Cayenne, S, GTS, Turbo, Turbo S, E-Hybrid, Coupe
+@Macan
+#95B
+2014-2024|95B 2.0|2.0 turbo petrol CYN / DLH
+2014-2024|95B S|3.0 twin-turbo petrol CTM / DCN V6
+2014-2024|95B GTS / Turbo|2.9-3.6 twin-turbo petrol DKP / CTL V6
+2014-2018|95B S Diesel|3.0 diesel CTB V6
+#XAB (EV)
+2024-|Macan Electric|Electric, two motors
+grades: Macan, S, GTS, Turbo, 4, Electric
+@Panamera
+#970
+2009-2016|970 V6|3.6 petrol M46.20 V6
+2009-2016|970 S / GTS / Turbo|4.8 petrol M48.20 / twin-turbo V8
+2011-2016|970 Diesel|3.0 diesel M06.EA V6
+2011-2016|970 S Hybrid / E-Hybrid|3.0 hybrid supercharged V6
+#971
+2016-|971 / 4|2.9 twin-turbo petrol DCS V6
+2016-|971 GTS / Turbo|4.0 twin-turbo petrol DCZ V8
+2017-|971 E-Hybrid|2.9 plug-in hybrid V6 / 4.0 V8
+grades: Panamera, 4, S, GTS, Turbo, E-Hybrid, Sport Turismo
+@Taycan
+#Y1A
+2019-|Y1A|Electric, 79-105 kWh battery
+grades: Taycan, 4S, GTS, Turbo, Turbo S, Cross Turismo

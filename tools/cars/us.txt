@@ -1,0 +1,721 @@
+!Chevrolet
+@Aveo
+#T200 / T250
+2002-2011|T200 / T250 1.2 / 1.4 / 1.5 / 1.6|1.2-1.6 petrol B12D1 / F14D3 / F15S3 / F16D3
+#T300
+2011-2020|T300 1.2 / 1.4 / 1.6|1.2-1.6 petrol B12D1 / A14XER / F16D4
+2011-2020|T300 1.3 D|1.3 diesel A13DTE
+2011-2020|T300 1.4 turbo|1.4 turbo petrol A14NET
+grades: LS, LT, LTZ, Sedan, Hatchback
+@Beat
+#M300
+2010-2018|M300 1.0 / 1.2|1.0-1.2 petrol B10D1 / B12D1
+2010-2018|M300 0.9 D|0.9 diesel SMARTECH
+grades: LS, LT, LTZ
+@Spark
+#M200 / M300 / M400
+2005-2010|M200 0.8 / 1.0|0.8-1.0 petrol F8CV / B10S
+2009-2015|M300 1.0 / 1.2|1.0-1.2 petrol B10D1 / B12D1
+2015-2022|M400 1.0 / 1.4|1.0 petrol B10D / 1.4 petrol LV7
+grades: LS, LT, Activ, EV
+@Blazer
+#S-10 Blazer
+1995-2005|S-10 Blazer 4.3 V6|4.3 petrol LF6 / L35 4WD
+#Trailblazer-based (Thai / Brazil)
+2011-2020|Blazer 2.8 D|2.8 diesel Duramax XLD28 4WD
+#C1XX
+2019-|C1XX 2.0 turbo / 2.5 / 3.6 V6|2.0 turbo LSY / 2.5 LCV / 3.6 V6 LGX
+2023-|Blazer EV|Electric, 85-102 kWh battery
+grades: L, LT, RS, Premier, SS
+@Camaro
+#5th / 6th gen
+2009-2015|5th gen 3.6 V6 / 6.2 V8|3.6 V6 LFX / 6.2 V8 LS3 / L99
+2016-2024|6th gen 2.0 turbo / 3.6 V6 / 6.2 V8|2.0 turbo LTG / 3.6 V6 LGX / 6.2 V8 LT1
+grades: LS, LT, SS, ZL1, Convertible
+@Captiva
+#C100 / C140
+2006-2018|C100 / C140 2.4|2.4 petrol Z24SED / LE5 / LE9
+2006-2018|C100 / C140 3.0 / 3.2 V6|3.0-3.2 V6 LF1 / LU1
+2006-2018|C100 / C140 2.0 / 2.2 D|2.0-2.2 diesel Z20S / Z22D1
+#CN202S (2018-)
+2018-|CN202S 1.5 turbo|1.5 turbo petrol LJO
+grades: LS, LT, LTZ, 2WD, AWD
+@Colorado
+#RC / RG
+2004-2012|RC 2.5 / 3.0 D|2.5 diesel 4JK1 / 3.0 diesel 4JJ1 4WD
+2012-|RG 2.5 / 2.8 D|2.5-2.8 diesel Duramax XLD25 / XLD28 4WD
+2012-|RG 2.5 / 3.6 V6 (US)|2.5 petrol LCV / 3.6 V6 LGZ
+#31XX (US 2023-)
+2023-|31XX 2.7 turbo|2.7 turbo petrol L2R
+grades: LS, LT, LTZ, Z71, ZR2, Single Cab, Double Cab
+@Corvette
+#C5 / C6 / C7 / C8
+1997-2004|C5|5.7 V8 LS1 / LS6
+2005-2013|C6|6.0-7.0 V8 LS2 / LS3 / LS7
+2014-2019|C7|6.2 V8 LT1 / LT4
+2020-|C8|6.2 V8 LT2 / 5.5 V8 LT6
+grades: Stingray, Z06, Grand Sport, ZR1, E-Ray, Convertible
+@Cruze
+#J300
+2008-2016|J300 1.6 / 1.8|1.6 petrol F16D4 / 1.8 petrol F18D4
+2008-2016|J300 1.4 turbo|1.4 turbo petrol A14NET / LUJ
+2008-2016|J300 2.0 D|2.0 diesel Z20D1
+#D2LC
+2016-2019|D2LC 1.4 turbo|1.4 turbo petrol LE2
+2016-2019|D2LC 1.6 D|1.6 diesel LH7
+grades: LS, LT, LTZ, Premier, Sedan, Hatchback
+@Equinox
+#1st / 2nd gen
+2005-2017|Equinox 2.4 / 3.0-3.6 V6|2.4 petrol LAF / 3.0-3.6 V6 LFW / LY7
+#3rd gen
+2017-2024|3rd gen 1.5 / 2.0 turbo|1.5 turbo LYX / 2.0 turbo LTG
+2017-2024|3rd gen 1.6 D|1.6 diesel LH7
+2024-|Equinox EV|Electric, 85 kWh battery
+grades: L, LS, LT, Premier, RS
+@Express
+#GMT600
+1996-|GMT600 4.3 V6 / 4.8-6.0 V8|4.3 V6 LU3 / 4.8-6.0 V8 LR4 / LY6
+2017-|GMT600 2.8 D|2.8 diesel LWN
+grades: 1500, 2500, 3500, Cargo, Passenger
+@Lumina
+#VE / Holden-based
+2006-2013|VE Lumina 3.6 V6 / 6.0 V8|3.6 V6 LY7 / 6.0 V8 L98
+1990-2001|Lumina (US) 3.1 / 3.4 V6|3.1-3.4 V6 L82 / LQ1
+grades: LS, SS, Ute
+@Malibu
+#7th / 8th gen
+2008-2016|7th / 8th gen 2.4 / 2.5|2.4 petrol LE5 / 2.5 petrol LCV
+2008-2016|7th / 8th gen 2.0 turbo / 3.6 V6|2.0 turbo LTG / 3.6 V6 LY7
+#9th gen
+2016-2024|9th gen 1.5 turbo|1.5 turbo petrol LFV
+2016-2024|9th gen 2.0 turbo|2.0 turbo petrol LTG
+2016-2024|9th gen Hybrid|1.8 hybrid LKN
+grades: LS, LT, LTZ, Premier, RS
+@N300
+#N300
+2012-|N300 1.2|1.2 petrol B12
+grades: Cargo, Passenger
+@Optra
+#J200
+2003-2013|J200 1.4 / 1.6 / 1.8|1.4-1.8 petrol F14D3 / F16D3 / F18D3
+2003-2013|J200 2.0 D|2.0 diesel Z20S
+grades: LS, LT, Magnum, Wagon
+@Orlando
+#J309
+2010-2018|J309 1.8|1.8 petrol F18D4
+2010-2018|J309 1.4 turbo|1.4 turbo petrol A14NET
+2010-2018|J309 2.0 D|2.0 diesel Z20D1
+grades: LS, LT, LTZ
+@Sail
+#Sail
+2010-|Sail 1.2 / 1.4 / 1.5|1.2-1.5 petrol B12D / LCU / L2B
+2010-|Sail 1.3 D|1.3 diesel SMARTECH
+grades: LS, LT, Sedan, Hatchback
+@Silverado
+#GMT800 / GMT900
+1999-2013|GMT800 / GMT900 4.3 V6 / 4.8-6.0 V8|4.3 V6 LU3 / 4.8-6.0 V8 LR4 / LY5 / LQ4 4WD
+2001-2013|GMT800 / GMT900 6.6 Duramax|6.6 diesel LB7 / LBZ / LMM 4WD
+#K2XX
+2014-2018|K2XX 4.3 V6 / 5.3-6.2 V8|4.3 V6 LV3 / 5.3 V8 L83 / 6.2 V8 L86 4WD
+2014-2018|K2XX 6.6 Duramax|6.6 diesel LML / L5P 4WD
+#T1XX
+2019-|T1XX 2.7 turbo / 5.3-6.2 V8|2.7 turbo L3B / 5.3 V8 L84 / 6.2 V8 L87 4WD
+2019-|T1XX 3.0 Duramax / 6.6 Duramax|3.0 diesel LM2 / 6.6 diesel L5P 4WD
+2024-|Silverado EV|Electric, two motors
+grades: WT, Custom, LT, RST, LTZ, High Country, 1500, 2500HD, 3500HD
+@Sonic
+#T300
+2011-2020|T300 1.4 turbo / 1.8|1.4 turbo LUV / 1.8 petrol LUW
+grades: LS, LT, LTZ, RS, Sedan, Hatchback
+@Suburban
+#GMT800 / GMT900 / K2XX / T1XX
+2000-2014|GMT800 / GMT900 5.3-6.0 V8|5.3-6.0 V8 LM7 / LMG / LY6 4WD
+2015-2020|K2XX 5.3 V8|5.3 V8 L83 4WD
+2021-|T1XX 5.3-6.2 V8 / 3.0 Duramax|5.3 V8 L84 / 6.2 V8 L87 / 3.0 diesel LM2 4WD
+grades: LS, LT, Premier, High Country, Z71
+@Tahoe
+#GMT800 / GMT900 / K2XX / T1XX
+2000-2014|GMT800 / GMT900 4.8-6.0 V8|4.8-6.0 V8 LR4 / LMG / LY6 4WD
+2008-2013|GMT900 Hybrid|6.0 V8 hybrid LFA
+2015-2020|K2XX 5.3-6.2 V8|5.3 V8 L83 / 6.2 V8 L86 4WD
+2021-|T1XX 5.3-6.2 V8 / 3.0 Duramax|5.3 V8 L84 / 6.2 V8 L87 / 3.0 diesel LM2 4WD
+grades: LS, LT, RST, Premier, High Country, Z71
+@Tracker
+#Tracker (1st gen)
+1989-2004|Tracker 1.6 / 2.0|1.6-2.0 petrol G16A / J20A 4WD
+#U200 (Trax)
+2013-2019|U200 1.4 turbo / 1.8|1.4 turbo A14NET / 1.8 petrol F18D4
+#CN202 / RC
+2019-|Tracker 1.0 / 1.2 turbo|1.0-1.2 turbo petrol LIV / L3T
+grades: LS, LT, LTZ, Premier, RS
+@Trailblazer
+#GMT360 (US)
+2001-2009|GMT360 4.2 / 5.3 V8|4.2 petrol LL8 / 5.3 V8 LH6 4WD
+#RG
+2012-|RG 2.5 / 2.8 D|2.5-2.8 diesel Duramax XLD25 / XLD28 4WD
+2012-|RG 3.6 V6|3.6 V6 LFX 4WD
+#9BQC (US 2020-)
+2020-|Trailblazer 1.2 / 1.3 turbo|1.2-1.3 turbo petrol LIH / L3T
+grades: LS, LT, LTZ, Z71, High Country, 2WD, 4WD
+@Trax
+#U200
+2013-2022|U200 1.4 turbo|1.4 turbo petrol A14NET / LUV
+2013-2022|U200 1.8|1.8 petrol F18D4
+2013-2022|U200 1.7 D|1.7 diesel A17DTS
+#GB (2023-)
+2023-|GB 1.2 turbo|1.2 turbo petrol LIH
+grades: LS, LT, LTZ, Activ, RS
+@Utility
+#Corsa / Celta based
+2003-2019|Utility 1.4 / 1.8|1.4-1.8 petrol C14NE / C18NE
+grades: Base, Sport, Club
+!Ford
+@Bronco
+#U725
+2021-|U725 2.3 EcoBoost|2.3 turbo petrol 4WD
+2021-|U725 2.7 EcoBoost V6|2.7 twin-turbo petrol V6 4WD
+2022-|U725 Raptor|3.0 twin-turbo petrol V6 4WD
+#CX430 (Bronco Sport)
+2021-|Bronco Sport 1.5 / 2.0 EcoBoost|1.5-2.0 turbo petrol 4WD
+grades: Base, Big Bend, Black Diamond, Outer Banks, Badlands, Wildtrak, Raptor, Sport
+@C-Max
+#C214 / C344
+2003-2019|C-Max 1.6 / 1.8 / 2.0|1.6-2.0 petrol Sigma / Duratec
+2010-2019|C-Max 1.0 / 1.5 EcoBoost|1.0-1.5 turbo petrol
+2003-2019|C-Max 1.6 / 2.0 TDCi|1.6-2.0 diesel
+2012-2018|C-Max Hybrid / Energi|2.0 hybrid
+grades: Zetec, Titanium, Grand C-Max
+@EcoSport
+#B515
+2012-2022|B515 1.5 Ti-VCT|1.5 petrol Dragon / Sigma
+2012-2022|B515 1.0 EcoBoost|1.0 turbo petrol Fox
+2012-2022|B515 1.5 TDCi|1.5 diesel DV5
+2017-2022|B515 2.0 (AWD)|2.0 petrol Duratec GDI 4WD
+grades: Ambiente, Trend, Titanium, ST-Line
+@Edge
+#CD3 / CD4
+2006-2014|CD3 3.5 V6|3.5 petrol Duratec 35
+2015-2024|CD4 2.0 EcoBoost|2.0 turbo petrol
+2015-2024|CD4 2.0 TDCi|2.0 diesel
+2015-2024|CD4 2.7 EcoBoost V6|2.7 twin-turbo petrol V6
+grades: SE, SEL, Titanium, ST, Sport
+@Escape
+#CD2
+2000-2012|CD2 2.0 / 2.3 / 2.5|2.0-2.5 petrol Zetec / Duratec 4WD
+2000-2012|CD2 3.0 V6|3.0 petrol Duratec 30 4WD
+2004-2012|CD2 Hybrid|2.3-2.5 hybrid
+#C520
+2012-2019|C520 1.5 / 1.6 / 2.0 EcoBoost|1.5-2.0 turbo petrol
+2012-2019|C520 2.5|2.5 petrol Duratec 25
+#CX482
+2019-|CX482 1.5 / 2.0 EcoBoost|1.5-2.0 turbo petrol
+2019-|CX482 Hybrid / PHEV|2.5 hybrid
+grades: S, SE, SEL, Titanium, ST-Line
+@Everest
+#UN / UA / UX
+2003-2015|UN Everest 2.5 / 3.0 D|2.5 diesel WL / 3.0 diesel WE 4WD
+2015-2022|UA 2.2 / 3.2 TDCi|2.2 diesel P4 / 3.2 diesel P5 4WD
+2018-2022|UA 2.0 Bi-Turbo|2.0 diesel Panther 4WD
+2022-|UX 2.0 / 3.0 V6 D|2.0 diesel Panther / 3.0 diesel Lion V6 4WD
+grades: Ambiente, Trend, Sport, Titanium, Platinum, 4x2, 4x4
+@Expedition
+#U222 / U324 / U553
+1997-2017|U222 / U324 4.6-5.4 V8|4.6-5.4 petrol Triton V8 4WD
+2015-2017|U324 3.5 EcoBoost|3.5 twin-turbo petrol V6 4WD
+2018-|U553 3.5 EcoBoost|3.5 twin-turbo petrol V6 4WD
+grades: XLT, Limited, King Ranch, Platinum, Max
+@Explorer
+#U2 / U152 / U251
+1991-2010|U2 / U152 / U251 4.0 V6 / 4.6 V8|4.0 petrol Cologne V6 / 4.6 V8 Modular 4WD
+#U502
+2011-2019|U502 2.0 / 2.3 EcoBoost|2.0-2.3 turbo petrol
+2011-2019|U502 3.5 V6 / 3.5 EcoBoost|3.5 petrol Duratec / twin-turbo V6 4WD
+#U625
+2020-|U625 2.3 EcoBoost|2.3 turbo petrol
+2020-|U625 3.0 EcoBoost V6|3.0 twin-turbo petrol V6 4WD
+2020-|U625 Hybrid|3.3 hybrid V6
+grades: XLT, Limited, Sport, Platinum, ST, Timberline
+@F-150
+#11th / 12th gen
+2004-2014|11th / 12th gen 4.2 V6 / 4.6-5.4 V8|4.2 V6 / 4.6-5.4 Triton V8 4WD
+2011-2014|12th gen 3.5 EcoBoost / 5.0 V8|3.5 twin-turbo V6 / 5.0 Coyote V8 4WD
+#13th gen
+2015-2020|13th gen 2.7 / 3.5 EcoBoost|2.7-3.5 twin-turbo petrol V6 4WD
+2015-2020|13th gen 3.3 / 3.5 V6 / 5.0 V8|3.3-3.5 petrol V6 / 5.0 Coyote V8 4WD
+2018-2020|13th gen 3.0 Power Stroke|3.0 diesel V6 4WD
+#14th gen
+2021-|14th gen 2.7 / 3.5 EcoBoost / 5.0 V8|2.7-3.5 twin-turbo V6 / 5.0 Coyote V8 4WD
+2021-|14th gen PowerBoost Hybrid|3.5 hybrid V6 4WD
+2022-|F-150 Lightning|Electric, two motors
+grades: XL, XLT, Lariat, King Ranch, Platinum, Limited, Raptor
+@F-250
+#Super Duty
+1999-2016|Super Duty 5.4 / 6.2 V8 / 6.8 V10|5.4-6.8 petrol Triton V8 / V10 4WD
+1999-2016|Super Duty 6.0 / 6.4 / 6.7 Power Stroke|6.0-6.7 diesel V8 4WD
+2017-|Super Duty 6.2 / 7.3 V8|6.2 petrol Boss V8 / 7.3 petrol Godzilla V8 4WD
+2017-|Super Duty 6.7 Power Stroke|6.7 diesel V8 4WD
+grades: XL, XLT, Lariat, King Ranch, Platinum, Tremor
+@Fiesta
+#Mk5 / Mk6
+2002-2008|Mk5 1.25 / 1.4 / 1.6|1.25-1.6 petrol Zetec / Duratec
+2002-2008|Mk5 1.4 / 1.6 TDCi|1.4-1.6 diesel DV4 / DV6
+2008-2017|Mk6 1.25 / 1.4 / 1.6|1.25-1.6 petrol Duratec / Sigma Ti-VCT
+2012-2017|Mk6 1.0 EcoBoost|1.0 turbo petrol Fox
+2008-2017|Mk6 1.4 / 1.5 / 1.6 TDCi|1.4-1.6 diesel DV4 / DV5 / DV6
+#Mk7
+2017-2023|Mk7 1.0 EcoBoost / 1.1|1.0 turbo petrol Fox / 1.1 petrol Dragon
+2017-2023|Mk7 1.5 EcoBoost (ST)|1.5 turbo petrol Dragon
+2017-2023|Mk7 1.5 TDCi|1.5 diesel DV5
+grades: Ambiente, Trend, Titanium, ST-Line, ST, Sedan
+@Figo
+#B299 / B517
+2009-2015|B299 1.2 / 1.4|1.2-1.4 petrol Duratec
+2009-2015|B299 1.4 TDCi|1.4 diesel DV4
+2015-2021|B517 1.2 / 1.5|1.2 petrol Dragon / 1.5 petrol
+2015-2021|B517 1.5 TDCi|1.5 diesel DV5
+grades: Ambiente, Trend, Titanium, Aspire, Freestyle
+@Focus
+#Mk1 / Mk2
+1998-2011|Mk1 / Mk2 1.4 / 1.6 / 1.8 / 2.0|1.4-2.0 petrol Zetec / Duratec
+1998-2011|Mk1 / Mk2 1.6 / 1.8 / 2.0 TDCi|1.6-2.0 diesel DV6 / Lynx / DW10
+2005-2011|Mk2 ST / RS 2.5|2.5 turbo petrol Duratec 5-cyl
+#Mk3
+2011-2018|Mk3 1.6 / 2.0|1.6 petrol Sigma Ti-VCT / 2.0 petrol Duratec GDI
+2011-2018|Mk3 1.0 / 1.5 / 1.6 EcoBoost|1.0-1.6 turbo petrol
+2011-2018|Mk3 1.5 / 1.6 / 2.0 TDCi|1.5-2.0 diesel DV5 / DV6 / DW10
+2012-2018|Mk3 ST / RS 2.0-2.3|2.0-2.3 turbo petrol EcoBoost
+#Mk4
+2018-2025|Mk4 1.0 / 1.5 EcoBoost|1.0-1.5 turbo petrol / mild hybrid
+2018-2025|Mk4 1.5 / 2.0 EcoBlue|1.5-2.0 diesel
+2019-2025|Mk4 ST 2.3|2.3 turbo petrol EcoBoost
+grades: Ambiente, Trend, Titanium, ST-Line, ST, RS, Sedan, Hatch, Wagon
+@Freda
+#SGLW (Mazda Bongo Friendee)
+1995-2005|SGLW 2.0 / 2.5|2.0 petrol FE / 2.5 V6 J5
+1995-2005|SGLW 2.5 TD|2.5 diesel WL 4WD
+grades: Base, Auto Free Top, 4WD
+@Fusion
+#JU (Europe)
+2002-2012|JU 1.25 / 1.4 / 1.6|1.25-1.6 petrol Duratec
+2002-2012|JU 1.4 / 1.6 TDCi|1.4-1.6 diesel DV4 / DV6
+#CD338 / CD391 (US)
+2006-2020|CD338 / CD391 1.5-2.0 EcoBoost / 2.5|1.5-2.0 turbo petrol / 2.5 petrol Duratec
+2006-2020|CD391 Hybrid / Energi|2.0 hybrid
+grades: S, SE, Titanium, Hybrid, Sport
+@Galaxy
+#WGR / CD340 / CD390
+1995-2006|WGR 2.0 / 2.3 / 2.8 V6|2.0-2.8 petrol / 1.9 TDI
+2006-2015|CD340 2.0 / 2.3|2.0-2.3 petrol / 1.8-2.0 TDCi
+2015-2023|CD390 1.5 / 2.0 EcoBoost / 2.0 EcoBlue|1.5-2.0 turbo petrol / 2.0 diesel
+grades: Zetec, Titanium, Ghia
+@Ka
+#RB / RU8 / B562
+1996-2008|RB 1.3|1.3 petrol Endura-E / Duratec
+2008-2016|RU8 1.2 / 1.3 TDCi|1.2 petrol FIRE / 1.3 diesel Multijet
+2014-2021|B562 Ka+ 1.2 / 1.5|1.2 petrol Dragon / 1.5 petrol / 1.5 TDCi
+grades: Studio, Zetec, Titanium, Ka+
+@Kuga
+#C394 (1st gen)
+2008-2012|C394 2.5 turbo|2.5 turbo petrol Duratec 5-cyl 4WD
+2008-2012|C394 2.0 TDCi|2.0 diesel DW10 4WD
+#C520 (2nd gen)
+2012-2019|C520 1.5 / 1.6 / 2.0 EcoBoost|1.5-2.0 turbo petrol 4WD
+2012-2019|C520 1.5 / 2.0 TDCi|1.5-2.0 diesel 4WD
+#C482 (3rd gen)
+2019-|C482 1.5 EcoBoost|1.5 turbo petrol Dragon
+2019-|C482 1.5 / 2.0 EcoBlue|1.5-2.0 diesel / mild hybrid 4WD
+2020-|C482 Hybrid / PHEV|2.5 hybrid / plug-in hybrid
+grades: Ambiente, Trend, Titanium, ST-Line, Vignale
+@Laser
+#BJ / BG / BH / KN / KQ
+1981-2002|Laser 1.3 / 1.5 / 1.6 / 1.8|1.3-1.8 petrol Mazda B3 / B5 / B6 / BP
+grades: L, GL, Ghia, TX3, Liata
+@Maverick
+#P758
+2022-|P758 Hybrid|2.5 hybrid
+2022-|P758 2.0 EcoBoost|2.0 turbo petrol 4WD
+#Mk1 (Nissan Terrano based)
+1993-1998|Maverick 2.4 / 2.7 TD|2.4 petrol KA24 / 2.7 diesel TD27 4WD
+grades: XL, XLT, Lariat, Tremor
+@Mondeo
+#Mk3 (B4Y / B5Y / BWY)
+2000-2007|Mk3 1.8 / 2.0 / 2.5 V6 / 3.0 V6|1.8-3.0 petrol Duratec
+2000-2007|Mk3 2.0 / 2.2 TDCi|2.0-2.2 diesel Puma
+#Mk4 (BA7)
+2007-2014|Mk4 1.6 / 2.0 / 2.3|1.6-2.3 petrol Duratec / Sigma
+2007-2014|Mk4 2.0 EcoBoost / 2.5 turbo|2.0-2.5 turbo petrol
+2007-2014|Mk4 1.6 / 1.8 / 2.0 / 2.2 TDCi|1.6-2.2 diesel
+#Mk5 (CD391)
+2014-2022|Mk5 1.0 / 1.5 / 2.0 EcoBoost|1.0-2.0 turbo petrol
+2014-2022|Mk5 1.5 / 2.0 TDCi / EcoBlue|1.5-2.0 diesel
+2014-2022|Mk5 Hybrid|2.0 hybrid
+grades: Ambiente, Zetec, Titanium, Ghia, ST, Vignale, Estate
+@Mustang
+#S197
+2005-2014|S197 4.0 V6 / 3.7 V6|3.7-4.0 petrol V6
+2005-2014|S197 4.6 / 5.0 V8|4.6 V8 Modular / 5.0 Coyote V8
+#S550
+2015-2023|S550 2.3 EcoBoost|2.3 turbo petrol
+2015-2023|S550 3.7 V6 / 5.0 V8|3.7 petrol V6 / 5.0 Coyote V8
+#S650
+2024-|S650 2.3 EcoBoost / 5.0 V8|2.3 turbo petrol / 5.0 Coyote V8
+2021-|Mustang Mach-E|Electric, one or two motors
+grades: EcoBoost, GT, Mach 1, Shelby GT350, Shelby GT500, Dark Horse, Convertible
+@Probe
+#ST / GE
+1988-1997|Probe 2.0 / 2.2 / 2.5 V6|2.0-2.2 petrol Mazda FE / F2 / 2.5 V6 KL
+grades: GL, GT, LX
+@Puma
+#ECT (coupe)
+1997-2002|ECT 1.4 / 1.6 / 1.7|1.4-1.7 petrol Zetec-SE
+#J2K
+2019-|J2K 1.0 EcoBoost / mild hybrid|1.0 turbo petrol Fox / mild hybrid
+2020-|J2K ST 1.5|1.5 turbo petrol Dragon
+2024-|Puma Gen-E|Electric, 43 kWh battery
+grades: Titanium, ST-Line, ST-Line X, ST, Vignale
+@Ranger
+#PE / PH / PJ / PK (Mazda based)
+1998-2011|PE / PH 2.5 / 2.9 D|2.5 diesel WL / 2.9 diesel WE 4WD
+2006-2011|PJ / PK 2.5 / 3.0 TDCi|2.5 diesel WL-C / 3.0 diesel WE-C 4WD
+2006-2011|PJ / PK 2.6|2.6 petrol G6
+#PX
+2011-2022|PX 2.2 TDCi|2.2 diesel P4AT / QJ2R 4WD
+2011-2022|PX 3.2 TDCi|3.2 diesel P5AT / SA2W 4WD
+2018-2022|PX 2.0 Bi-Turbo|2.0 diesel Panther 4WD
+2011-2022|PX 2.5|2.5 petrol Duratec
+#P703
+2022-|P703 2.0 / 2.0 Bi-Turbo|2.0 diesel Panther 4WD
+2022-|P703 3.0 V6 TDCi|3.0 diesel Lion V6 4WD
+2024-|P703 PHEV|2.3 plug-in hybrid 4WD
+grades: XL, XLS, XLT, Sport, Wildtrak, Platinum, Single Cab, Super Cab, Double Cab
+@Ranger Raptor
+#PX / P703
+2018-2022|PX Raptor|2.0 Bi-Turbo diesel Panther 4WD
+2022-|P703 Raptor|3.0 twin-turbo petrol V6 / 2.0 Bi-Turbo diesel 4WD
+grades: Raptor, Raptor R
+@S-Max
+#CD340 / CD539
+2006-2015|CD340 2.0 / 2.3 / 2.5 turbo|2.0-2.5 petrol / turbo
+2006-2015|CD340 1.8 / 2.0 / 2.2 TDCi|1.8-2.2 diesel
+2015-2023|CD539 1.5 / 2.0 EcoBoost|1.5-2.0 turbo petrol
+2015-2023|CD539 2.0 TDCi / EcoBlue|2.0 diesel
+2021-2023|CD539 Hybrid|2.5 hybrid
+grades: Zetec, Titanium, ST-Line, Vignale
+@Spectron
+#SR (Mazda Bongo based)
+1983-1999|Spectron 2.0 / 2.2 D|2.0 petrol FE / 2.2 diesel R2 4WD
+grades: Van, Wagon
+@Territory
+#SX / SY / SZ
+2004-2016|SX / SY / SZ 4.0|4.0 petrol Barra I6 / turbo
+2011-2016|SZ 2.7 TDCi|2.7 diesel Lion V6
+#CX743 (2020-)
+2020-|Territory 1.5 EcoBoost|1.5 turbo petrol
+grades: TX, TS, Ghia, Titanium
+@Tourneo
+#Connect / Custom / Courier
+2002-|Tourneo Connect 1.0-1.8|1.0-1.8 petrol / 1.5-1.8 TDCi diesel
+2012-|Tourneo Custom 2.0-2.2|2.2 TDCi / 2.0 EcoBlue diesel / 1.0 plug-in hybrid
+2014-|Tourneo Courier 1.0 / 1.5|1.0 turbo petrol / 1.5 TDCi diesel
+grades: Trend, Titanium, Sport, Active, Long
+@Transit
+#VE6 / V184
+1986-2006|VE6 / V184 2.0 / 2.3|2.0-2.3 petrol
+1986-2006|VE6 / V184 2.0 / 2.4 / 2.5 D|2.0-2.5 diesel
+#V347 / V348
+2006-2014|V347 / V348 2.2 / 2.4 TDCi|2.2-2.4 diesel Duratorq
+2006-2014|V347 / V348 3.2 TDCi|3.2 diesel Puma
+#V363
+2014-|V363 2.0 EcoBlue|2.0 diesel
+2014-|V363 2.2 / 3.2 TDCi|2.2-3.2 diesel Duratorq
+2014-|V363 3.5 V6 / 3.7 V6 (US)|3.5-3.7 petrol V6
+2022-|E-Transit|Electric, 68 kWh battery
+grades: Panel Van, Minibus, Chassis Cab, Jumbo, 350, 350L, 460
+@Transit Connect
+#TC7 / V408 / V762
+2002-2013|TC7 1.8 TDCi / 1.8|1.8 diesel Lynx / 1.8 petrol
+2013-2022|V408 1.0 / 1.6 EcoBoost / 2.5|1.0-1.6 turbo petrol / 2.5 petrol
+2013-2022|V408 1.5 / 1.6 TDCi|1.5-1.6 diesel
+2022-|V762 1.5 EcoBoost / 2.0 TDI|1.5 turbo petrol / 2.0 diesel
+grades: Base, Trend, Limited, LWB, XLT
+@Transit Custom
+#V362
+2012-2023|V362 2.0 / 2.2 TDCi|2.0-2.2 diesel
+2019-2023|V362 PHEV|1.0 plug-in hybrid
+#V710
+2023-|V710 2.0 EcoBlue|2.0 diesel
+2023-|V710 PHEV / E-Transit Custom|2.5 plug-in hybrid / Electric
+grades: Trend, Limited, Sport, L1, L2, H1, H2
+!Jeep
+@Avenger
+#J4U
+2023-|J4U 1.2 turbo|1.2 turbo petrol EB2ADTS / mild hybrid
+2023-|J4U Electric|Electric, 54 kWh battery
+grades: Longitude, Altitude, Summit, 4xe
+@Cherokee
+#XJ
+1984-2001|XJ 2.5 / 4.0|2.5 petrol AMC 150 / 4.0 petrol AMC 242 4WD
+1984-2001|XJ 2.5 TD|2.5 diesel VM 425 4WD
+#KJ (Liberty)
+2001-2007|KJ 2.4 / 3.7 V6|2.4 petrol EDZ / 3.7 V6 EKG 4WD
+2001-2007|KJ 2.5 / 2.8 CRD|2.5-2.8 diesel VM R425 / R428 4WD
+#KK
+2007-2013|KK 3.7 V6|3.7 V6 EKG 4WD
+2007-2013|KK 2.8 CRD|2.8 diesel ENS 4WD
+#KL
+2013-2023|KL 2.4 / 3.2 V6|2.4 petrol Tigershark ED6 / 3.2 V6 Pentastar EHK 4WD
+2013-2023|KL 2.0 turbo|2.0 turbo petrol EC1
+2013-2023|KL 2.0 / 2.2 CRD|2.0-2.2 diesel Multijet II 4WD
+grades: Sport, Longitude, Limited, Trailhawk, Overland
+@Liberty
+#KJ / KK
+2001-2007|KJ Liberty 2.4 / 3.7 V6|2.4 petrol EDZ / 3.7 V6 EKG 4WD
+2001-2007|KJ Liberty 2.8 CRD|2.8 diesel VM R428 4WD
+2007-2013|KK Liberty 3.7 V6|3.7 V6 EKG 4WD
+grades: Sport, Limited, Renegade
+@Commander
+#XK
+2005-2010|XK 3.7 V6 / 4.7 / 5.7 V8|3.7 V6 EKG / 4.7 V8 EVA / 5.7 Hemi EZB 4WD
+2005-2010|XK 3.0 CRD|3.0 diesel OM642 4WD
+#H6 (2021-)
+2021-|H6 1.3 turbo / 2.0 D|1.3 turbo petrol / 2.0 diesel Multijet II
+grades: Sport, Limited, Overland
+@Compass
+#MK
+2006-2017|MK 2.0 / 2.4|2.0 petrol ECN / 2.4 petrol ED3 4WD
+2006-2017|MK 2.0 / 2.2 CRD|2.0-2.2 diesel BKD / OM651
+#MP
+2017-|MP 1.3 / 1.4 turbo|1.3 turbo petrol FireFly / 1.4 MultiAir
+2017-|MP 2.4 Tigershark|2.4 petrol ED6 4WD
+2017-|MP 1.6 / 2.0 Multijet|1.6-2.0 diesel 4WD
+2020-|MP 4xe|1.3 plug-in hybrid 4WD
+grades: Sport, Longitude, Limited, Trailhawk, S, 4xe
+@Gladiator
+#JT
+2019-|JT 3.6 V6 Pentastar|3.6 V6 ERC 4WD
+2019-|JT 3.0 EcoDiesel|3.0 diesel EXF 4WD
+grades: Sport, Overland, Rubicon, Mojave
+@Grand Cherokee
+#ZJ / WJ
+1992-2004|ZJ / WJ 4.0 / 4.7 / 5.2 V8|4.0 petrol AMC 242 / 4.7 V8 / 5.2 V8 4WD
+1992-2004|ZJ / WJ 2.5 / 2.7 / 3.1 TD|2.5-3.1 diesel VM / OM647 4WD
+#WK
+2005-2010|WK 3.7 V6 / 4.7 / 5.7 V8|3.7 V6 EKG / 4.7 V8 EVA / 5.7 Hemi EZB 4WD
+2005-2010|WK 3.0 CRD|3.0 diesel OM642 4WD
+2006-2010|WK SRT8|6.1 Hemi ESF 4WD
+#WK2
+2011-2021|WK2 3.6 V6 Pentastar|3.6 V6 ERB 4WD
+2011-2021|WK2 5.7 / 6.4 V8|5.7 Hemi EZH / 6.4 Hemi ESG 4WD
+2011-2021|WK2 3.0 CRD / EcoDiesel|3.0 diesel EXF 4WD
+#WL
+2021-|WL 3.6 V6 / 5.7 V8|3.6 V6 Pentastar / 5.7 Hemi 4WD
+2021-|WL 4xe|2.0 plug-in hybrid 4WD
+grades: Laredo, Limited, Overland, Summit, SRT, Trackhawk, L
+@Grand Wagoneer
+#WS
+2021-|WS 6.4 V8 / 3.0 twin-turbo|6.4 Hemi / 3.0 Hurricane I6 4WD
+grades: Series I, Series II, Series III, L
+@Wagoneer
+#WS
+2021-|WS 5.7 V8 / 3.0 twin-turbo|5.7 Hemi / 3.0 Hurricane I6 4WD
+grades: Series I, Series II, Series III, L
+@Meridian
+#H6
+2022-|H6 2.0 Multijet|2.0 diesel Multijet II 4WD
+grades: Limited, Limited (O), Overland
+@Patriot
+#MK74
+2007-2017|MK74 2.0 / 2.4|2.0 petrol ECN / 2.4 petrol ED3 4WD
+2007-2017|MK74 2.0 / 2.2 CRD|2.0 diesel BKD / 2.2 diesel OM651 4WD
+grades: Sport, Latitude, Limited, High Altitude
+@Renegade
+#BU
+2014-|BU 1.0 / 1.3 turbo|1.0-1.3 turbo petrol FireFly
+2014-|BU 1.4 MultiAir / 1.6 / 2.4|1.4 turbo / 1.6 E.torQ / 2.4 Tigershark 4WD
+2014-|BU 1.6 / 2.0 Multijet|1.6-2.0 diesel 4WD
+2020-|BU 4xe|1.3 plug-in hybrid 4WD
+grades: Sport, Longitude, Limited, Trailhawk, 4xe
+@Wrangler
+#YJ / TJ
+1987-2006|YJ / TJ 2.5 / 4.0|2.5 petrol AMC 150 / 4.0 petrol AMC 242 4WD
+1987-2006|TJ 2.4|2.4 petrol EDZ 4WD
+#JK
+2007-2018|JK 3.6 V6 Pentastar|3.6 V6 ERB 4WD
+2007-2018|JK 3.8 V6|3.8 V6 EGT 4WD
+2007-2018|JK 2.8 CRD|2.8 diesel ENS / VM 4WD
+#JL
+2018-|JL 2.0 turbo|2.0 turbo petrol Hurricane EC1 4WD
+2018-|JL 3.6 V6 Pentastar|3.6 V6 ERC 4WD
+2018-|JL 2.2 / 3.0 diesel|2.2 Multijet / 3.0 EcoDiesel 4WD
+2021-|JL 4xe|2.0 plug-in hybrid 4WD
+2021-|JL 392|6.4 Hemi 4WD
+grades: Sport, Sahara, Rubicon, Unlimited, 2-door, 4-door
+!Scania
+@3 Series
+#P / R / T 93 / 113 / 143
+1988-1996|93 / 113 / 143|9.0-14.2 diesel DS9 / DSC11 / DSC14
+grades: P, R, T, 4x2, 6x4
+@4 Series
+#94 / 114 / 124 / 144 / 164
+1995-2004|94 / 114 / 124 / 144 / 164|9.0-15.6 diesel DC9 / DC11 / DC12 / DC16
+grades: P, R, T, 4x2, 6x4
+@P Series
+#PGR / NTG
+2004-2016|P 230-420 (PGR)|9.0-12.7 diesel DC9 / DC12 / DC13
+2016-|P 220-410 (NTG)|9.3-12.7 diesel DC09 / DC13
+grades: P250, P310, P360, P410, Tipper, Rigid
+@G Series
+#PGR / NTG
+2008-2016|G 340-480 (PGR)|12.7 diesel DC13
+2016-|G 360-500 (NTG)|12.7 diesel DC13
+grades: G360, G410, G450, G500, Tipper, Tractor
+@R Series
+#PGR / NTG
+2004-2016|R 380-730 (PGR)|12.7-16.4 diesel DC13 / DC16
+2016-|R 410-770 (NTG)|12.7-16.4 diesel DC13 / DC16
+grades: R410, R450, R500, R540, R620, R730, Tractor
+@S Series
+#NTG
+2016-|S 410-770|12.7-16.4 diesel DC13 / DC16
+grades: S450, S500, S540, S650, S730, S770
+@L Series
+#NTG
+2017-|L 220-320|9.3 diesel DC09
+grades: L280, L320
+@XT
+#NTG XT
+2017-|XT P / G / R|9.3-12.7 diesel DC09 / DC13
+grades: P XT, G XT, R XT, Tipper, 8x4
+@F Series
+#F94 / F250 / F360 (bus chassis)
+1997-|F94 / F250-F360|9.0-9.3 diesel DC9 / DC09
+grades: F250, F310, F360, School Bus, Coach
+@K Series
+#K94 / K124 / K250-K480 (bus chassis)
+1997-|K94 / K124 / K250-K480|9.0-12.7 diesel DC9 / DC12 / DC13
+grades: K250, K310, K360, K410, K440, Coach
+@Irizar i6
+#K-chassis coach
+2011-|Irizar i6 on Scania K360 / K410|12.7 diesel DC13
+grades: i6 12.9, i6 13.7, i6 14.3
+@Touring
+#Higer A80T on K-chassis
+2009-|Touring K360 / K410|12.7 diesel DC13
+grades: Touring HD, Touring HD 13.7
+!Tata
+@Ace
+#Ace
+2005-|Ace 0.7 D|0.7 diesel 275 IDI
+2014-|Ace 0.8 D / 0.7 petrol|0.8 diesel 275 DiCOR / 0.7 petrol
+2021-|Ace EV|Electric, 21.3 kWh battery
+grades: Ace, Gold, HT, EX
+@Super Ace
+#Super Ace
+2011-|Super Ace 1.4 D|1.4 diesel 475 DiCOR
+grades: Super Ace, Mint
+@Magic
+#Magic
+2007-|Magic 0.7 / 0.8 D|0.7-0.8 diesel 275 IDI / DiCOR
+grades: Magic, Iris, Express
+@Harrier
+#Harrier
+2019-|Harrier 2.0 Kryotec|2.0 diesel Fiat Multijet 955
+2023-|Harrier EV|Electric, two motors
+grades: XE, XM, XT, XZ, Smart, Pure, Adventure, Fearless
+@Safari
+#Safari (1998-2017)
+1998-2017|Safari 2.2 DiCOR / 3.0 D|2.2 diesel DiCOR / 3.0 diesel 4WD
+#Safari (2021-)
+2021-|Safari 2.0 Kryotec|2.0 diesel Fiat Multijet 955
+grades: XE, XM, XT, XZ, Storme, Dicor, 4x4
+@Indica
+#Indica
+1998-2018|Indica 1.2 / 1.4 petrol|1.2-1.4 petrol MPFI
+1998-2018|Indica 1.4 D / 1.3 Quadrajet|1.4 diesel 475 / 1.3 diesel Fiat Multijet
+grades: DLS, DLX, GLS, Vista, eV2
+@Indigo
+#Indigo
+2002-2017|Indigo 1.2 / 1.4 petrol|1.2-1.4 petrol MPFI
+2002-2017|Indigo 1.4 D / 1.3 Quadrajet|1.4 diesel 475 / 1.3 diesel Fiat Multijet
+grades: CS, eCS, Marina, Manza
+@Nano
+#Nano
+2008-2018|Nano 0.6|0.6 petrol 2-cyl
+grades: Std, CX, LX, GenX, Twist
+@Nexon
+#X451
+2017-|X451 1.2 Revotron|1.2 turbo petrol
+2017-|X451 1.5 Revotorq|1.5 diesel
+2020-|X451 Nexon EV|Electric, 30-45 kWh battery
+grades: XE, XM, XZ, XZ+, Creative, Fearless
+@Punch
+#Punch
+2021-|Punch 1.2 Revotron|1.2 petrol / CNG
+2024-|Punch EV|Electric, 25-35 kWh battery
+grades: Pure, Adventure, Accomplished, Creative
+@Tiago
+#Tiago
+2016-|Tiago 1.2 Revotron|1.2 petrol / CNG
+2016-2020|Tiago 1.05 Revotorq|1.05 diesel
+2022-|Tiago EV|Electric, 19-24 kWh battery
+grades: XE, XM, XT, XZ, NRG
+@Tigor
+#Tigor
+2017-|Tigor 1.2 Revotron|1.2 petrol / CNG
+2017-2020|Tigor 1.05 Revotorq|1.05 diesel
+2019-|Tigor EV|Electric, 26 kWh battery
+grades: XE, XM, XZ, XZ+
+@Sumo
+#Sumo
+1994-2019|Sumo 3.0 D / 2.0 DiCOR|2.0-3.0 diesel 483 / DiCOR
+grades: Victa, Gold, Grande, Spacio
+@Xenon
+#Xenon
+2006-|Xenon 2.2 DiCOR|2.2 diesel DiCOR 4WD
+2006-|Xenon 3.0 D|3.0 diesel 4WD
+grades: Single Cab, Double Cab, 4x2, 4x4
+@Telcoline
+#Telcoline
+1988-2004|Telcoline 2.0 D|2.0 diesel 483
+grades: Single Cab, Double Cab, 4x4
+@LPT 613
+#LPT
+1990-|LPT 613 5.7 D|5.7 diesel 697 TC
+grades: Cargo, Tipper
+@LPT 709
+#LPT
+2000-|LPT 709 3.8 D|3.8 diesel 497 TCIC
+grades: Cargo, Tipper
+@LPT 1613
+#LPT
+1990-|LPT 1613 5.7 D|5.7 diesel 697 TCIC
+grades: Cargo, Tipper
+@LPT 1618
+#LPT
+2006-|LPT 1618 5.9 D|5.9 diesel Cummins 6BT
+grades: Cargo, Tipper
+@LPK 2518
+#LPK
+2006-|LPK 2518 5.9 D|5.9 diesel Cummins 6BT
+grades: Tipper 6x4
+@LPS 4018
+#LPS
+2006-|LPS 4018 5.9 D|5.9 diesel Cummins 6BTA
+grades: Tractor Head
+@Prima
+#Prima
+2009-|Prima 5.6-8.9 D|5.6-8.9 diesel Cummins ISBe / ISLe
+grades: 2528, 3138, 4028, 4928, Tipper, Tractor
+@Signa
+#Signa
+2016-|Signa 5.6 D|5.6 diesel Cummins ISBe
+grades: 2518, 3118, 4018, 4825, Tipper, Cargo
+@Ultra
+#Ultra
+2014-|Ultra 3.3-5.0 D|3.3-5.0 diesel 497 / Cummins ISBe
+grades: 1014, 1518, T.7, T.16
+@Starbus
+#Starbus
+2004-|Starbus 3.8-5.9 D|3.8-5.9 diesel 497 / Cummins
+2019-|Starbus EV|Electric
+grades: School Bus, Staff Bus, City Bus, Skool

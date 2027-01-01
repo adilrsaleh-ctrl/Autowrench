@@ -1,0 +1,984 @@
+!Toyota
+@Corolla Axio
+#E140
+2006-2012|NZE141|1.5 petrol 1NZ-FE
+2006-2012|NZE144|1.5 petrol 1NZ-FE 4WD
+2006-2012|ZRE142|1.8 petrol 2ZR-FE
+2006-2012|ZRE144|1.8 petrol 2ZR-FE 4WD
+#E160
+2012-|NRE160|1.3 petrol 1NR-FE
+2012-|NZE161|1.5 petrol 1NZ-FE
+2012-|NZE164|1.5 petrol 1NZ-FE 4WD
+2013-|NKE165|1.5 hybrid 1NZ-FXE
+2017-|NRE161|1.5 petrol 2NR-FKE
+grades: X, G, Luxel, W×B, Hybrid
+@Corolla Ceres
+#E100
+1992-1998|AE100|1.5 petrol 5A-FE
+1992-1998|AE101|1.6 petrol 4A-FE / 4A-GE
+grades: F, G, X
+@Corolla Cross
+#G10
+2020-|ZSG10|1.8 petrol 2ZR-FE
+2021-|MXGA10|2.0 petrol M20A-FKS
+2020-|ZVG10 / ZVG11 / ZVG15|1.8 hybrid 2ZR-FXE
+2023-|MXGH10|2.0 hybrid M20A-FXS
+grades: G, S, Z, GR Sport, Hybrid
+@Corolla Fielder
+#E120
+2000-2006|NZE121G|1.5 petrol 1NZ-FE
+2000-2006|NZE124G|1.5 petrol 1NZ-FE 4WD
+2000-2006|ZZE122G|1.8 petrol 1ZZ-FE
+2000-2006|ZZE123G|1.8 petrol 2ZZ-GE
+#E140
+2006-2012|NZE141G|1.5 petrol 1NZ-FE
+2006-2012|NZE144G|1.5 petrol 1NZ-FE 4WD
+2006-2012|ZRE142G|1.8 petrol 2ZR-FE
+2006-2012|ZRE144G|1.8 petrol 2ZR-FE 4WD
+#E160
+2012-|NZE161G|1.5 petrol 1NZ-FE
+2012-|NZE164G|1.5 petrol 1NZ-FE 4WD
+2012-|NRE161G|1.5 petrol 2NR-FKE
+2012-|ZRE162G|1.8 petrol 2ZR-FAE
+2013-|NKE165G|1.5 hybrid 1NZ-FXE
+grades: X, G, S, Aerotourer, W×B, Hybrid
+@Corolla II
+#L40 / L50
+1990-1999|EL41 / EL51|1.3 petrol 2E / 4E-FE
+1990-1999|EL43 / EL55|1.5 petrol 5E-FE
+1990-1999|NL40 / NL50|1.5 diesel 1N
+grades: Retra, Joy, Vitesse
+@Corolla Levin
+#E80
+1983-1987|AE86|1.6 petrol 4A-GE
+1983-1987|AE85|1.5 petrol 3A-U
+#E90
+1987-1991|AE92|1.6 petrol 4A-GE / 4A-GZE
+#E100
+1991-1995|AE101|1.6 petrol 4A-GE / 4A-GZE
+#E110
+1995-2000|AE111|1.6 petrol 4A-GE
+grades: GT, GT-APEX, BZ-R
+@Corolla Rumion
+#E150
+2007-2015|NZE151N|1.5 petrol 1NZ-FE
+2007-2015|NZE154N|1.5 petrol 1NZ-FE 4WD
+2007-2015|ZRE152N|1.8 petrol 2ZR-FE
+2007-2015|ZRE154N|1.8 petrol 2ZR-FE 4WD
+grades: 1.5X, 1.5G, 1.8S, Aerotourer
+@Rumion
+#E150
+2007-2015|NZE151N|1.5 petrol 1NZ-FE
+2007-2015|ZRE152N|1.8 petrol 2ZR-FE
+#Rumion (Ertiga based)
+2021-|NHB31|1.5 petrol K15B
+grades: S, G, V
+@Corolla Runx
+#E120
+2001-2006|NZE121|1.5 petrol 1NZ-FE
+2001-2006|NZE124|1.5 petrol 1NZ-FE 4WD
+2001-2006|ZZE122|1.8 petrol 1ZZ-FE
+2001-2006|ZZE123|1.8 petrol 2ZZ-GE
+grades: X, G, S, Z Aerotourer, RSi
+@Corolla Spacio
+#E110
+1997-2001|AE111N|1.6 petrol 4A-FE
+1997-2001|AE115N|1.8 petrol 7A-FE 4WD
+#E120
+2001-2007|NZE121N|1.5 petrol 1NZ-FE
+2001-2007|ZZE122N|1.8 petrol 1ZZ-FE
+2001-2007|ZZE124N|1.8 petrol 1ZZ-FE 4WD
+grades: X, G, Aerotourer
+@Corolla Sport
+#E210
+2018-|NRE210H|1.2 turbo petrol 8NR-FTS
+2018-|ZWE211H|1.8 hybrid 2ZR-FXE
+2018-|MZEA12H|2.0 petrol M20A-FKS
+grades: G, G X, G Z, Hybrid
+@Corolla Touring
+#E210
+2019-|ZRE212W|1.8 petrol 2ZR-FAE
+2019-|ZWE211W / ZWE214W|1.8 hybrid 2ZR-FXE
+2019-|NRE210W|1.2 turbo petrol 8NR-FTS
+2019-|MZEA17W|2.0 petrol M20A-FKS
+grades: G-X, S, W×B, Hybrid
+@Corona
+#T170
+1987-1992|AT170|1.5 petrol 5A-F
+1987-1992|ST170 / ST171|1.8-2.0 petrol 4S-Fi / 3S-FE
+1987-1992|CT170|2.0 diesel 2C
+#T190
+1992-1996|AT190|1.5-1.6 petrol 5A-FE / 4A-FE
+1992-1996|ST191|2.0 petrol 3S-FE
+1992-1996|CT190|2.0 diesel 2C
+grades: GL, GLi, SE, EX Saloon
+@Corona Premio
+#T210
+1996-2001|AT210 / AT211|1.6-1.8 petrol 4A-FE / 7A-FE
+1996-2001|ST210|2.0 petrol 3S-FE
+1996-2001|CT210 / CT215|2.0-2.2 diesel 2C / 3C-E
+grades: E, X, G
+@Corona Exiv
+#T180
+1989-1993|ST180 / ST182|1.8-2.0 petrol 4S-Fi / 3S-FE
+1989-1993|ST183|2.0 petrol 3S-GE
+#T200
+1993-1998|ST200 / ST202|1.8-2.0 petrol 4S-FE / 3S-FE
+1993-1998|ST205|2.0 petrol 3S-FE 4WD
+grades: TR, TR-G, TR-X
+@Cresta
+#X80
+1988-1992|GX81|2.0 petrol 1G-FE
+1988-1992|JZX81|2.5 petrol 1JZ-GE
+#X90
+1992-1996|GX90|2.0 petrol 1G-FE
+1992-1996|JZX90|2.5 petrol 1JZ-GE / 1JZ-GTE
+1992-1996|JZX91|3.0 petrol 2JZ-GE
+1992-1996|LX90|2.4 diesel 2L-TE
+#X100
+1996-2001|GX100|2.0 petrol 1G-FE
+1996-2001|JZX100|2.5 petrol 1JZ-GE / 1JZ-GTE
+1996-2001|JZX105|2.5 petrol 1JZ-FSE 4WD
+1996-2001|LX100|2.4 diesel 2L-TE
+grades: Super Lucent, Roulant, Exceed
+@Crown
+#S130
+1987-1991|GS131|2.0 petrol 1G-FE
+1987-1991|MS135|3.0 petrol 7M-GE
+1987-1991|LS130|2.4 diesel 2L-T
+#S140
+1991-1995|JZS141 / JZS143|2.5-3.0 petrol 1JZ-GE / 2JZ-GE
+1991-1995|GS141|2.0 petrol 1G-FE
+1991-1995|LS141|2.4 diesel 2L-TE
+#S150
+1995-1999|JZS151 / JZS155|2.5-3.0 petrol 1JZ-GE / 2JZ-GE
+1995-1999|GS151|2.0 petrol 1G-FE
+1995-1999|LS151|2.4 diesel 2L-TE
+#S170
+1999-2003|JZS171 / JZS175|2.5 petrol 1JZ-GE / 1JZ-FSE
+1999-2003|JZS173|3.0 petrol 2JZ-GE / 2JZ-FSE
+1999-2003|GS171|2.0 petrol 1G-FE
+#S180
+2003-2008|GRS180 / GRS184|2.5 petrol 4GR-FSE V6
+2003-2008|GRS182|3.0 petrol 3GR-FSE V6
+2003-2008|GRS181|3.5 petrol 2GR-FSE V6
+#S200
+2008-2012|GRS200 / GRS203|2.5 petrol 4GR-FSE V6
+2008-2012|GRS202|3.0 petrol 3GR-FSE V6
+2008-2012|GWS204|3.5 hybrid 2GR-FSE
+#S210
+2012-2018|GRS210 / GRS214|2.5 petrol 4GR-FSE V6
+2012-2018|AWS210|2.5 hybrid 2AR-FSE
+2015-2018|ARS210|2.0 turbo petrol 8AR-FTS
+#S220
+2018-2022|AZSH20 / AZSH21|2.5 hybrid A25A-FXS
+2018-2022|ARS220|2.0 turbo petrol 8AR-FTS
+2018-2022|GWS224|3.5 hybrid 8GR-FXS
+#S235 (Crossover)
+2022-|AZSH35|2.5 hybrid A25A-FXS
+2022-|TZSH35|2.4 turbo hybrid T24A-FTS
+grades: Royal Saloon, Athlete, Majesta, RS, Crossover
+@Crown Athlete
+#S180
+2003-2008|GRS180|2.5 petrol 4GR-FSE V6
+2003-2008|GRS184|2.5 petrol 4GR-FSE V6 4WD
+2003-2008|GRS182|3.5 petrol 2GR-FSE V6
+#S200
+2008-2012|GRS200 / GRS203|2.5 petrol 4GR-FSE V6
+2008-2012|GRS204|3.5 petrol 2GR-FSE V6
+#S210
+2012-2018|GRS210 / GRS211|2.5 petrol 4GR-FSE V6
+2012-2018|GRS214|3.5 petrol 2GR-FSE V6
+2012-2018|AWS210|2.5 hybrid 2AR-FSE
+grades: Athlete, Athlete G, Athlete S
+@Crown Royal
+#S180
+2003-2008|GRS180 / GRS181|2.5-3.0 petrol 4GR-FSE / 3GR-FSE V6
+2003-2008|GRS184|2.5 petrol 4GR-FSE V6 4WD
+#S200
+2008-2012|GRS200 / GRS202|2.5-3.0 petrol 4GR-FSE / 3GR-FSE V6
+2008-2012|GWS204|3.5 hybrid 2GR-FSE
+#S210
+2012-2018|GRS210 / GRS211|2.5 petrol 4GR-FSE V6
+2012-2018|AWS210|2.5 hybrid 2AR-FSE
+grades: Royal Saloon, Royal Saloon G, Royal Extra
+@Crown Comfort
+#S10
+1995-2017|YXS11 / TSS10|2.0 LPG 3Y-PE / 1TR-FPE
+1995-2017|SXS13|2.0 petrol 3S-FE
+1995-2017|LXS13|2.4 diesel 2L
+grades: Standard, Super Deluxe
+@Crown Estate
+#S170
+1999-2007|JZS171W / JZS175W|2.5 petrol 1JZ-GE / 1JZ-GTE
+1999-2007|JZS173W|3.0 petrol 2JZ-GE
+grades: Royal Saloon, Athlete
+@Crown Majesta
+#S140 / S150
+1991-1999|JZS147 / JZS155|3.0 petrol 2JZ-GE
+1991-1999|UZS141 / UZS151|4.0 petrol 1UZ-FE V8
+#S170 / S180
+1999-2009|UZS171 / UZS186|4.0-4.3 petrol 1UZ-FE / 3UZ-FE V8
+1999-2004|JZS177|3.0 petrol 2JZ-FSE
+#S200
+2009-2013|URS206|4.6 petrol 1UR-FSE V8
+#S210
+2013-2018|GWS214|3.5 hybrid 2GR-FXE
+2013-2018|AWS215|2.5 hybrid 2AR-FSE 4WD
+grades: C Type, A Type, Version L
+@Curren
+#T200
+1994-1998|ST206|2.0 petrol 3S-FE / 3S-GE
+1994-1998|ST207|2.0 petrol 3S-FE 4WD
+1994-1998|ST208|1.8 petrol 4S-FE
+grades: ZS, XS
+@Cynos
+#L40 / L50
+1991-1999|EL44 / EL52|1.5 petrol 5E-FE / 5E-FHE
+1991-1999|EL54|1.5 petrol 5E-FHE (Convertible)
+grades: Alpha, Beta, Convertible
+@Deliboy
+#H50
+1991-1999|YH51V|2.0 petrol 3Y
+1991-1999|LH52V|2.8 diesel 3L
+grades: Standard
+@Duet
+#M100
+1998-2004|M100A|1.0 petrol EJ-DE
+1998-2004|M101A|1.3 petrol K3-VE
+1998-2004|M111A|1.3 petrol K3-VE 4WD
+grades: V, S, Plus
+@Dyna
+#U200 / U300
+1995-2011|LY211 / LY220|3.0 diesel 5L
+1995-2011|BU212|3.7 diesel 15B
+2001-2011|XZU300 / XZU307|4.0 diesel N04C / S05C
+2001-2011|KDY230|3.0 diesel 1KD-FTV
+#U600 / U700
+2011-|XZU600 / XZU710|4.0 diesel N04C
+2011-|KDY281|3.0 diesel 1KD-FTV
+2011-|TRY230|2.0 petrol 1TR-FE
+grades: 1.5 ton, 2 ton, 3 ton, 4 ton, Double Cab, Dump
+@Echo
+#XP10
+1999-2005|NCP10 / NCP12|1.5 petrol 1NZ-FE
+1999-2005|SCP10|1.0 petrol 1SZ-FE
+grades: Sedan, Hatchback
+@Estima
+#R10 / R20
+1990-2000|TCR10W / TCR20W|2.4 petrol 2TZ-FE
+1990-2000|TCR11W / TCR21W|2.4 petrol 2TZ-FZE supercharged
+1993-2000|CXR10G / CXR20G|2.2 diesel 3C-T
+#R30 / R40
+2000-2006|ACR30W / ACR40W|2.4 petrol 2AZ-FE
+2000-2006|MCR30W / MCR40W|3.0 petrol 1MZ-FE V6
+2001-2006|AHR10W|2.4 hybrid 2AZ-FXE
+#R50
+2006-2019|ACR50W / ACR55W|2.4 petrol 2AZ-FE
+2006-2019|GSR50W / GSR55W|3.5 petrol 2GR-FE V6
+2006-2019|AHR20W|2.4 hybrid 2AZ-FXE
+grades: X, G, Aeras, Lucida, Emina, Hybrid
+@Lucida
+#R10
+1992-1999|TCR10G / TCR20G|2.4 petrol 2TZ-FE
+1992-1999|CXR10G / CXR20G|2.2 diesel 3C-T
+grades: G, X
+@Emina
+#R10
+1992-1999|TCR11G / TCR21G|2.4 petrol 2TZ-FE
+1992-1999|CXR11G / CXR21G|2.2 diesel 3C-T
+grades: G, X
+@Etios
+#E10
+2010-2021|NGK10|1.2 petrol 3NR-FE
+2010-2021|NZK10|1.5 petrol 2NR-FE
+2010-2021|NDK10|1.4 diesel 1ND-TV
+grades: Sedan, Liva, Cross, G, V, VX
+@FJ Cruiser
+#XJ10
+2006-2022|GSJ15W|4.0 petrol 1GR-FE V6
+grades: Standard, TRD
+@Funcargo
+#P20
+1999-2005|NCP20|1.3 petrol 2NZ-FE
+1999-2005|NCP21|1.5 petrol 1NZ-FE
+1999-2005|NCP25|1.5 petrol 1NZ-FE 4WD
+grades: G, X, Sedan
+@Gaia
+#M10
+1998-2004|ACM10G / ACM15G|2.0 petrol 1AZ-FSE
+1998-2004|SXM10G / SXM15G|2.0 petrol 3S-FE
+1998-2004|CXM10G|2.2 diesel 3C-TE
+grades: Standard, G, S
+@GR Corolla
+#E210
+2022-|GZEA14H|1.6 turbo petrol G16E-GTS
+grades: Core, Circuit, Morizo
+@GR Yaris
+#XP210
+2020-|GXPA16|1.6 turbo petrol G16E-GTS
+2020-|MXPA12|1.5 petrol M15A-FKS (RS)
+grades: RZ, RC, RS, Circuit
+@Granvia
+#H10 (Granvia)
+1995-2002|KCH10W / KCH16W|3.0 diesel 1KZ-TE
+1995-2002|VCH10W / VCH16W|3.4 petrol 5VZ-FE V6
+1995-2002|RCH11W|2.7 petrol 3RZ-FE
+#H300
+2019-|GDH303|2.8 diesel 1GD-FTV
+2019-|TRH303|3.5 petrol 7GR-FKS V6
+grades: G, Q, VIP, Premium
+@GranAce
+#H300
+2019-|GDH303W|2.8 diesel 1GD-FTV
+grades: G, Premium
+@Highlander
+#XU20
+2000-2007|ACU20 / ACU25|2.4 petrol 2AZ-FE
+2000-2007|MCU20 / MCU25|3.0 petrol 1MZ-FE V6
+2004-2007|MCU28|3.3 petrol 3MZ-FE V6
+2005-2007|MHU28|3.3 hybrid 3MZ-FE
+#XU40
+2007-2013|ASU40|2.7 petrol 1AR-FE
+2007-2013|GSU40 / GSU45|3.5 petrol 2GR-FE V6
+2010-2013|GVU48|3.5 hybrid 2GR-FXE
+#XU50
+2013-2019|ASU50|2.7 petrol 1AR-FE
+2013-2019|GSU50 / GSU55|3.5 petrol 2GR-FE / 2GR-FKS V6
+2013-2019|GVU58|3.5 hybrid 2GR-FXE
+#XU70
+2019-|AXUH78|2.5 hybrid A25A-FXS
+2019-|GSU70 / GSU75|3.5 petrol 2GR-FKS V6
+2022-|TXUA70|2.4 turbo petrol T24A-FTS
+grades: LE, XLE, Limited, Platinum, Hybrid
+@Kluger
+#XU20
+2000-2007|ACU20W / ACU25W|2.4 petrol 2AZ-FE
+2000-2007|MCU20W / MCU25W|3.0 petrol 1MZ-FE V6
+2005-2007|MHU23W / MHU28W|3.3 hybrid 3MZ-FE
+#XU40
+2007-2013|GSU40 / GSU45|3.5 petrol 2GR-FE V6
+#XU50
+2014-2020|GSU50 / GSU55|3.5 petrol 2GR-FKS V6
+#XU70
+2021-|AXUH78|2.5 hybrid A25A-FXS
+2021-|GSU75|3.5 petrol 2GR-FKS V6
+grades: S, G, L, KX, GX, GXL, Grande
+@Hilux Revo
+#AN120 / AN130
+2015-|GUN122 / GUN125 / GUN135|2.4 diesel 2GD-FTV
+2015-|GUN123 / GUN126 / GUN136|2.8 diesel 1GD-FTV
+2015-|TGN121 / TGN126|2.7 petrol 2TR-FE
+grades: J, E, G, Z, Rocco, GR Sport, Prerunner
+@Hilux Surf
+#N130
+1989-1995|LN130W|2.4-2.8 diesel 2L-T / 3L
+1989-1995|VZN130G|3.0 petrol 3VZ-E V6
+1993-1995|KZN130W|3.0 diesel 1KZ-TE
+#N180
+1995-2002|KZN185W|3.0 diesel 1KZ-TE
+1995-2002|RZN185W|2.7 petrol 3RZ-FE
+1995-2002|VZN185W|3.4 petrol 5VZ-FE V6
+#N210
+2002-2009|KDN215W|3.0 diesel 1KD-FTV
+2002-2009|TRN215W|2.7 petrol 2TR-FE
+2002-2009|GRN215W|4.0 petrol 1GR-FE V6
+grades: SSR-X, SSR-G, SSR-V, Limited
+@Hilux Vigo
+#AN10 / AN20
+2004-2015|KUN15 / KUN25|2.5 diesel 2KD-FTV
+2004-2015|KUN16 / KUN26|3.0 diesel 1KD-FTV
+2004-2015|TGN16 / TGN26|2.7 petrol 2TR-FE
+grades: J, E, G, Champ, Prerunner, Single Cab, Smart Cab, Double Cab
+@Hilux Champ
+#AN10 (Champ)
+2023-|GUN10R|2.4 diesel 2GD-FTV
+2023-|TGN10R|2.7 petrol 2TR-FE
+2023-|TGN11R|2.0 petrol 1TR-FE
+grades: Short Wheelbase, Long Wheelbase, Chassis Cab
+@Innova
+#AN40
+2004-2015|TGN40 / TGN41|2.0-2.7 petrol 1TR-FE / 2TR-FE
+2004-2015|KUN40|2.5 diesel 2KD-FTV
+#AN140 (Crysta)
+2016-|TGN140 / TGN141|2.0-2.7 petrol 1TR-FE / 2TR-FE
+2016-|GUN142|2.4 diesel 2GD-FTV
+2016-|GUN143|2.8 diesel 1GD-FTV
+#AG10 (Zenix / Hycross)
+2022-|MAGA10|2.0 petrol M20A-FKS
+2022-|MAGH10|2.0 hybrid M20A-FXS
+grades: E, G, V, Q, Venturer, Crysta, Zenix, Hycross
+@Ipsum
+#M10
+1996-2001|SXM10G / SXM15G|2.0 petrol 3S-FE
+1996-2001|CXM10G|2.2 diesel 3C-TE
+#M20
+2001-2009|ACM21W / ACM26W|2.4 petrol 2AZ-FE
+grades: 240i, 240u, 240s, Aerial
+@iQ
+#J10
+2008-2016|KGJ10|1.0 petrol 1KR-FE
+2008-2016|NGJ10|1.3 petrol 1NR-FE
+2009-2016|NUJ10|1.4 diesel 1ND-TV
+grades: 100G, 100X, 130G, GR Sport
+@Isis
+#M10
+2004-2017|ANM10G / ANM15G|2.0 petrol 1AZ-FSE
+2004-2017|ZNM10G / ZNM10W|1.8 petrol 1ZZ-FE / 2ZR-FAE
+grades: L, G, Platana, Plata
+@JPN Taxi
+#NTP10
+2017-|NTP10|1.5 LPG hybrid 1NZ-FXP
+grades: Standard, Takumi
+@Land Cruiser
+#J60
+1980-1990|HJ60 / HJ61|4.0 diesel 2H / 12H-T
+1980-1990|FJ60 / FJ62|4.0 petrol 2F / 3F-E
+#J80
+1990-1998|HDJ80 / HDJ81|4.2 turbo diesel 1HD-T / 1HD-FT
+1990-1998|HZJ80|4.2 diesel 1HZ
+1990-1998|FZJ80|4.5 petrol 1FZ-FE
+#J100
+1998-2007|HDJ100 / HDJ101|4.2 turbo diesel 1HD-FTE
+1998-2007|HZJ105|4.2 diesel 1HZ
+1998-2007|UZJ100|4.7 petrol 2UZ-FE V8
+1998-2007|FZJ100 / FZJ105|4.5 petrol 1FZ-FE
+#J200
+2007-2021|URJ200 / URJ202|4.6-5.7 petrol 1UR-FE / 3UR-FE V8
+2007-2021|UZJ200|4.7 petrol 2UZ-FE V8
+2007-2021|VDJ200|4.5 diesel 1VD-FTV V8
+2007-2021|GRJ200|4.0 petrol 1GR-FE V6
+#J300
+2021-|FJA300|3.3 diesel F33A-FTV V6
+2021-|VJA300|3.5 turbo petrol V35A-FTS V6
+grades: GX, GXR, VX, VXR, VX-R, ZX, GR Sport, Sahara, Station Wagon
+@Land Cruiser Amazon
+#J100
+1998-2007|HDJ101 / UZJ100|4.2 diesel 1HD-FTE / 4.7 petrol 2UZ-FE V8
+#J200
+2007-2021|VDJ200 / URJ202|4.5 diesel 1VD-FTV / 4.6 petrol 1UR-FE V8
+grades: Amazon, Amazon VX
+@Land Cruiser 70
+#J70
+1984-2007|HZJ71 / HZJ73 / HZJ75|4.2 diesel 1HZ
+1984-2007|HJ75|4.0 diesel 2H
+1984-2007|FJ70 / FZJ75|4.0-4.5 petrol 3F-E / 1FZ-F
+2007-|VDJ76 / VDJ78 / VDJ79|4.5 diesel 1VD-FTV V8
+2007-|GRJ76 / GRJ79|4.0 petrol 1GR-FE V6
+2023-|GDJ76 / GDJ79|2.8 diesel 1GD-FTV
+grades: LC71, LC76 Wagon, LC78 Troopy, LC79 Pickup, Single Cab, Double Cab
+@Land Cruiser 250
+#J250
+2024-|GDJ250W|2.8 diesel 1GD-FTV
+2024-|TRJ250W|2.7 petrol 2TR-FE
+2024-|TJA250W|2.4 turbo petrol T24A-FTS
+2024-|TJH250W|2.4 turbo hybrid T24A-FTS
+grades: GX, VX, ZX, First Edition
+@Land Cruiser Cygnus
+#J100
+1998-2007|UZJ100W|4.7 petrol 2UZ-FE V8
+grades: Cygnus
+@Lexcen
+#VN / VP / VR / VS
+1989-1997|T1 / T2 / T3 / T4|3.8 petrol Buick V6
+grades: GL, CSi, VXi
+@Lite Ace Noah
+#R40 / R50
+1996-2001|SR40G / SR50G|2.0 petrol 3S-FE
+1996-2001|CR40G / CR50G|2.2 diesel 3C-T / 3C-TE
+grades: Super Extra, G, Fieldtourer
+@Town Ace Noah
+#R40 / R50
+1996-2001|SR40G / SR50G|2.0 petrol 3S-FE
+1996-2001|CR40G / CR50G|2.2 diesel 3C-T / 3C-TE
+grades: Super Extra, G, Fieldtourer
+@LiteAce
+#M20 / M30
+1985-1992|YM21 / YM30|1.5-1.8 petrol 5K / 2Y
+1985-1992|CM30|2.0 diesel 2C
+#R20 / R30
+1992-2007|KR22 / KR42|1.8 petrol 7K
+1992-2007|CR22 / CR42|2.0-2.2 diesel 2C / 3C-E
+#S400
+2008-|S402M / S412M|1.5 petrol 3SZ-VE
+grades: Van, Truck, GL, DX
+@TownAce
+#R20 / R40
+1992-2007|KR42V / KR52V|1.8 petrol 7K
+1992-2007|CR42V / CR52V|2.2 diesel 3C-E
+#S400
+2008-|S402M / S412M|1.5 petrol 3SZ-VE
+2020-|S403M / S413M|1.5 petrol 2NR-VE
+grades: Van, Truck, DX, GL
+@Master Ace Surf
+#R20
+1982-1992|YR21G / YR22G|1.8-2.0 petrol 2Y / 3Y
+1982-1992|CR21G / CR22G|2.0 diesel 2C
+grades: GXL, Super Extra
+@Mark II
+#X80
+1988-1992|GX81|2.0 petrol 1G-FE
+1988-1992|JZX81|2.5 petrol 1JZ-GE
+1988-1992|MX83|3.0 petrol 7M-GE
+1988-1992|LX80|2.4 diesel 2L
+#X90
+1992-1996|GX90|2.0 petrol 1G-FE
+1992-1996|JZX90|2.5 petrol 1JZ-GE / 1JZ-GTE
+1992-1996|JZX91|3.0 petrol 2JZ-GE
+1992-1996|LX90|2.4 diesel 2L-TE
+#X100
+1996-2000|GX100|2.0 petrol 1G-FE
+1996-2000|JZX100|2.5 petrol 1JZ-GE / 1JZ-GTE
+1996-2000|JZX101|3.0 petrol 2JZ-GE
+1996-2000|JZX105|2.5 petrol 1JZ-FSE 4WD
+1996-2000|LX100|2.4 diesel 2L-TE
+#X110
+2000-2004|GX110|2.0 petrol 1G-FE
+2000-2004|JZX110|2.5 petrol 1JZ-FSE / 1JZ-GTE
+2000-2004|JZX115|2.5 petrol 1JZ-FSE 4WD
+grades: Grande, Tourer V, iR-V, Grande G
+@Mark II Blit
+#X110
+2002-2007|GX115W|2.0 petrol 1G-FE
+2002-2007|JZX110W|2.5 petrol 1JZ-FSE / 1JZ-GTE
+2002-2007|JZX115W|2.5 petrol 1JZ-FSE 4WD
+grades: 2.0, 2.5, iR-V
+@Mark II Qualis
+#V20
+1997-2002|SXV20W|2.2 petrol 5S-FE
+1997-2002|MCV20W / MCV21W|2.5-3.0 petrol 2MZ-FE / 1MZ-FE V6
+1997-2002|SXV25W|2.2 petrol 5S-FE 4WD
+grades: 2.2, 2.5, 3.0
+@Mega Cruiser
+#BXD20
+1996-2001|BXD20V|4.1 turbo diesel 15B-FTE
+grades: Standard
+@Mirai
+#JPD10
+2014-2020|JPD10|Hydrogen fuel cell
+#JPD20
+2020-|JPD20|Hydrogen fuel cell
+grades: G, Z
+@MR2
+#W10
+1984-1989|AW11|1.6 petrol 4A-GE / 4A-GZE
+#W20
+1989-1999|SW20|2.0 petrol 3S-GE / 3S-GTE turbo
+#W30
+1999-2007|ZZW30|1.8 petrol 1ZZ-FED
+grades: G, GT, GT-S, Spyder
+@Nadia
+#N10
+1998-2003|SXN10H / SXN15H|2.0 petrol 3S-FE
+1998-2003|ACN10H / ACN15H|2.0 petrol 1AZ-FSE
+grades: S, X, Pocket
+@Opa
+#T10
+2000-2005|ZCT10 / ZCT15|1.8 petrol 1ZZ-FE
+2000-2005|ACT10|2.0 petrol 1AZ-FSE
+grades: i, i L, Aero
+@Passo Sette
+#M500
+2008-2012|M502E|1.5 petrol 3SZ-VE
+2008-2012|M512E|1.5 petrol 3SZ-VE 4WD
+grades: X, G, S
+@Picnic
+#M10
+1996-2001|SXM10G / SXM15G|2.0 petrol 3S-FE
+1996-2001|CXM10G|2.2 diesel 3C-TE
+grades: GL, GLi, Sportif
+@Pixis
+#Pixis Epoch (LA300 / LA350)
+2012-|LA300A / LA350A|0.66 petrol KF
+#Pixis Space / Mega / Joy
+2011-2022|L575A / LA700A|0.66 petrol KF / KF-VET turbo
+#Pixis Van / Truck (S321 / S500)
+2011-|S321M / S500U|0.66 petrol KF
+grades: Epoch, Space, Mega, Joy, Van, Truck
+@Platz
+#XP10
+1999-2005|SCP11|1.0 petrol 1SZ-FE
+1999-2005|NCP12|1.5 petrol 1NZ-FE
+1999-2005|NCP16|1.3 petrol 2NZ-FE 4WD
+grades: F, X, Sedan
+@Porte
+#P10
+2004-2012|NNP10|1.3 petrol 2NZ-FE
+2004-2012|NNP11|1.5 petrol 1NZ-FE
+2004-2012|NNP15|1.5 petrol 1NZ-FE 4WD
+#P140
+2012-2020|NSP140|1.3 petrol 1NR-FE
+2012-2020|NCP141|1.5 petrol 1NZ-FE
+2012-2020|NCP145|1.5 petrol 1NZ-FE 4WD
+grades: 130i, 150r, X, G, F
+@Spade
+#P140
+2012-2020|NSP141|1.3 petrol 1NR-FE
+2012-2020|NCP141|1.5 petrol 1NZ-FE
+2012-2020|NCP145|1.5 petrol 1NZ-FE 4WD
+grades: X, G, F
+@Previa
+#XR10 / XR20
+1990-2000|TCR10 / TCR20|2.4 petrol 2TZ-FE
+#XR30 / XR40
+2000-2006|ACR30 / ACR40|2.4 petrol 2AZ-FE
+2000-2006|MCR30 / MCR40|3.0 petrol 1MZ-FE V6
+2001-2006|CLR30|2.0 diesel 1CD-FTV
+#XR50
+2006-2019|ACR50 / ACR55|2.4 petrol 2AZ-FE
+2006-2019|GSR50|3.5 petrol 2GR-FE V6
+grades: GL, GLX, GLS, Ultima
+@Prius
+#NHW10 / NHW11
+1997-2003|NHW10 / NHW11|1.5 hybrid 1NZ-FXE
+#XW20
+2003-2009|NHW20|1.5 hybrid 1NZ-FXE
+#XW30
+2009-2015|ZVW30 / ZVW35|1.8 hybrid 2ZR-FXE
+#XW50
+2015-2022|ZVW50 / ZVW51|1.8 hybrid 2ZR-FXE
+2015-2022|ZVW55|1.8 hybrid 2ZR-FXE 4WD
+#XW60
+2023-|MXWH60 / MXWH61|2.0 hybrid M20A-FXS
+2023-|ZVW60 / ZVW65|1.8 hybrid 2ZR-FXE
+grades: L, S, A, G, Touring, Premium
+@Prius Alpha
+#ZVW40 / ZVW41
+2011-2021|ZVW40W|1.8 hybrid 2ZR-FXE (5 seats)
+2011-2021|ZVW41W|1.8 hybrid 2ZR-FXE (7 seats)
+grades: S, G, Touring, S Tune Black
+@Prius c
+#NHP10
+2011-2021|NHP10|1.5 hybrid 1NZ-FXE
+grades: One, Two, Three, Four
+@Prius PHV
+#ZVW35
+2012-2016|ZVW35|1.8 plug-in hybrid 2ZR-FXE
+#ZVW52
+2017-2022|ZVW52|1.8 plug-in hybrid 2ZR-FXE
+grades: S, A, A Premium, GR Sport
+@Progres
+#G10
+1998-2007|JCG10|3.0 petrol 2JZ-GE / 2JZ-FSE
+1998-2007|JCG11|2.5 petrol 1JZ-GE / 1JZ-FSE
+1998-2007|JCG15|2.5 petrol 1JZ-FSE 4WD
+grades: NC250, NC300, iR Version
+@Pronard
+#XX20
+2000-2004|MCX20|3.0 petrol 1MZ-FE V6
+grades: Standard, G
+@Ractis
+#P100
+2005-2010|NCP100|1.5 petrol 1NZ-FE
+2005-2010|NCP105|1.5 petrol 1NZ-FE 4WD
+2005-2010|SCP100|1.3 petrol 2SZ-FE
+#P120
+2010-2016|NCP120|1.5 petrol 1NZ-FE
+2010-2016|NCP125|1.5 petrol 1NZ-FE 4WD
+2010-2016|NSP120|1.3 petrol 1NR-FE
+grades: G, X, S, L
+@Raize
+#A200
+2019-|A200A|1.0 turbo petrol 1KR-VET
+2019-|A210A|1.0 turbo petrol 1KR-VET 4WD
+2021-|A201A|1.2 petrol WA-VE
+2021-|A202A|1.2 hybrid WA-VEX (e-Smart)
+grades: X, G, Z, GR Sport
+@Roomy
+#M900
+2016-|M900A|1.0 petrol 1KR-FE
+2016-|M910A|1.0 petrol 1KR-FE 4WD
+2016-|M900A Turbo|1.0 turbo petrol 1KR-VET
+grades: X, G, Custom G, Custom G-T
+@Tank
+#M900
+2016-2020|M900A|1.0 petrol 1KR-FE
+2016-2020|M910A|1.0 petrol 1KR-FE 4WD
+2016-2020|M900A Turbo|1.0 turbo petrol 1KR-VET
+grades: X, G, Custom G, Custom G-T
+@Sai
+#AZK10
+2009-2017|AZK10|2.4 hybrid 2AZ-FXE
+grades: S, G, G A Package
+@Sequoia
+#XK30 / XK40
+2000-2007|UCK35 / UCK45|4.7 petrol 2UZ-FE V8
+#XK60
+2007-2022|USK60 / USK65|5.7 petrol 3UR-FE V8
+2007-2022|UPK60 / UPK65|4.6 petrol 1UR-FE V8
+#XK80
+2022-|VJK80|3.4 turbo hybrid V35A-FTS V6
+grades: SR5, Limited, Platinum, TRD Pro, Capstone
+@Sienna
+#XL10
+1997-2003|MCL10|3.0 petrol 1MZ-FE V6
+#XL20
+2003-2010|MCL20 / MCL23|3.3 petrol 3MZ-FE V6
+2006-2010|GSL20 / GSL25|3.5 petrol 2GR-FE V6
+#XL30
+2010-2020|GSL30 / GSL35|3.5 petrol 2GR-FE / 2GR-FKS V6
+2010-2020|ASL30|2.7 petrol 1AR-FE
+#XL40
+2020-|AXLH40 / AXLH45|2.5 hybrid A25A-FXS
+grades: LE, XLE, SE, Limited, Platinum
+@Sienta
+#P80
+2003-2015|NCP81G|1.5 petrol 1NZ-FE
+2003-2015|NCP85G|1.5 petrol 1NZ-FE 4WD
+#P170
+2015-2022|NSP170G|1.5 petrol 2NR-FKE
+2015-2022|NSP172G|1.5 petrol 1NZ-FE 4WD
+2015-2022|NHP170G|1.5 hybrid 1NZ-FXE
+#P10
+2022-|MXPC10G|1.5 petrol M15A-FKS
+2022-|MXPL10G / MXPL15G|1.5 hybrid M15A-FXE
+grades: X, G, Funbase, Hybrid
+@Soarer
+#Z20
+1986-1991|GZ20|2.0 petrol 1G-GTE
+1986-1991|MZ20 / MZ21|3.0 petrol 7M-GE / 7M-GTE
+#Z30
+1991-2000|JZZ30|2.5 turbo petrol 1JZ-GTE
+1991-2000|JZZ31|3.0 petrol 2JZ-GE
+1991-2000|UZZ30 / UZZ31|4.0 petrol 1UZ-FE V8
+#Z40
+2001-2005|UZZ40|4.3 petrol 3UZ-FE V8
+grades: GT, GT-T, 2.5GT, 430SCV
+@Sparky
+#S200
+2000-2003|S221E|1.3 petrol K3-VE
+2000-2003|S231E|1.3 petrol K3-VE 4WD
+grades: X, V
+@Sprinter
+#E100
+1991-1995|AE100 / AE101|1.5-1.6 petrol 5A-FE / 4A-FE
+1991-1995|EE101|1.3 petrol 4E-FE
+1991-1995|CE100|2.0 diesel 2C
+#E110
+1995-2000|AE110 / AE111|1.5-1.6 petrol 5A-FE / 4A-FE
+1995-2000|AE114|1.6 petrol 4A-FE 4WD
+1995-2000|CE110|2.0 diesel 2C
+grades: SE, XE, Saloon
+@Sprinter Carib
+#E90
+1988-1995|AE95G|1.6 petrol 4A-FE 4WD
+#E110
+1995-2002|AE111G|1.6 petrol 4A-FE
+1995-2002|AE114G|1.8 petrol 7A-FE 4WD
+1995-2002|AE115G|1.8 petrol 7A-FE 4WD
+grades: Z, ZT, RV, Rosso
+@Sprinter Marino
+#E100
+1992-1998|AE100 / AE101|1.5-1.6 petrol 5A-FE / 4A-FE
+grades: X, G
+@Sprinter Trueno
+#E80
+1983-1987|AE86|1.6 petrol 4A-GE
+#E90
+1987-1991|AE92|1.6 petrol 4A-GE / 4A-GZE
+#E100
+1991-1995|AE101|1.6 petrol 4A-GE / 4A-GZE
+#E110
+1995-2000|AE111|1.6 petrol 4A-GE
+grades: GT, GT-APEX, BZ-R, BZ-G
+@Starlet
+#P80
+1989-1996|EP82|1.3 petrol 2E / 4E-FE
+1989-1996|EP82 GT|1.3 turbo petrol 4E-FTE
+#P90
+1996-1999|EP91|1.3 petrol 4E-FE
+1996-1999|EP95|1.3 petrol 4E-FE 4WD
+1996-1999|EP91 Glanza|1.3 turbo petrol 4E-FTE
+grades: Reflet, Glanza, Carat, Soleil
+@Succeed
+#P50
+2002-2014|NCP51V|1.5 petrol 1NZ-FE
+2002-2014|NCP55V|1.5 petrol 1NZ-FE 4WD
+2002-2014|NCP58G / NCP59G|1.5 petrol 1NZ-FE (wagon)
+2002-2014|NLP51V|1.4 diesel 1ND-TV
+#P160
+2014-2020|NCP160V|1.5 petrol 1NZ-FE
+2014-2020|NCP165V|1.5 petrol 1NZ-FE 4WD
+grades: U, UL, TX, TX G Package
+@Supra
+#A70
+1986-1993|MA70|3.0 petrol 7M-GE / 7M-GTE
+1986-1993|JZA70|2.5 turbo petrol 1JZ-GTE
+#A80
+1993-2002|JZA80|3.0 petrol 2JZ-GE / 2JZ-GTE
+#J29 / DB (A90)
+2019-|DB42|3.0 turbo petrol B58 (BMW)
+2019-|DB22 / DB02|2.0 turbo petrol B48 (BMW)
+grades: SZ, SZ-R, RZ, GR
+@Tacoma
+#N140 / N170 / N190
+1995-2004|RZN140 / RZN190|2.4-2.7 petrol 2RZ-FE / 3RZ-FE
+1995-2004|VZN170 / VZN190|3.4 petrol 5VZ-FE V6
+#N220 / N250 / N260
+2004-2015|TRN220 / TRN245|2.7 petrol 2TR-FE
+2004-2015|GRN220 / GRN245|4.0 petrol 1GR-FE V6
+#N300
+2015-2023|TRN245 / TRN265|2.7 petrol 2TR-FE
+2015-2023|GRN305 / GRN325|3.5 petrol 2GR-FKS V6
+#N400
+2023-|TJN400|2.4 turbo petrol T24A-FTS
+2023-|TJN405|2.4 turbo hybrid T24A-FTS (i-Force Max)
+grades: SR, SR5, TRD Sport, TRD Off-Road, Limited, TRD Pro
+@Tercel
+#L30 / L40
+1986-1994|EL31 / EL41|1.3-1.5 petrol 2E / 3E-E
+1986-1994|NL40|1.5 diesel 1N
+#L50
+1994-1999|EL51 / EL53|1.3-1.5 petrol 4E-FE / 5E-FE
+1994-1999|NL50|1.5 diesel 1N
+grades: Sedan, Hatchback, Coupe
+@ToyoAce
+#U200 / U300
+1995-2011|LY211 / LY230|3.0 diesel 5L
+2001-2011|XZU300 / XZU307|4.0 diesel N04C / S05C
+2001-2011|KDY230|3.0 diesel 1KD-FTV
+#U600 / U700
+2011-|XZU605 / XZU710|4.0 diesel N04C
+2011-|TRY230|2.0 petrol 1TR-FE
+grades: 1.5 ton, 2 ton, 3 ton, Double Cab, Dump
+@Tundra
+#XK30 / XK40
+1999-2006|UCK30 / UCK40|4.7 petrol 2UZ-FE V8
+1999-2006|VCK30 / VCK40|3.4 petrol 5VZ-FE V6
+#XK50
+2007-2021|USK51 / USK56|5.7 petrol 3UR-FE V8
+2007-2021|UPK51 / UPK56|4.6 petrol 1UR-FE V8
+2007-2021|GSK51|4.0 petrol 1GR-FE V6
+#XK70
+2022-|VJK70|3.4 turbo petrol V35A-FTS V6
+2022-|VJK75|3.4 turbo hybrid V35A-FTS V6 (i-Force Max)
+grades: SR, SR5, Limited, Platinum, 1794 Edition, TRD Pro, Capstone
+@Urban Cruiser
+#XP110
+2008-2014|NSP110|1.3 petrol 1NR-FE
+2008-2014|NLP110|1.4 diesel 1ND-TV
+#Urban Cruiser (Brezza based)
+2020-2022|WYK01|1.5 petrol K15B
+#Urban Cruiser Hyryder
+2022-|MXW|1.5 petrol K15C
+2022-|MXWH|1.5 hybrid M15D-FXE
+grades: Mid, High, Premium, Hyryder, Taisor
+@Veloz
+#W100
+2021-|W101RE|1.3 petrol 1NR-VE
+2021-|W100RE|1.5 petrol 2NR-VE
+grades: Q, Q TSS, G
+@Venza
+#AV10
+2008-2017|AGV10 / AGV15|2.7 petrol 1AR-FE
+2008-2017|GGV10 / GGV15|3.5 petrol 2GR-FE V6
+#XU80
+2020-|AXUH85|2.5 hybrid A25A-FXS
+grades: LE, XLE, Limited
+@Verossa
+#X110
+2001-2004|GX110|2.0 petrol 1G-FE
+2001-2004|JZX110|2.5 petrol 1JZ-FSE / 1JZ-GTE
+2001-2004|JZX115|2.5 petrol 1JZ-FSE 4WD
+grades: VR25, V25, V20
+@Vista
+#V30
+1990-1994|SV30 / SV32|1.8-2.0 petrol 4S-Fi / 3S-FE
+1990-1994|CV30|2.0 diesel 2C-T
+#V40
+1994-1998|SV40 / SV41|1.8-2.2 petrol 4S-FE / 5S-FE
+1994-1998|CV40|2.2 diesel 3C-T
+#V50
+1998-2003|AZV50 / AZV55|2.0 petrol 1AZ-FSE
+1998-2003|SV50 / SV55|1.8-2.0 petrol 4S-FE / 3S-FE
+1998-2003|ZZV50|1.8 petrol 1ZZ-FE
+grades: Ardeo, VE, VX, Sedan
+@Wigo
+#B100
+2013-2023|B100LA|1.0 petrol 1KR-VE
+2017-2023|B400LA|1.2 petrol 3NR-VE
+#W200
+2023-|W200LA|1.0 petrol 1KR-VE
+grades: J, E, G, TRD
+@Will Cypha
+#XP70
+2002-2005|NCP70|1.3 petrol 2NZ-FE
+2002-2005|NCP75|1.3 petrol 2NZ-FE 4WD
+grades: Standard
+@WiLL Vi
+#XP19
+2000-2001|NCP19|1.3 petrol 2NZ-FE
+grades: Standard, Canvas Top
+@WiLL VS
+#E120
+2001-2004|NZE127|1.5 petrol 1NZ-FE
+2001-2004|ZZE127 / ZZE128|1.8 petrol 1ZZ-FE / 2ZZ-GE
+grades: 1.5, 1.8, Z
+@Windom
+#V20
+1991-1996|VCV10|3.0 petrol 3VZ-FE V6
+#V20
+1996-2001|MCV21|2.5-3.0 petrol 2MZ-FE / 1MZ-FE V6
+#V30
+2001-2006|MCV30|3.0 petrol 1MZ-FE V6
+grades: G, X, Limited
+@Yaris
+#XP10
+1999-2005|SCP10|1.0 petrol 1SZ-FE
+1999-2005|NCP10 / NCP12|1.3-1.5 petrol 2NZ-FE / 1NZ-FE
+2001-2005|NLP10|1.4 diesel 1ND-TV
+#XP90
+2005-2011|KSP90|1.0 petrol 1KR-FE
+2005-2011|NCP90 / SCP90|1.3 petrol 2NZ-FE / 2SZ-FE
+2005-2011|NCP91 / NCP93|1.5 petrol 1NZ-FE
+2005-2011|NLP90|1.4 diesel 1ND-TV
+#XP130
+2011-2020|KSP130|1.0 petrol 1KR-FE
+2011-2020|NSP130|1.3 petrol 1NR-FE
+2011-2020|NCP131|1.5 petrol 1NZ-FE
+2012-2020|NHP130|1.5 hybrid 1NZ-FXE
+2016-2020|NSP131|1.5 petrol 2NR-FKE
+#XP210
+2020-|KSP210|1.0 petrol 1KR-FE
+2020-|MXPA10 / MXPA15|1.5 petrol M15A-FKS
+2020-|MXPH10 / MXPH15|1.5 hybrid M15A-FXE
+#XP150 (Yaris sedan / Ativ)
+2013-2022|NSP151 / NCP150|1.2-1.5 petrol 3NR-FE / 2NR-FE / 1NZ-FE
+grades: E, G, S, T3, T Sport, Cross, Ativ, GR Sport
+@Yaris Cross
+#XP210
+2020-|MXPB10 / MXPB15|1.5 petrol M15A-FKS
+2020-|MXPJ10 / MXPJ15|1.5 hybrid M15A-FXE
+#AC200 (Asia)
+2023-|AC200|1.5 petrol 2NR-VE / hybrid
+grades: X, G, Z, Z Adventure, GR Sport
+@Vios
+#XP40
+2002-2007|NCP42|1.5 petrol 1NZ-FE
+2002-2007|NCP41|1.3 petrol 2NZ-FE
+#XP90
+2007-2013|NCP93|1.5 petrol 1NZ-FE
+2007-2013|NCP92|1.3 petrol 2NZ-FE
+#XP150
+2013-2022|NSP151 / NCP150|1.3-1.5 petrol 1NR-FE / 2NR-FE / 1NZ-FE
+#AC100
+2022-|AC100|1.5 petrol 2NR-VE
+grades: J, E, G, S, XLE, GR-S
+@Calya
+#B400
+2016-|B401RA|1.2 petrol 3NR-VE
+grades: E, G
+@Cressida
+#X70 / X80
+1984-1992|MX73 / MX83|2.8-3.0 petrol 5M-GE / 7M-GE
+1984-1992|GX81|2.0 petrol 1G-FE
+grades: GLX, Grande
+@Paseo
+#L40 / L50
+1991-1999|EL44 / EL54|1.5 petrol 5E-FE / 5E-FHE
+grades: Coupe, Convertible
+@Corsa
+#L30 / L40 / L50
+1986-1999|EL31 / EL41 / EL51|1.3-1.5 petrol 2E / 4E-FE / 5E-FE
+1986-1999|NL40 / NL50|1.5 diesel 1N
+grades: Sedan, Hatchback

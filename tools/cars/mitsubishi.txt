@@ -1,0 +1,377 @@
+!Mitsubishi
+@Pajero
+#V20 (2nd gen)
+1991-1999|V23W / V25W|3.0-3.5 petrol 6G72 / 6G74 V6
+1991-1999|V24W / V26W|2.8 diesel 4M40 / 2.5 4D56
+#V60 (3rd gen)
+1999-2006|V63W / V65W|3.0-3.5 petrol 6G72 / 6G74 V6
+1999-2006|V68W / V78W|3.2 diesel 4M41
+1999-2006|V73W / V75W|3.0-3.8 petrol 6G72 / 6G75 V6
+#V80 (4th gen)
+2006-2021|V83W / V87W|3.0-3.8 petrol 6G72 / 6G75 V6
+2006-2021|V88W / V98W|3.2 diesel 4M41
+grades: GL, GLX, GLS, Exceed, Super Exceed, Short, Long
+@Pajero Exceed
+#V60 / V80
+1999-2006|V75W|3.5 petrol 6G74 V6
+2006-2021|V87W / V97W|3.8 petrol 6G75 V6
+2006-2021|V98W|3.2 diesel 4M41
+grades: Exceed, Super Exceed
+@Pajero iO
+#H61 / H66 / H76
+1998-2007|H61W / H66W|1.8 petrol 4G93
+1998-2007|H76W / H77W|2.0 petrol 4G94
+grades: XR, ZR, Sport
+@Pajero Mini
+#H51 / H56 / H53 / H58
+1994-1998|H51A / H56A|0.66 petrol 4A30
+1998-2013|H53A / H58A|0.66 petrol 4A30 / turbo
+grades: XR, VR, ZR, Duke
+@Pajero Sport
+#K90 (1st gen)
+1996-2008|K94W / K96W|2.5-3.0 diesel 4D56 / petrol 6G72
+#KG / KH (2nd gen)
+2008-2015|KH4W|2.5 diesel 4D56
+2008-2015|KH6W|3.0 petrol 6B31 V6
+2011-2015|KH8W|3.2 diesel 4M41
+#QE / QF (3rd gen)
+2015-|QE2T / QF2T|2.4 diesel 4N15
+2015-|QE3W|3.0 petrol 6B31 V6
+grades: GLS, GLX, Exceed, GT, Dakar
+@Montero
+#V20 / V60 / V80
+1991-1999|V20|3.0-3.5 petrol 6G72 / 6G74
+1999-2006|V60|3.0-3.8 petrol 6G72 / 6G75
+2006-2021|V80|3.2 diesel 4M41 / 3.8 petrol 6G75
+grades: LS, XLS, Limited, Sport
+@Shogun
+#V60 / V80
+1999-2006|V68W|3.2 diesel 4M41
+2006-2019|V88W / V98W|3.2 diesel 4M41
+grades: Equippe, Elegance, Warrior, SG
+@Shogun Sport
+#K90 / QF
+1999-2008|K94 / K96|2.5 diesel 4D56 / 3.0 petrol 6G72
+2018-|QF|2.4 diesel 4N15
+grades: 3, 4
+@Outlander
+#CU
+2001-2006|CU2W|2.0 petrol 4G63
+2001-2006|CU5W|2.4 petrol 4G69
+#CW
+2005-2012|CW4W|2.0 petrol 4B11
+2005-2012|CW5W|2.4 petrol 4B12
+2005-2012|CW6W|3.0 petrol 6B31 V6
+2007-2012|CW8W|2.2 diesel 4HN / 2.0 BSY
+#GF / GG
+2012-2021|GF7W|2.0 petrol 4B11
+2012-2021|GF8W|2.4 petrol 4B12
+2012-2021|GF D|2.2 diesel 4N14
+2013-2021|GG2W|2.0 plug-in hybrid 4B11 (PHEV)
+2018-2021|GG3W|2.4 plug-in hybrid 4B12 (PHEV)
+#GN
+2021-|GN0W|2.4 plug-in hybrid 4B12 (PHEV)
+2021-|GN 2.5|2.5 petrol PR25DD
+grades: ES, LS, SE, GT, Exceed, PHEV
+@Outlander PHEV
+#GG
+2013-2018|GG2W|2.0 plug-in hybrid 4B11
+2018-2021|GG3W|2.4 plug-in hybrid 4B12
+#GN
+2021-|GN0W|2.4 plug-in hybrid 4B12
+grades: G, G Premium, S Edition, P
+@Airtrek
+#CU
+2001-2008|CU2W|2.0 petrol 4G63
+2001-2008|CU4W|2.0 turbo petrol 4G63T
+2001-2008|CU5W|2.4 petrol 4G64
+grades: V, M, Sport Gear, Turbo R
+@ASX
+#GA
+2010-2022|GA1W|1.8 petrol 4B10
+2010-2022|GA2W|1.8-2.0 petrol 4B11
+2010-2022|GA3W|2.0 petrol 4B11
+2010-2022|GA D|1.8-2.2 diesel 4N13 / 4N14
+#RJB (Renault Captur based)
+2022-|RJB|1.0-1.3 turbo petrol H4D / H5H / hybrid
+grades: ES, LS, XLS, GSR, Exceed
+@RVR
+#N20 / N60
+1991-2002|N23W / N28W|2.0-2.4 petrol 4G63 / 4G64
+1997-2002|N64W / N74W|1.8-2.4 petrol 4G93 / 4G64
+#GA
+2010-|GA3W|1.8 petrol 4B10
+2010-|GA4W|1.8 petrol 4B10 4WD
+grades: M, G, Sport Gear
+@Attrage
+#A10
+2013-|A13A|1.2 petrol 3A92
+grades: GL, GLS, GLX, SE
+@Mirage
+#CJ / CK
+1995-2003|CJ1A / CK2A|1.3-1.5 petrol 4G13 / 4G15
+#A03A / A05A
+2012-|A03A|1.0 petrol 3A90
+2012-|A05A|1.2 petrol 3A92
+grades: ES, LS, SE, GLS, M, G
+@Mirage G4
+#A13A
+2013-|A13A|1.2 petrol 3A92
+grades: ES, LS, SE, GLS
+@Space Star
+#DG / A05A
+1998-2005|DG1A / DG3A|1.3-1.8 petrol 4G13 / 4G93
+2012-|A05A|1.0-1.2 petrol 3A90 / 3A92
+grades: Juro, Verve, Challenge
+@3000GT
+#Z15 / Z16
+1990-2000|Z15A / Z16A|3.0 petrol 6G72 V6 / twin-turbo
+grades: SL, VR-4
+@GTO
+#Z15 / Z16
+1990-2000|Z15A / Z16A|3.0 petrol 6G72 V6 / twin-turbo
+grades: SR, Twin Turbo MR
+@Canter
+#FE / FB (6th / 7th gen)
+1993-2010|FE53 / FE63|4.2-4.9 diesel 4D33 / 4M51
+1993-2010|FB50 / FE70|3.9-4.9 diesel 4D34 / 4M50
+#FE / FG (8th gen)
+2010-|FEA / FEB / FEC|3.0 turbo diesel 4P10
+2010-|FG / FE 4WD|3.0 turbo diesel 4P10 4WD
+grades: 2 ton, 3 ton, 4 ton, Wide Cab, Dump, Crew Cab
+@Carisma
+#DA
+1995-2004|DA1A / DA2A|1.6-1.8 petrol 4G92 / 4G93
+1995-2004|DA D|1.9 diesel F8QT
+grades: GL, GLX, GDI
+@Challenger
+#K90 / KG
+1996-2002|K94W / K96W|2.5 diesel 4D56 / 3.0 petrol 6G72
+2008-2015|KG4W / KH6W|2.5 diesel 4D56 / 3.5 petrol 6B31
+grades: LS, XLS, Exceed
+@Chariot
+#N30 / N40 / N80 / N90
+1991-2003|N33W / N43W|2.0-2.4 petrol 4G63 / 4G64
+1997-2003|N84W / N94W|2.4 petrol 4G64 (Chariot Grandis)
+1997-2003|N86W / N96W|3.0 petrol 6G72 V6
+grades: Grandis, Super Exceed, Royal
+@Colt
+#CJ / CK
+1995-2003|CJ1A / CK2A|1.3-1.6 petrol 4G13 / 4G92
+#Z20 / Z30
+2002-2012|Z21A / Z23A|1.3 petrol 4A90
+2002-2012|Z25A / Z27A|1.5 petrol 4A91 / 4G15 turbo (Ralliart)
+2002-2012|Z30 D|1.5 diesel OM639
+grades: Plus, Ralliart, Version R, Cabrio
+@Delica
+#P00 / L300
+1986-1999|P25W / P35W|2.4-2.5 petrol 4G64 / diesel 4D56
+1986-1999|P45V / P15V|2.0-2.5 petrol 4G63 / diesel 4D56
+#PA / PB / PD (Space Gear)
+1994-2007|PD6W / PE8W|2.8-3.0 diesel 4M40 / petrol 6G72
+1994-2007|PA4W / PB4W|2.4 petrol 4G64
+#SK / SKF (Delica Van, Mazda Bongo based)
+1999-2011|SK82 / SKF2|1.8 petrol F8 / 2.0 diesel R2
+#BV / BVZ (Delica Van, Nissan NV200 based)
+2011-|BM20 / BVM20|1.6 petrol HR16DE
+grades: Star Wagon, Space Gear, Chamonix, Van, Truck
+@Delica D:2
+#MB / MB15S
+2011-2015|MB15S|1.2 petrol K12B
+#MB36S / MB37S
+2015-|MB36S / MB37S|1.2 mild hybrid K12C
+grades: S, X, Custom, Hybrid
+@Delica D:5
+#CV
+2007-|CV5W|2.4 petrol 4B12
+2007-|CV4W|2.0 petrol 4B11
+2012-|CV1W|2.2 diesel 4N14
+grades: G, D, Urban Gear, P, Chamonix
+@Diamante
+#F10 / F20 / F30
+1990-1995|F15A / F17A|2.5-3.0 petrol 6G73 / 6G72 V6
+1995-2005|F31A / F36A|2.5-3.5 petrol 6A13 / 6G74 V6
+grades: 25V, 30R, LS, VRX
+@Dion
+#CR
+2000-2006|CR6W|2.0 petrol 4G63
+2000-2006|CR9W|1.8 petrol 4G93
+grades: Exceed, Active Gear
+@Eclipse Cross
+#GK
+2017-|GK1W|1.5 turbo petrol 4B40
+2017-|GK9W|2.2 diesel 4N14
+2020-|GL3W|2.4 plug-in hybrid 4B12 (PHEV)
+grades: LS, ES, SE, Exceed, PHEV
+@eK Space
+#B11A
+2014-2020|B11A|0.66 petrol 3B20
+#B34A / B35A
+2020-|B34A / B35A|0.66 petrol BR06
+grades: G, M, T, Custom
+@eK Wagon
+#H81W / H82W
+2001-2013|H81W / H82W|0.66 petrol 3G83
+#B11W
+2013-2019|B11W|0.66 petrol 3B20
+#B33W / B36W
+2019-|B33W / B36W|0.66 petrol BR06
+grades: M, G, Custom, Sport
+@eK X
+#B34W / B35W
+2019-|B34W / B35W|0.66 petrol BR06
+2023-|B5AW (EV)|Electric, 20 kWh battery
+grades: G, T, M, Space
+@FTO
+#DE2A / DE3A
+1994-2000|DE2A|1.8 petrol 6A11 V6
+1994-2000|DE3A|2.0 petrol 6A12 V6
+grades: GS, GR, GPX
+@Galant
+#E30 / E50 / E80
+1987-1996|E33A / E39A|1.8-2.0 petrol 4G37 / 4G63
+1992-1996|E54A / E84A|2.0-2.5 petrol 6A12 / 6A13 V6
+#EA / EC (8th gen)
+1996-2003|EA1A / EA3A|1.8-2.0 petrol 4G93 / 4G63
+1996-2003|EA5A / EC5A|2.5 petrol 6A13 V6 (VR-4)
+#DJ / DM (9th gen)
+2003-2012|DJ1A / DM|2.4-3.8 petrol 4G69 / 6G75
+grades: GL, GLS, VR-4, Fortis
+@Grandis
+#NA4W
+2003-2011|NA4W|2.4 petrol 4G69
+2005-2011|NA D|2.0 diesel BSY (VW)
+grades: Sport, Elegance, Equippe
+@i-MiEV
+#HA3W / HA4W
+2009-2021|HA3W / HA4W|Electric, 10.5-16 kWh battery
+grades: G, M, X
+@L200
+#K60 / K70 (3rd gen)
+1996-2006|K64T / K74T|2.5 diesel 4D56
+1996-2006|K77T|2.8 diesel 4M40
+1996-2006|K74 petrol|2.4 petrol 4G64
+#KA / KB (4th gen)
+2005-2015|KB4T|2.5 diesel 4D56
+2005-2015|KB8T|3.2 diesel 4M41
+2005-2015|KA4T petrol|2.4 petrol 4G64
+#KJ / KK / KL (5th gen)
+2015-2024|KL1T|2.4 diesel 4N15
+2015-2024|KL1T 2.5|2.5 diesel 4D56
+2015-2024|KK petrol|2.4 petrol 4G64
+#LC (6th gen)
+2024-|LC|2.4 diesel 4N16
+grades: Single Cab, Club Cab, Double Cab, GL, GLS, Barbarian, Warrior
+@L200 Sportero
+#KA / KB
+2005-2015|KB4T|2.5 diesel 4D56
+2005-2015|KB8T|3.2 diesel 4M41
+grades: GLS, GLX, Sportero
+@Triton
+#KA / KB
+2005-2015|KB4T|2.5 diesel 4D56
+2005-2015|KB8T|3.2 diesel 4M41
+2005-2015|KA4T|2.4 petrol 4G64
+#KJ / KK / KL
+2015-2024|KL1T|2.4 diesel 4N15
+2015-2024|KL2T|2.5 diesel 4D56
+2015-2024|KK petrol|2.4 petrol 4G64
+#LC
+2024-|LC|2.4 diesel 4N16
+grades: GL, GLS, GLX, Athlete, Athlete Plus
+@Strada
+#K60 / K70
+1996-2006|K64T / K74T|2.5 diesel 4D56
+1996-2006|K77T|2.8 diesel 4M40
+#KA / KB
+2005-2015|KB4T|2.5 diesel 4D56
+grades: GL, GLS, Sportivo
+@L300
+#P00 / P10
+1986-2018|P03V / P15V|2.0 petrol 4G63
+1986-2018|P25V / P35V|2.5 diesel 4D56
+#L300 (2019-)
+2019-|L300 new|2.2 diesel 4N14
+grades: Van, Pickup, Chassis Cab, FB
+@Lancer
+#CB / CD
+1991-1995|CB1A / CB3A|1.3-1.5 petrol 4G13 / 4G15
+1991-1995|CB4A / CD5A|1.6-1.8 petrol 4G92 / 4G93
+#CK / CM
+1995-2003|CK2A / CK4A|1.5-1.6 petrol 4G15 / 4G92
+1995-2003|CK6A / CM5A|1.8 petrol 4G93
+#CS / CT (Lancer Cedia)
+2000-2007|CS2A|1.5 petrol 4G15
+2000-2007|CS3A / CS5A|1.6-1.8 petrol 4G18 / 4G93
+#CY / CZ
+2007-2017|CY1A|1.5 petrol 4A91
+2007-2017|CY3A|1.8 petrol 4B10
+2007-2017|CY4A|2.0 petrol 4B11
+2007-2017|CY D|1.8-2.0 diesel 4N13 / BWC
+grades: GL, GLX, GLS, EX, Ralliart, Evolution, Sportback
+@Lancer Cedia
+#CS
+2000-2007|CS2A|1.5 petrol 4G15
+2000-2007|CS5A|1.8 petrol 4G93
+2000-2007|CS5W|1.8 petrol 4G93 (wagon)
+2000-2007|CS5AW|1.8 turbo petrol 4G93T
+grades: MX, MS, MR, Touring
+@Lancer Evolution
+#CP9A / CT9A
+1998-2007|CP9A / CT9A|2.0 turbo petrol 4G63T
+#CZ4A
+2007-2016|CZ4A|2.0 turbo petrol 4B11T
+grades: GSR, RS, MR, FQ
+@Legnum
+#EA / EC
+1996-2002|EA1W / EA3W|1.8-2.0 petrol 4G93 / 4G63
+1996-2002|EC5W|2.5 twin-turbo petrol 6A13 (VR-4)
+grades: VR-4, Viento, Super VR-4
+@Libero
+#CB / CD
+1992-2003|CB2V / CD2V|1.5 petrol 4G15
+1992-2003|CD8V|2.0 diesel 4D68
+grades: GT, GL, Van
+@Minicab
+#U61 / U62
+1999-2014|U61T / U62V|0.66 petrol 3G83
+#DS16 / DS17
+2014-|DS16T / DS17V|0.66 petrol R06A
+2011-|U67V (MiEV)|Electric, 16 kWh battery
+grades: Truck, Van, MiEV, CD, CS
+@Proudia
+#S32 / S33
+2000-2001|S32A / S33A|3.5-4.5 petrol 6G74 / 8A80 V8
+2012-2016|BY51|2.5-3.7 petrol VQ25HR / VQ37VHR
+grades: Standard
+@Rosa
+#BE6 / BE7
+1997-2008|BE64 / BE66|4.2-4.9 diesel 4D34 / 4M51
+#BE6 / BE7 (2008-)
+2008-|BE640 / BE740|3.9-3.0 diesel 4M50 / 4P10
+grades: 25 Seater, 29 Seater, Deluxe
+@Sigma
+#F16 / F27
+1990-1996|F16A / F27A|3.0 petrol 6G72 V6
+grades: GL, GLS
+@Space Wagon
+#N30 / N50 / N80
+1991-1998|N33W / N53W|2.0-2.4 petrol 4G63 / 4G64
+1998-2004|N84W / N94W|2.4 petrol 4G64
+grades: GLX, GLS
+@Toppo
+#H41 / H42 / H82
+1998-2004|H42A / H47A|0.66 petrol 3G83
+2008-2013|H82A|0.66 petrol 3G83
+grades: BJ, M, T
+@Town Box
+#U61W / U62W
+1999-2014|U61W / U62W|0.66 petrol 3G83
+#DS17W
+2014-|DS17W|0.66 petrol R06A
+grades: LX, RX, G
+@Xpander
+#NC1W
+2017-|NC1W|1.5 petrol 4A91
+2021-|NC1W Cross|1.5 petrol 4A91 (Cross)
+grades: GLX, GLS, Sport, Ultimate, Cross

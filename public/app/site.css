@@ -149,3 +149,6 @@
 #sa .sa-line{margin:14px 0;overflow:hidden}#sa .sa-line .trk{position:relative;height:70px;margin:10px 18px 6px}#sa .sa-line .ln{position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,rgba(246,201,69,.2),#F6C945)}#sa .sa-line .pt{position:absolute;top:0;transform:translateX(-50%);text-align:center;white-space:nowrap}#sa .sa-line .pt b{display:block;font:600 11px Saira,sans-serif;color:#F4EEDD}#sa .sa-line .pt i{display:block;width:13px;height:13px;margin:5px auto;border-radius:50%;background:#15130F;border:2px solid #F6C945}#sa .sa-line .pt.last i{background:#F6C945;box-shadow:0 0 0 5px rgba(246,201,69,.18)}#sa .sa-line .pt.due i{border-style:dashed;background:#15130F}#sa .sa-line .pt.od i{border-color:#ff8a65}#sa .sa-line .pt small{font-size:10.5px;color:#A99F88}#sa .sa-line .pt.due b,#sa .sa-line .pt.due small{color:#F6C945}
 @media(max-width:420px){#sa .sa-line .pt small{font-size:9.5px}#sa .sa-line .pt b{font-size:10px}}
 #sa .sa-visit>button .g b{display:block}
+
+#sa .sa-f small.sa-hint{display:block;margin-top:6px;font:400 12.5px/1.45 Inter,sans-serif;color:#6B6358;text-transform:none;letter-spacing:0}
+#sa .sa-row>.sa-btn{flex-shrink:0;white-space:nowrap}

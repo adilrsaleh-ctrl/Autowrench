@@ -1,0 +1,292 @@
+!Subaru
+@Forester
+#SF
+1997-2002|SF5|2.0 petrol EJ20 / EJ205 turbo
+1997-2002|SF9|2.5 petrol EJ25
+#SG
+2002-2007|SG5|2.0 petrol EJ20 / EJ205 turbo
+2002-2007|SG9|2.5 petrol EJ25 / EJ255 turbo (XT)
+#SH
+2007-2012|SH5|2.0 petrol EJ20 / FB20
+2007-2012|SHJ|2.0 petrol FB20
+2007-2012|SH9|2.5 petrol EJ25 / EJ255 turbo
+2008-2012|SHE / SH D|2.0 diesel EE20 boxer
+#SJ
+2012-2018|SJ5|2.0 petrol FB20
+2012-2018|SJG|2.0 turbo petrol FA20 DIT (XT)
+2012-2018|SJ9|2.5 petrol FB25
+2012-2018|SJ D|2.0 diesel EE20
+#SK
+2018-|SK9|2.5 petrol FB25
+2018-|SKE|2.0 e-Boxer hybrid FB20
+2020-|SK5|1.8 turbo petrol CB18
+#SL
+2024-|SL|2.5 petrol FB25 / e-Boxer hybrid
+grades: X, XS, XT, S-Edition, Premium, Sport, e-Boxer
+@Forester XT
+#SG / SH / SJ
+2003-2007|SG9 XT|2.5 turbo petrol EJ255
+2008-2012|SH9 XT|2.5 turbo petrol EJ255
+2013-2018|SJG XT|2.0 turbo petrol FA20 DIT
+grades: XT, XT Premium, STI
+@Ascent
+#WM
+2018-|WM|2.4 turbo petrol FA24
+grades: Base, Premium, Limited, Touring
+@Baja
+#BT
+2002-2006|BT|2.5 petrol EJ25 / EJ255 turbo
+grades: Sport, Turbo
+@BRZ
+#ZC6
+2012-2021|ZC6|2.0 petrol FA20
+#ZD8
+2021-|ZD8|2.4 petrol FA24
+grades: R, S, STI Sport, tS
+@Chiffon
+#LA600F / LA650F (Daihatsu Tanto based)
+2016-|LA600F / LA650F|0.66 petrol KF / KF turbo
+grades: G, R, Custom, Try
+@Crosstrek
+#GT
+2017-2023|GT|2.0 petrol FB20
+2017-2023|GT 2.5|2.5 petrol FB25
+2019-2023|GTE|2.0 plug-in hybrid FB20
+#GU
+2022-|GU|2.0 e-Boxer hybrid FB20
+2022-|GU 2.5|2.5 petrol FB25
+grades: Base, Premium, Sport, Limited, Wilderness
+@XV
+#GP
+2012-2017|GP7|2.0 petrol FB20
+2013-2017|GPE|2.0 hybrid FB20
+#GT
+2017-2023|GT7 / GT3|1.6-2.0 petrol FB16 / FB20
+2018-2023|GTE|2.0 e-Boxer hybrid FB20
+grades: 1.6i, 2.0i, 2.0i-L, 2.0i-S, Advance, Hybrid
+@Dex
+#M401F / M411F (Daihatsu Coo based)
+2008-2012|M401F|1.3 petrol K3-VE
+2008-2012|M411F|1.5 petrol 3SZ-VE
+grades: 1.3i, 1.3i-L
+@Exiga
+#YA
+2008-2018|YA5|2.0 petrol EJ20 / FB20
+2008-2018|YA4|2.0 turbo petrol EJ20 turbo
+2008-2018|YAM|2.5 petrol FB25 (Crossover 7)
+grades: 2.0i, 2.0i-S, 2.0GT, Crossover 7
+@Impreza
+#GC / GF
+1992-2000|GC2 / GF2|1.5-1.8 petrol EJ15 / EJ18
+1992-2000|GC6 / GF6|2.0 petrol EJ20
+1992-2000|GC8 / GF8|2.0 turbo petrol EJ20 (WRX)
+#GD / GG
+2000-2007|GD2 / GG2|1.5 petrol EJ15
+2000-2007|GD3 / GG3|1.6 petrol EJ16
+2000-2007|GD9 / GG9|2.0 petrol EJ20
+2000-2007|GDA / GDB|2.0 turbo petrol EJ205 / EJ207 (WRX / STI)
+#GE / GH
+2007-2011|GH2 / GE2|1.5 petrol EL15
+2007-2011|GH3 / GE3|2.0 petrol EJ20
+2007-2011|GH8 / GE8|2.0 turbo petrol EJ20 turbo
+2007-2011|GRB / GVB|2.0 turbo petrol EJ207 (STI)
+#GJ / GP
+2011-2016|GP2 / GJ2|1.6 petrol FB16
+2011-2016|GP7 / GJ7|2.0 petrol FB20
+#GK / GT
+2016-2023|GK2 / GT2|1.6 petrol FB16
+2016-2023|GK7 / GT7|2.0 petrol FB20
+2016-2023|GTE|2.0 e-Boxer hybrid FB20
+#GU
+2023-|GU|2.0 petrol FB20 / e-Boxer
+grades: 1.5i, 2.0i, 2.0i-S, Sport, G4, WRX, STI
+@Impreza G4
+#GJ
+2011-2016|GJ2|1.6 petrol FB16
+2011-2016|GJ7|2.0 petrol FB20
+#GK
+2016-2023|GK2|1.6 petrol FB16
+2016-2023|GK7|2.0 petrol FB20
+grades: 1.6i, 2.0i, 2.0i-S
+@Impreza Sport
+#GP
+2011-2016|GP2|1.6 petrol FB16
+2011-2016|GP7|2.0 petrol FB20
+#GT
+2016-2023|GT2|1.6 petrol FB16
+2016-2023|GT7|2.0 petrol FB20
+2020-2023|GTE|2.0 e-Boxer hybrid FB20
+grades: 1.6i, 2.0i, 2.0i-S, STI Sport
+@Impreza WRX STI
+#GC8
+1994-2000|GC8|2.0 turbo petrol EJ20 / EJ207
+#GDB
+2000-2007|GDB|2.0 turbo petrol EJ207
+#GRB / GVB
+2007-2014|GRB / GVB|2.0 turbo petrol EJ207
+2010-2014|GRF / GVF|2.5 turbo petrol EJ257
+grades: STI, STI Spec C, STI A-Line
+@WRX
+#GD / GG
+2000-2007|GDA / GGA|2.0 turbo petrol EJ205
+#GE / GH / GR / GV
+2007-2014|GRB / GVB|2.0-2.5 turbo petrol EJ207 / EJ255
+#VA
+2014-2021|VAG|2.0 turbo petrol FA20 DIT
+2014-2021|VAB|2.0 turbo petrol EJ207 (STI)
+#VB
+2021-|VBH|2.4 turbo petrol FA24
+grades: WRX, WRX S4, STI, tS
+@Justy
+#KA / KAD
+1984-1994|KA|1.0-1.2 petrol EF10 / EF12
+#M900F (Daihatsu Thor based)
+2016-|M900F|1.0 petrol 1KR-FE / 1KR-VET turbo
+grades: G, Custom R, Smart Assist
+@Legacy
+#BC / BF
+1989-1993|BC / BF|1.8-2.2 petrol EJ18 / EJ20 / EJ22
+#BD / BG
+1993-1998|BD / BG|1.8-2.5 petrol EJ18 / EJ20 / EJ25
+1993-1998|BD5 / BG5 GT|2.0 turbo petrol EJ20G
+#BE / BH
+1998-2003|BE5 / BH5|2.0 petrol EJ20 / EJ208 twin-turbo
+1998-2003|BE9 / BH9|2.5 petrol EJ25
+1998-2003|BEE / BHE|3.0 petrol EZ30 flat-6
+#BL / BP
+2003-2009|BL5 / BP5|2.0 petrol EJ20 / EJ20X turbo
+2003-2009|BL9 / BP9|2.5 petrol EJ25 / EJ255 turbo
+2003-2009|BLE / BPE|3.0 petrol EZ30 flat-6
+#BM / BR
+2009-2014|BM9 / BR9|2.5 petrol EJ25 / FB25
+2009-2014|BMG / BRG|2.0 turbo petrol FA20 DIT
+2009-2014|BMM / BRM|2.5 petrol FB25
+2009-2014|BM D|2.0 diesel EE20
+#BN / BS
+2014-2020|BN9 / BS9|2.5 petrol FB25
+2014-2020|BN 3.6|3.6 petrol EZ36 flat-6
+#BW
+2020-|BW|2.5 petrol FB25 / 2.4 turbo FA24
+grades: B4, Touring Wagon, GT, GT-B, RSK, 2.0R, 2.5i
+@Legacy B4
+#BE
+1998-2003|BE5|2.0 petrol EJ20 / EJ208 twin-turbo
+1998-2003|BE9|2.5 petrol EJ25
+#BL
+2003-2009|BL5|2.0 petrol EJ20 / EJ20X turbo
+2003-2009|BLE|3.0 petrol EZ30
+#BM
+2009-2014|BM9|2.5 petrol EJ25 / FB25
+2009-2014|BMG|2.0 turbo petrol FA20 DIT
+#BN
+2014-2020|BN9|2.5 petrol FB25
+grades: RSK, 2.0R, 2.0GT, 2.5i, Limited
+@Legacy Touring Wagon
+#BH
+1998-2003|BH5|2.0 petrol EJ20 / EJ208 twin-turbo
+1998-2003|BH9|2.5 petrol EJ25
+#BP
+2003-2009|BP5|2.0 petrol EJ20 / EJ20X turbo
+2003-2009|BP9|2.5 petrol EJ25 / EJ255 turbo
+2003-2009|BPE|3.0 petrol EZ30
+#BR
+2009-2014|BR9|2.5 petrol EJ25 / EJ255 turbo
+2009-2014|BRG|2.0 turbo petrol FA20 DIT
+2009-2014|BRM|2.5 petrol FB25
+grades: GT, GT-B, 2.0i, 2.5i, Outback
+@Levorg
+#VM
+2014-2020|VM4|1.6 turbo petrol FB16 DIT
+2014-2020|VMG|2.0 turbo petrol FA20 DIT
+#VN
+2020-|VN5|1.8 turbo petrol CB18
+2021-|VNH|2.4 turbo petrol FA24
+grades: GT, GT-S, STI Sport, 1.6GT, 2.0GT
+@Leone
+#AA / AL
+1984-1994|AA / AL|1.6-1.8 petrol EA81 / EA82
+grades: DL, GL, RX
+@Libero
+#KJ / KK (Domingo / Sumo)
+1984-1998|KJ / KK|1.0-1.2 petrol EF10 / EF12
+grades: Van, Wagon
+@Sumo
+#KJ / KK
+1984-1998|KJ / KK|1.0-1.2 petrol EF10 / EF12
+grades: Van, Wagon
+@Lucra
+#L455F / L465F (Daihatsu Tanto Exe based)
+2010-2015|L455F / L465F|0.66 petrol KF / KF turbo
+grades: L, G, RS
+@Outback
+#BG / BH
+1995-2003|BG9 / BH9|2.5 petrol EJ25
+1998-2003|BHE|3.0 petrol EZ30 flat-6
+#BP
+2003-2009|BP9|2.5 petrol EJ25 / EJ255 turbo
+2003-2009|BPE|3.0 petrol EZ30
+#BR
+2009-2014|BR9|2.5 petrol EJ25 / FB25
+2009-2014|BRF|3.6 petrol EZ36
+2009-2014|BR D|2.0 diesel EE20
+#BS
+2014-2020|BS9|2.5 petrol FB25
+2014-2020|BSF|3.6 petrol EZ36
+2014-2020|BS D|2.0 diesel EE20
+#BT
+2020-|BT5|1.8 turbo petrol CB18
+2020-|BT9|2.5 petrol FB25
+2020-|BT 2.4|2.4 turbo petrol FA24
+grades: 2.5i, 3.6R, Premium, Limited, Touring, XT
+@Pleo
+#RA / RV
+1998-2010|RA1 / RA2|0.66 petrol EN07
+#L275F (Daihatsu Mira based)
+2010-2018|L275F / LA300F|0.66 petrol KF
+grades: F, L, RS, Nesta
+@Pleo Plus
+#LA300F
+2012-2017|LA300F|0.66 petrol KF
+2017-|LA350F|0.66 petrol KF
+grades: F, L, G
+@R1
+#RJ
+2004-2010|RJ1 / RJ2|0.66 petrol EN07
+grades: R, S
+@R2
+#RC
+2003-2010|RC1 / RC2|0.66 petrol EN07
+grades: R, S, Refi
+@Sambar
+#TT / TV / TW
+1990-2012|TT1 / TV1 / TW1|0.66 petrol EN07
+#S321 / S500 (Daihatsu Hijet based)
+2012-|S321Q / S500J|0.66 petrol KF
+grades: Truck, Van, Dias, TC, VB
+@Solterra
+#EA
+2022-|EA|Electric, two motors (AWD)
+grades: ET-SS, ET-HS, Premium, Limited, Touring
+@Stella
+#RN
+2006-2011|RN1 / RN2|0.66 petrol EN07 / supercharged
+#LA100F / LA150F (Daihatsu Move based)
+2011-|LA100F / LA150F|0.66 petrol KF / KF turbo
+grades: L, R, Custom, Custom RS
+@SVX
+#CX
+1991-1997|CXW / CXD|3.3 petrol EG33 flat-6
+grades: L, LS, LSi
+@Trezia
+#NCP120 (Toyota Ractis based)
+2010-2016|NCP120X|1.5 petrol 1NZ-FE
+2010-2016|NSP120X|1.3 petrol 1NR-FE
+grades: 1.3i, 1.5i, 1.5i-L
+@Tribeca
+#WX
+2005-2014|WX|3.0-3.6 petrol EZ30 / EZ36 flat-6
+grades: Base, Limited, Touring
+@Vivio
+#KK / KW
+1992-1998|KK3 / KW3|0.66 petrol EN07
+grades: M, GX, RX-R, Bistro

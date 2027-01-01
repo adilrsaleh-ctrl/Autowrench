@@ -1,0 +1,378 @@
+!Peugeot
+@106
+#S1 / S2
+1991-2003|106 1.0 / 1.1 / 1.4 / 1.6|1.0-1.6 petrol TU9 / TU1 / TU3 / TU5
+1991-2003|106 1.5 D|1.5 diesel TUD5
+grades: XN, XR, XT, Rallye, GTI
+@107
+#PN
+2005-2014|PN 1.0|1.0 petrol 1KR-FE
+2005-2014|PN 1.4 HDi|1.4 diesel DV4
+grades: Urban, Active, Allure
+@108
+#P
+2014-2021|P 1.0 / 1.2|1.0-1.2 petrol 1KR-FE / EB2
+grades: Access, Active, Allure, TOP!
+@206
+#T1
+1998-2012|T1 1.1 / 1.4 / 1.6|1.1-1.6 petrol TU1 / TU3 / TU5
+1998-2012|T1 2.0 GTI / RC|2.0 petrol EW10
+1998-2012|T1 1.4 / 1.6 HDi|1.4-1.6 diesel DV4 / DV6
+1998-2012|T1 1.9 D / 2.0 HDi|1.9-2.0 diesel DW8 / DW10
+grades: XR, XS, XT, GTI, CC, SW, Sedan
+@207
+#W
+2006-2014|W 1.4 / 1.6 VTi|1.4-1.6 petrol ET3 / EP6
+2006-2014|W 1.6 THP|1.6 turbo petrol EP6DT
+2006-2014|W 1.4 / 1.6 HDi|1.4-1.6 diesel DV4 / DV6
+grades: Urban, Active, Sport, GT, GTI, CC, SW
+@208
+#A9
+2012-2019|A9 1.0 / 1.2 PureTech|1.0-1.2 petrol EB0 / EB2
+2012-2019|A9 1.4 / 1.6 VTi / THP|1.4-1.6 petrol EP3 / EP6
+2012-2019|A9 1.4 / 1.6 HDi / BlueHDi|1.4-1.6 diesel DV4 / DV6
+#P21
+2019-|P21 1.2 PureTech|1.2 petrol EB2 / turbo EB2DT
+2019-|P21 1.5 BlueHDi|1.5 diesel DV5
+2019-|P21 e-208|Electric, 50 kWh battery
+grades: Access, Active, Allure, GT Line, GT, GTi
+@301
+#M3
+2012-|M3 1.2 PureTech / 1.6 VTi|1.2-1.6 petrol EB2 / EC5 / TU5
+2012-|M3 1.6 HDi / BlueHDi|1.6 diesel DV6
+grades: Access, Active, Allure
+@307
+#T5 / T6
+2001-2008|T5 1.4 / 1.6 / 2.0|1.4-2.0 petrol TU3 / TU5 / EW10
+2001-2008|T5 1.6 / 2.0 HDi|1.6-2.0 diesel DV6 / DW10
+grades: XR, XS, XT, SW, CC
+@308
+#T7
+2007-2013|T7 1.4 / 1.6 VTi|1.4-1.6 petrol EP3 / EP6
+2007-2013|T7 1.6 THP|1.6 turbo petrol EP6DT
+2007-2013|T7 1.6 / 2.0 HDi|1.6-2.0 diesel DV6 / DW10
+#T9
+2013-2021|T9 1.2 PureTech|1.2 turbo petrol EB2DT
+2013-2021|T9 1.6 THP|1.6 turbo petrol EP6FDT
+2013-2021|T9 1.5 / 1.6 / 2.0 BlueHDi|1.5-2.0 diesel DV5 / DV6 / DW10
+#P5
+2021-|P5 1.2 PureTech|1.2 turbo petrol EB2ADTS
+2021-|P5 1.5 BlueHDi|1.5 diesel DV5
+2021-|P5 Hybrid|1.6 plug-in hybrid EP6FADTXD
+grades: Access, Active, Allure, GT Line, GT, GTi, SW
+@404
+#404
+1960-1988|404 1.6|1.6 petrol XC / XC7
+1960-1988|404 1.9 D|1.9 diesel Indenor XD88
+grades: Saloon, Station Wagon, Pickup
+@405
+#15B
+1987-1997|405 1.6 / 1.8 / 1.9 / 2.0|1.6-2.0 petrol XU5 / XU7 / XU9 / XU10
+1987-1997|405 1.9 D / TD|1.9 diesel XUD9
+grades: GL, GR, SR, Mi16, Break
+@406
+#8
+1995-2004|406 1.8 / 2.0|1.8-2.0 petrol XU7 / EW7 / EW10
+1995-2004|406 3.0 V6|3.0 petrol ES9
+1995-2004|406 1.9 TD / 2.0 / 2.2 HDi|1.9-2.2 diesel XUD9 / DW10 / DW12
+grades: SL, SR, ST, Coupe, Break
+@407
+#6
+2004-2011|407 1.8 / 2.0 / 2.2|1.8-2.2 petrol EW7 / EW10 / EW12
+2004-2011|407 3.0 V6|3.0 petrol ES9
+2004-2011|407 1.6 / 2.0 / 2.2 / 2.7 HDi|1.6-2.7 diesel DV6 / DW10 / DW12 / DT17
+grades: Sport, Executive, SW, Coupe
+@504
+#504
+1968-2006|504 1.8 / 2.0|1.8-2.0 petrol XM / XN
+1968-2006|504 2.3 D|2.3 diesel XD2
+grades: Saloon, Station Wagon, Pickup, GL
+@505
+#551
+1979-1999|505 2.0 / 2.2|2.0-2.2 petrol XN / ZEJ
+1979-1999|505 2.3 / 2.5 D|2.3-2.5 diesel XD2 / XD3
+grades: GL, GR, SR, Family
+@508
+#W2
+2010-2018|W2 1.6 THP / VTi|1.6 petrol EP6
+2010-2018|W2 1.6 / 2.0 / 2.2 HDi|1.6-2.2 diesel DV6 / DW10 / DW12
+2011-2018|W2 HYbrid4|2.0 diesel hybrid DW10 (AWD)
+#R8
+2018-|R8 1.6 PureTech|1.6 turbo petrol EP6FDT
+2018-|R8 1.5 / 2.0 BlueHDi|1.5-2.0 diesel DV5 / DW10
+2019-|R8 Hybrid|1.6 plug-in hybrid EP6FADTXD
+grades: Active, Allure, GT Line, GT, SW, PSE
+@607
+#9
+2000-2010|607 2.2 / 3.0 V6|2.2-3.0 petrol EW12 / ES9
+2000-2010|607 2.0 / 2.2 / 2.7 HDi|2.0-2.7 diesel DW10 / DW12 / DT17
+grades: Executive, Feline
+@807
+#E
+2002-2014|807 2.0 / 2.2|2.0-2.2 petrol EW10 / EW12
+2002-2014|807 2.0 / 2.2 HDi|2.0-2.2 diesel DW10 / DW12
+grades: SR, ST, Executive
+@2008
+#A94
+2013-2019|A94 1.2 PureTech|1.2 petrol EB2 / turbo EB2DT
+2013-2019|A94 1.6 VTi|1.6 petrol EC5 / EP6
+2013-2019|A94 1.6 HDi / BlueHDi|1.6 diesel DV6
+#P24
+2019-|P24 1.2 PureTech|1.2 turbo petrol EB2ADTS
+2019-|P24 1.5 BlueHDi|1.5 diesel DV5
+2019-|P24 e-2008|Electric, 50-54 kWh battery
+grades: Active, Allure, GT Line, GT
+@3008
+#T84 (1st gen)
+2009-2016|T84 1.6 VTi / THP|1.6 petrol EP6 / EP6DT
+2009-2016|T84 1.6 / 2.0 HDi|1.6-2.0 diesel DV6 / DW10
+2011-2016|T84 HYbrid4|2.0 diesel hybrid DW10 (AWD)
+#P84 (2nd gen)
+2016-2023|P84 1.2 / 1.6 PureTech|1.2-1.6 turbo petrol EB2DT / EP6FDT
+2016-2023|P84 1.5 / 2.0 BlueHDi|1.5-2.0 diesel DV5 / DW10
+2019-2023|P84 Hybrid / Hybrid4|1.6 plug-in hybrid EP6FADTXD
+#P64 (3rd gen)
+2024-|P64 Hybrid / e-3008|1.2 mild hybrid EB2 / Electric
+grades: Active, Allure, GT Line, GT
+@4007
+#GP
+2007-2012|GP 2.4|2.4 petrol 4B12 4WD
+2007-2012|GP 2.2 HDi|2.2 diesel DW12 4WD
+grades: SV, SE
+@4008
+#GF / P54
+2012-2017|GF 1.6 / 2.0|1.6-2.0 petrol 4A92 / 4B11
+2012-2017|GF 1.6 / 1.8 HDi|1.6-1.8 diesel DV6 / 4N13
+2016-|P54 1.6 THP|1.6 turbo petrol EP6 (China)
+grades: Active, Allure, Feline
+@5008
+#T87 (1st gen)
+2009-2016|T87 1.6 VTi / THP|1.6 petrol EP6 / EP6DT
+2009-2016|T87 1.6 / 2.0 HDi|1.6-2.0 diesel DV6 / DW10
+#P87 (2nd gen)
+2017-2023|P87 1.2 / 1.6 PureTech|1.2-1.6 turbo petrol EB2DT / EP6FDT
+2017-2023|P87 1.5 / 2.0 BlueHDi|1.5-2.0 diesel DV5 / DW10
+#P97 (3rd gen)
+2024-|P97 Hybrid / e-5008|1.2 mild hybrid EB2 / Electric
+grades: Active, Allure, GT Line, GT
+@Boxer
+#230 / 244
+1994-2006|230 / 244 2.0 / 2.2 HDi / 2.8 HDi|2.0-2.8 diesel DW10 / DW12 / 8140.43
+#250 / 290
+2006-|250 2.2 HDi / BlueHDi|2.2 diesel 4HU / 4HH / DW12
+2006-|250 3.0 HDi|3.0 diesel F1C
+2014-|290 2.0 BlueHDi|2.0 diesel DW10
+grades: Panel Van, Minibus, Chassis Cab, L2H2, L3H2, L4H3
+@Expert
+#222 / G9 / K0
+1995-2006|222 1.9 D / 2.0 HDi|1.9-2.0 diesel DW8 / DW10
+2007-2016|G9 1.6 / 2.0 HDi|1.6-2.0 diesel DV6 / DW10
+2016-|K0 1.5 / 1.6 / 2.0 BlueHDi|1.5-2.0 diesel DV5 / DV6 / DW10
+grades: Panel Van, Tepee, Combi, Long
+@Landtrek
+#Landtrek
+2020-|Landtrek 2.4|2.4 petrol 4G69
+2020-|Landtrek 1.9 turbo diesel|1.9 diesel DK4 / Peugeot 2.0 4WD
+grades: Single Cab, Double Cab, Access, Allure, 4x4
+@Partner
+#M5 / M59
+1996-2008|M5 1.4 / 1.6|1.4-1.6 petrol TU3 / TU5
+1996-2008|M5 1.9 D / 2.0 HDi|1.9-2.0 diesel DW8 / DW10
+#B9
+2008-2018|B9 1.6 VTi|1.6 petrol EP6
+2008-2018|B9 1.6 HDi / BlueHDi|1.6 diesel DV6
+#K9
+2018-|K9 1.2 PureTech|1.2 turbo petrol EB2DT
+2018-|K9 1.5 BlueHDi|1.5 diesel DV5
+grades: Panel Van, Tepee, Combi, Crew Van
+@Rifter
+#K9
+2018-|K9 1.2 PureTech|1.2 turbo petrol EB2DT
+2018-|K9 1.5 BlueHDi|1.5 diesel DV5
+2021-|e-Rifter|Electric, 50 kWh battery
+grades: Active, Allure, GT Line, Long
+@Traveller
+#K0
+2016-|K0 1.5 / 1.6 / 2.0 BlueHDi|1.5-2.0 diesel DV5 / DV6 / DW10
+2020-|e-Traveller|Electric, 50-75 kWh battery
+grades: Active, Allure, Business, VIP, Long
+!Renault
+@Alaskan
+#D23 (Nissan Navara based)
+2017-|D23 2.3 dCi|2.3 diesel M9T / YS23 4WD
+2017-|D23 2.5|2.5 petrol QR25DE
+grades: Life, Zen, Intens, Single Cab, Double Cab
+@Captur
+#J87
+2013-2019|J87 0.9 / 1.2 TCe|0.9-1.2 turbo petrol H4B / H5F
+2013-2019|J87 1.5 dCi|1.5 diesel K9K
+2013-2019|J87 2.0 (LATAM)|1.6-2.0 petrol H4M / F4R
+#HF
+2019-|HF 1.0 / 1.3 TCe|1.0-1.3 turbo petrol H4D / H5H
+2019-|HF 1.5 Blue dCi|1.5 diesel K9K
+2020-|HF E-Tech|1.6 hybrid / plug-in hybrid H4M
+grades: Life, Zen, Intens, RS Line
+@Clio
+#Clio II
+1998-2012|Clio II 1.2 / 1.4 / 1.6|1.2-1.6 petrol D7F / K4J / K4M
+1998-2012|Clio II 1.5 dCi|1.5 diesel K9K
+#Clio III
+2005-2014|Clio III 1.2 / 1.4 / 1.6|1.2-1.6 petrol D4F / K4J / K4M
+2005-2014|Clio III 1.5 dCi|1.5 diesel K9K
+#Clio IV
+2012-2019|Clio IV 0.9 / 1.2 TCe|0.9-1.2 turbo petrol H4B / H5F
+2012-2019|Clio IV 1.2|1.2 petrol D4F
+2012-2019|Clio IV 1.5 dCi|1.5 diesel K9K
+#Clio V
+2019-|Clio V 1.0 SCe / TCe / 1.3 TCe|1.0-1.3 petrol H4D / H5H
+2019-|Clio V 1.5 Blue dCi|1.5 diesel K9K
+2020-|Clio V E-Tech|1.6 hybrid H4M
+grades: Authentique, Expression, Dynamique, RS, RS Line
+@Duster
+#HS (1st gen)
+2010-2017|HS 1.6|1.6 petrol K4M
+2010-2017|HS 2.0|2.0 petrol F4R 4WD
+2010-2017|HS 1.5 dCi|1.5 diesel K9K
+#HM (2nd gen)
+2017-2024|HM 1.0 / 1.3 TCe|1.0-1.3 turbo petrol H4D / H5H
+2017-2024|HM 1.6 SCe|1.6 petrol H4M
+2017-2024|HM 1.5 dCi|1.5 diesel K9K
+#RJI (3rd gen)
+2024-|RJI 1.0 / 1.2 TCe / Hybrid|1.0-1.6 petrol / hybrid H5D / H4M
+grades: Expression, Dynamique, Prestige, Techroad, 4x2, 4x4
+@Fluence
+#L38
+2009-2017|L38 1.6 / 2.0|1.6-2.0 petrol K4M / M4R
+2009-2017|L38 1.5 dCi|1.5 diesel K9K
+2011-2017|L38 Z.E.|Electric, 22 kWh battery
+grades: Expression, Dynamique, Privilege
+@Kadjar
+#HA / HL
+2015-2022|HA 1.2 / 1.3 TCe|1.2-1.3 turbo petrol H5F / H5H
+2015-2022|HA 1.5 / 1.6 / 1.7 dCi|1.5-1.7 diesel K9K / R9M
+grades: Life, Zen, Intens, S Edition
+@Kangoo
+#KC (1st gen)
+1997-2008|KC 1.2 / 1.4 / 1.6|1.2-1.6 petrol D7F / K7J / K4M
+1997-2008|KC 1.5 dCi / 1.9 D|1.5-1.9 diesel K9K / F8Q
+#KW (2nd gen)
+2008-2021|KW 1.2 TCe / 1.6|1.2-1.6 petrol H5F / K4M
+2008-2021|KW 1.5 dCi|1.5 diesel K9K
+2011-2021|Kangoo Z.E.|Electric, 22-33 kWh battery
+#KFK (3rd gen)
+2021-|KFK 1.3 TCe / 1.5 Blue dCi|1.3 turbo petrol H5H / 1.5 diesel K9K
+grades: Express, Maxi, Passenger, Crew Van
+@Kiger
+#Kiger
+2021-|Kiger 1.0 Energy|1.0 petrol B4D
+2021-|Kiger 1.0 Turbo|1.0 turbo petrol HR10DET
+grades: RXE, RXL, RXT, RXZ
+@Koleos
+#HY (1st gen)
+2008-2016|HY 2.5|2.5 petrol QR25DE
+2008-2016|HY 2.0 dCi|2.0 diesel M9R
+#HZG (2nd gen)
+2016-|HZG 2.0 / 2.5|2.0-2.5 petrol MR20DD / QR25DE
+2016-|HZG 1.7 / 2.0 dCi|1.7-2.0 diesel R9N / M9R
+grades: Expression, Dynamique, Privilege, Initiale Paris, 4x4
+@Kwid
+#Kwid
+2015-|Kwid 0.8 / 1.0|0.8-1.0 petrol BR08 / BR10
+2022-|Kwid E-Tech|Electric, 26.8 kWh battery
+grades: RXE, RXL, RXT, Climber
+@Laguna
+#Laguna I / II / III
+1993-2001|Laguna I 1.8 / 2.0 / 3.0 V6|1.8-3.0 petrol F3P / F3R / Z7X / L7X
+2001-2007|Laguna II 1.6 / 1.8 / 2.0|1.6-2.0 petrol K4M / F4P / F4R
+2001-2007|Laguna II 1.9 / 2.2 dCi|1.9-2.2 diesel F9Q / G9T
+2007-2015|Laguna III 2.0 / 3.5 V6|2.0-3.5 petrol M4R / V4Y
+2007-2015|Laguna III 1.5 / 2.0 dCi|1.5-2.0 diesel K9K / M9R
+grades: Expression, Dynamique, Privilege, Sport Tourer, Coupe
+@Logan
+#L90 (1st gen)
+2004-2012|L90 1.4 / 1.6|1.4-1.6 petrol K7J / K7M / K4M
+2004-2012|L90 1.5 dCi|1.5 diesel K9K
+#L52 (2nd gen)
+2012-2021|L52 0.9 TCe / 1.0 SCe|0.9-1.0 petrol H4B / B4D
+2012-2021|L52 1.6|1.6 petrol K7M / H4M
+2012-2021|L52 1.5 dCi|1.5 diesel K9K
+grades: Authentique, Expression, Dynamique, MCV
+@Master
+#Master II (1998-2010)
+1998-2010|Master II 2.2 / 2.5 dCi|2.2-2.5 diesel G9T / G9U
+1998-2010|Master II 2.8 / 3.0 dCi|2.8-3.0 diesel S9W / ZD3
+#Master III (2010-2024)
+2010-2024|Master III 2.3 dCi|2.3 diesel M9T
+2018-2024|Master Z.E.|Electric, 33-52 kWh battery
+grades: Panel Van, Chassis Cab, Bus, L2H2, L3H2, L4H3
+@Megane
+#Megane I / II
+1995-2002|Megane I 1.4 / 1.6 / 2.0|1.4-2.0 petrol E7J / K7M / F3R
+1995-2002|Megane I 1.9 D / dTi|1.9 diesel F8Q / F9Q
+2002-2009|Megane II 1.4 / 1.6 / 2.0|1.4-2.0 petrol K4J / K4M / F4R
+2002-2009|Megane II 1.5 / 1.9 dCi|1.5-1.9 diesel K9K / F9Q
+#Megane III
+2008-2016|Megane III 1.2 TCe / 1.4 TCe|1.2-1.4 turbo petrol H5F / H4J
+2008-2016|Megane III 1.6 / 2.0|1.6-2.0 petrol K4M / H4M / M4R / F4R
+2008-2016|Megane III 1.5 / 1.9 dCi|1.5-1.9 diesel K9K / F9Q
+#Megane IV
+2016-2023|Megane IV 1.2 / 1.3 TCe|1.2-1.3 turbo petrol H5F / H5H
+2016-2023|Megane IV 1.6 SCe|1.6 petrol H4M
+2016-2023|Megane IV 1.5 / 1.6 dCi|1.5-1.6 diesel K9K / R9M
+2018-2023|Megane IV RS|1.8 turbo petrol M5P
+grades: Authentique, Expression, Dynamique, GT Line, RS, Coupe, Estate
+@Oroch
+#Oroch
+2015-|Oroch 1.6 / 2.0|1.6-2.0 petrol K4M / F4R
+2022-|Oroch 1.3 TCe|1.3 turbo petrol H5H
+grades: Expression, Dynamique, Outsider, Iconic
+@Sandero
+#B90 (1st gen)
+2007-2013|B90 1.4 / 1.6|1.4-1.6 petrol K7J / K7M / K4M
+2007-2013|B90 1.5 dCi|1.5 diesel K9K
+#B52 (2nd gen)
+2012-2020|B52 0.9 TCe / 1.0 SCe|0.9-1.0 petrol H4B / B4D
+2012-2020|B52 1.6|1.6 petrol K7M / H4M
+2012-2020|B52 1.5 dCi|1.5 diesel K9K
+#BJI (3rd gen)
+2020-|BJI 1.0 SCe / TCe|1.0 petrol H4D
+grades: Authentique, Expression, Dynamique, Stepway, RS
+@Scenic
+#JA / JM / JZ
+1996-2003|JA 1.4 / 1.6 / 2.0|1.4-2.0 petrol K4J / K4M / F4R
+1996-2003|JA 1.9 dTi / dCi|1.9 diesel F9Q
+2003-2009|JM 1.4 / 1.6 / 2.0|1.4-2.0 petrol K4J / K4M / F4R
+2003-2009|JM 1.5 / 1.9 dCi|1.5-1.9 diesel K9K / F9Q
+2009-2016|JZ 1.2 / 1.4 TCe / 1.6 / 2.0|1.2-2.0 petrol H5F / H4J / K4M / M4R
+2009-2016|JZ 1.5 / 1.6 / 1.9 dCi|1.5-1.9 diesel K9K / R9M / F9Q
+#RFA (Scenic IV)
+2016-2022|RFA 1.2 / 1.3 TCe|1.2-1.3 turbo petrol H5F / H5H
+2016-2022|RFA 1.5 / 1.6 / 1.7 dCi|1.5-1.7 diesel K9K / R9M / R9N
+2024-|Scenic E-Tech Electric|Electric, 60-87 kWh battery
+grades: Expression, Dynamique, Privilege, Grand Scenic, RX4
+@Symbol
+#LB / LU
+1999-2012|Symbol 1.4 / 1.6|1.4-1.6 petrol K7J / K4J / K4M
+1999-2012|Symbol 1.5 dCi|1.5 diesel K9K
+2012-2021|Symbol II 0.9 TCe / 1.2|0.9-1.2 petrol H4B / D4F
+grades: Authentique, Expression, Privilege
+@Trafic
+#Trafic II (2001-2014)
+2001-2014|Trafic II 1.9 / 2.0 / 2.5 dCi|1.9-2.5 diesel F9Q / M9R / G9U
+2001-2014|Trafic II 2.0|2.0 petrol F4R
+#Trafic III (2014-)
+2014-|Trafic III 1.6 dCi|1.6 diesel R9M
+2019-|Trafic III 2.0 dCi|2.0 diesel M9R
+grades: Panel Van, Passenger, Crew Van, SWB, LWB
+@Triber
+#Triber
+2019-|Triber 1.0 Energy|1.0 petrol B4D
+grades: RXE, RXL, RXT, RXZ
+@Twingo
+#C06 / CN0 / AH
+1993-2007|C06 1.2|1.2 petrol C3G / D7F
+2007-2014|CN0 1.2 / 1.6 RS|1.2-1.6 petrol D7F / D4F / K4M
+2007-2014|CN0 1.5 dCi|1.5 diesel K9K
+2014-|AH 0.9 TCe / 1.0 SCe|0.9-1.0 petrol H4Bt / H4D
+2020-|Twingo E-Tech Electric|Electric, 22 kWh battery
+grades: Expression, Dynamique, GT, RS, Electric

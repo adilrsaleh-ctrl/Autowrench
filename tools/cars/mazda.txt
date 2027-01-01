@@ -1,0 +1,331 @@
+!Mazda
+@Demio
+#DW
+1996-2002|DW3W|1.3 petrol B3-ME
+1996-2002|DW5W|1.5 petrol B5-ME
+#DY
+2002-2007|DY3W|1.3 petrol ZJ-VE
+2002-2007|DY5W|1.5 petrol ZY-VE
+2002-2007|DY3R / DY5R|1.3-1.5 petrol ZJ-VE / ZY-VE 4WD
+#DE
+2007-2014|DE3FS|1.3 petrol ZJ-VE
+2007-2014|DE3AS|1.3 petrol ZJ-VEM
+2007-2014|DE5FS|1.5 petrol ZY-VE
+2011-2014|DEJFS|1.3 petrol ZJ-VEM (SkyActiv)
+#DJ
+2014-2019|DJ3FS|1.3 petrol P3-VPS (SkyActiv-G)
+2014-2019|DJ3AS|1.3 petrol P3-VPS 4WD
+2014-2019|DJ5FS|1.5 diesel S5-DPTS (SkyActiv-D)
+2014-2019|DJ5AS|1.5 diesel S5-DPTS 4WD
+2018-2019|DJLFS|1.5 petrol P5-VPS
+grades: 13C, 13S, 15S, 15C, XD, Touring, Sport
+@Mazda2
+#DE
+2007-2014|DE|1.3-1.5 petrol ZJ-VE / ZY-VE
+#DJ
+2014-|DJLFS / DJ3FS|1.3-1.5 petrol P3-VPS / P5-VPS
+2014-|DJ5FS|1.5 diesel S5-DPTS
+grades: 15C, 15S, XD, Sport, GT
+@Mazda2 Hybrid
+#XP210 (Yaris based)
+2022-|MXPH10|1.5 hybrid M15A-FXE
+grades: Pure, Agile, Select
+@Verisa
+#DC
+2004-2015|DC5W|1.5 petrol ZY-VE
+2004-2015|DC5R|1.5 petrol ZY-VE 4WD
+grades: C, L
+@CX-5
+#KE
+2012-2017|KEEFW|2.0 petrol PE-VPS
+2012-2017|KEEAW|2.0 petrol PE-VPS 4WD
+2012-2017|KE5FW / KE5AW|2.5 petrol PY-VPS
+2012-2017|KE2FW|2.2 diesel SH-VPTS
+2012-2017|KE2AW|2.2 diesel SH-VPTS 4WD
+#KF
+2017-|KFEP|2.0 petrol PE-VPS
+2017-|KF5P|2.5 petrol PY-VPS
+2017-|KF2P|2.2 diesel SH-VPTS
+2018-|KF5P Turbo|2.5 turbo petrol PY-VPTS
+grades: 20S, 25S, XD, L Package, Proactive, Exclusive
+@CX-3
+#DK
+2015-|DK5FW|1.5 diesel S5-DPTS
+2015-|DK5AW|1.5 diesel S5-DPTS 4WD
+2017-|DKEFW / DKEAW|2.0 petrol PE-VPS
+2018-|DK8FW|1.8 diesel S8-DPTS
+2020-|DKLFY|1.5 petrol P5-VPS
+grades: 15S, 20S, XD, Touring, Proactive
+@CX-30
+#DM
+2019-|DMEP|2.0 petrol PE-VPS
+2019-|DM8P|1.8 diesel S8-DPTS
+2019-|DMFP|2.0 Skyactiv-X petrol HF-VPH
+2019-|DM5P|2.5 petrol PY-VPS
+grades: 20S, XD, X, Touring, GT
+@CX-7
+#ER
+2006-2012|ER3P|2.3 turbo petrol L3-VDT
+2009-2012|ER19|2.5 petrol L5-VE
+2009-2012|ER2|2.2 diesel R2AA
+grades: Sport, Classic, Luxury
+@CX-8
+#KG
+2017-|KG2P|2.2 diesel SH-VPTS
+2017-|KG5P|2.5 petrol PY-VPS
+2018-|KG5P Turbo|2.5 turbo petrol PY-VPTS
+grades: XD, 25S, 25T, L Package, Exclusive
+@CX-9
+#TB
+2006-2015|TB|3.5-3.7 petrol CY / CA V6
+#TC
+2016-2023|TC|2.5 turbo petrol PY-VPTS
+grades: Sport, Touring, Grand Touring, Signature
+@CX-50
+#CX-50
+2022-|VA|2.5 petrol PY-VPS
+2022-|VA Turbo|2.5 turbo petrol PY-VPTS
+2024-|VA Hybrid|2.5 hybrid A25A (Toyota)
+grades: S, Preferred, Premium, Turbo
+@CX-60
+#KH
+2022-|KH3P|3.3 diesel T3-VPTS (e-Skyactiv D)
+2022-|KH5S3P|2.5 plug-in hybrid PY-VPH
+2022-|KH3R3P|3.3 turbo petrol T3-VPTH (e-Skyactiv G)
+grades: XD, XD-Hybrid, PHEV, Premium
+@CX-90
+#KK
+2023-|KK|3.3 turbo mild hybrid T3-VPTH
+2023-|KK PHEV|2.5 plug-in hybrid PY-VPH
+grades: Select, Preferred, Premium
+@323
+#BG
+1989-1994|BG|1.3-1.8 petrol B3 / B6 / BP
+#BA
+1994-1998|BA|1.5-1.8 petrol Z5 / BP / K8 V6
+#BJ
+1998-2003|BJ|1.3-2.0 petrol ZL / ZM / FS
+1998-2003|BJ D|2.0 diesel RF
+grades: LX, GLX, Astina, Protege
+@626
+#GD / GV
+1987-1992|GD|1.8-2.2 petrol F8 / FE / F2
+#GE
+1992-1997|GE|1.8-2.5 petrol FP / FS / KL V6
+#GF / GW
+1997-2002|GF|1.8-2.0 petrol FP / FS
+1997-2002|GF D|2.0 diesel RF
+grades: LX, GLX, ES
+@Capella
+#GD / GV
+1987-1994|GD|1.8-2.0 petrol F8 / FE
+#GE
+1994-1997|GE|1.8-2.0 petrol FP / FS
+#GF / GW
+1997-2002|GF / GW|1.8-2.0 petrol FP / FS
+grades: Wagon, Sedan, Cargo
+@Atenza
+#GG / GY
+2002-2008|GG3P / GY3W|2.3 petrol L3-VE
+2002-2008|GGEP / GYEW|2.0 petrol LF-DE
+#GH
+2008-2012|GHEFP / GHEFW|2.0 petrol LF-VE
+2008-2012|GH5FP / GH5FW|2.5 petrol L5-VE
+#GJ / GL
+2012-2019|GJ2FP / GJ2FW|2.2 diesel SH-VPTS
+2012-2019|GJEFP / GJEFW|2.0 petrol PE-VPS
+2012-2019|GJ5FP / GJ5FW|2.5 petrol PY-VPS
+grades: 20S, 25S, XD, L Package
+@Mazda6
+#GG / GY
+2002-2008|GG|1.8-2.3 petrol L8 / LF / L3
+2002-2008|GG D|2.0 diesel RF
+#GH
+2008-2012|GH|1.8-2.5 petrol L8 / LF / L5
+2008-2012|GH D|2.2 diesel R2AA
+#GJ / GL
+2012-|GJ|2.0-2.5 petrol PE-VPS / PY-VPS
+2012-|GJ D|2.2 diesel SH-VPTS
+2018-|GL Turbo|2.5 turbo petrol PY-VPTS
+grades: Sedan, Wagon, Sport, Touring, GT
+@Axela
+#BK
+2003-2009|BKEP|1.5 petrol ZY-VE
+2003-2009|BK5P|2.0 petrol LF-DE
+2003-2009|BK3P|2.3 petrol L3-VE
+2006-2009|BK3P MPS|2.3 turbo petrol L3-VDT
+#BL
+2009-2013|BLEFP / BLEFW|1.5 petrol ZY-VE
+2009-2013|BL5FP / BL5FW|2.0 petrol LF-VD
+2009-2013|BLFFP|2.0 petrol PE-VPS (SkyActiv)
+2009-2013|BL3FW|2.3 turbo petrol L3-VDT (MPS)
+#BM / BY
+2013-2019|BM5FP / BM5FS|1.5 petrol P5-VPS
+2013-2019|BMEFS|2.0 petrol PE-VPS
+2013-2019|BM2FS|2.2 diesel SH-VPTS
+2013-2019|BYEFP|2.0 hybrid PE-VPH
+grades: 15S, 15C, 20S, XD, Sport, Hybrid
+@Mazda3
+#BK
+2003-2009|BK|1.6-2.3 petrol Z6 / LF / L3
+2003-2009|BK D|1.6 diesel Y6
+#BL
+2009-2013|BL|1.6-2.5 petrol Z6 / LF / L5
+2009-2013|BL D|2.2 diesel R2AA
+#BM / BN
+2013-2019|BM|1.5-2.5 petrol P5 / PE / PY
+2013-2019|BM D|2.2 diesel SH-VPTS
+#BP
+2019-|BP|1.5-2.5 petrol P5 / PE / PY
+2019-|BP X|2.0 Skyactiv-X petrol HF-VPH
+2019-|BP D|1.8 diesel S8-DPTS
+grades: Sedan, Hatchback, MPS, Touring, GT
+@Az-Wagon
+#MD / MJ
+1994-2003|MD21S / MD22S|0.66 petrol F6A / K6A
+#MJ21S / MJ23S
+2003-2012|MJ21S / MJ23S|0.66 petrol K6A
+grades: FX, XG, Custom Style
+@Flair
+#MJ34S / MS31S
+2012-|MJ34S / MS31S|0.66 petrol R06A
+2020-|MS92S / MJ95S|0.66 mild hybrid R06D
+grades: XG, HS, Crossover, Wagon
+@Carol
+#HB25S / HB36S
+2009-|HB25S / HB36S|0.66 petrol K6A / R06A
+grades: GF, GX, GS
+@Spiano
+#HF21S
+2002-2008|HF21S|0.66 petrol K6A
+grades: X, G, Turbo
+@Laputa
+#HP11S / HP22S
+1999-2006|HP11S / HP22S|0.66 petrol K6A / turbo
+grades: X, XT, Turbo
+@Biante
+#CC
+2008-2018|CCEFW|2.0 petrol LF-VD
+2008-2018|CC3FW|2.3 petrol L3-VE 4WD
+2008-2018|CCFFW|2.0 petrol PE-VPS (SkyActiv)
+grades: 20S, 20C, 23S, Grandeur
+@Bongo
+#SK / SKF
+1999-2020|SK82V / SKP2V|1.8 petrol F8
+1999-2020|SKF2V / SK22M|2.0-2.2 diesel R2 / RF
+#S403 / S413 (Toyota based)
+2020-|S403Z / S413Z|1.5 petrol 2NR-VE
+grades: Van, Truck, Brawny, Friendee
+@Proceed Marvie
+#UV
+1994-2000|UVL6R|2.5 diesel WL
+1994-2000|UV66R|2.6 petrol G6
+grades: Standard
+@BT-50
+#UN
+2006-2011|UN|2.5-3.0 diesel WL-C / WE-C
+#UP / UR
+2011-2020|UP|2.2-3.2 diesel P4AT / P5AT (Ford)
+#TF (Isuzu D-Max based)
+2020-|TF|3.0 diesel 4JJ3-TCX
+2022-|TF 1.9|1.9 diesel RZ4E-TC
+grades: Single Cab, Freestyle Cab, Double Cab, XT, XTR, GT, SP
+@Titan
+#WH / WG
+1989-2000|WGLAT|3.5 diesel SL
+1989-2000|WGSAT|4.0 diesel TM
+#LJ / LK
+2000-2004|LKR81|4.8 diesel 4HL1 (Isuzu)
+#NJ / NK (Elf based)
+2004-|NKR85|3.0 diesel 4JJ1 (Isuzu)
+grades: 2 ton, 3 ton, Dump, Double Cab
+@Eunos
+#Eunos Roadster (NA)
+1989-1998|NA6CE / NA8C|1.6-1.8 petrol B6-ZE / BP-ZE
+#Eunos 500 / 800
+1992-1998|CA8P / TA5P|1.8-2.5 petrol K8-ZE / KF-ZE V6
+grades: Roadster, 500, 800, Presso, Cosmo
+@Familia
+#BG
+1989-1994|BG|1.3-1.8 petrol B3 / B5 / BP
+#BH
+1994-1998|BHALP|1.5 petrol Z5-DE
+1994-1998|BHA8P|1.8 petrol BP-ZE
+#BJ
+1998-2003|BJ3P|1.5 petrol ZL-DE
+1998-2003|BJ5P|1.8 petrol FP-DE
+1998-2003|BJFP|2.0 petrol FS-ZE
+#Familia Van (Y12 / NV150, Nissan AD based)
+2004-|VY12 / VZNY12|1.5-1.6 petrol HR15DE / HR16DE
+grades: S-Wagon, Neo, Van, GT
+@Millenia
+#TA
+1994-2002|TA5P|2.5 petrol KL-ZE V6
+1994-2002|TAFP|2.3 supercharged petrol KJ-ZEM V6
+grades: S, L, Premium
+@MPV
+#LV
+1988-1999|LV|2.6-3.0 petrol G6 / JE V6
+#LW
+1999-2006|LW|2.0-3.0 petrol FS / GY / AJ V6
+#LY
+2006-2016|LY3P|2.3 petrol L3-VE / L3-VDT turbo
+grades: 23S, 23T, 23C, Sport
+@Mazda5
+#CR
+2005-2010|CR|1.8-2.3 petrol L8 / LF / L3
+2005-2010|CR D|2.0 diesel RF
+#CW
+2010-2015|CW|1.8-2.5 petrol L8 / LF / L5
+grades: Sport, Touring, Grand Touring
+@Premacy
+#CP
+1999-2005|CP8W|1.8 petrol FP-DE
+1999-2005|CPEW|2.0 petrol FS-DE
+1999-2005|CP D|2.0 diesel RF
+#CR
+2005-2010|CREW|2.0 petrol LF-VD
+2005-2010|CR3W|2.3 petrol L3-VE
+#CW
+2010-2018|CWEFW|2.0 petrol LF-VD / PE-VPS
+2010-2018|CWFFW|2.0 petrol PE-VPS (SkyActiv)
+grades: 20S, 20E, 20CS, 23S
+@MX-5
+#NA
+1989-1998|NA|1.6-1.8 petrol B6-ZE / BP-ZE
+#NB
+1998-2005|NB|1.6-1.8 petrol B6-ZE / BP-ZE
+#NC
+2005-2015|NC|1.8-2.0 petrol L8 / LF
+#ND
+2015-|ND5RC|1.5 petrol P5-VP
+2015-|NDERC|2.0 petrol PE-VPR
+grades: Roadster, RF, Club, GT
+@MX-30
+#DR
+2020-|DREJ3P|2.0 mild hybrid PE-VPH
+2020-|DRH3P|Electric, 35.5 kWh battery
+2023-|DR R-EV|Rotary plug-in hybrid 8C
+grades: Basic Set, Highest Set, EV, R-EV
+@RX-7
+#FC
+1985-1991|FC3S|1.3 turbo rotary 13B-T
+#FD
+1991-2002|FD3S|1.3 twin-turbo rotary 13B-REW
+grades: Type R, Type RS, Spirit R
+@RX-8
+#SE
+2003-2012|SE3P|1.3 rotary 13B-MSP (Renesis)
+grades: Type E, Type S, Type RS, Spirit R
+@Scrum
+#DG / DH (Suzuki Every / Carry based)
+1999-2015|DG64V / DG63T|0.66 petrol K6A
+#DG16 / DG17
+2013-|DG16T / DG17V|0.66 petrol R06A
+grades: Van, Truck, Wagon, PA, PC, Buster
+@Tribute
+#EP
+2000-2011|EPEW|2.0 petrol FS / YF
+2000-2011|EP3W|2.3 petrol L3
+2000-2011|EPFW|3.0 petrol AJ V6
+grades: LX, ES, Sport, Hybrid

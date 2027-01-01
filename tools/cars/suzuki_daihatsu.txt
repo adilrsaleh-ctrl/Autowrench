@@ -1,0 +1,535 @@
+!Suzuki
+@Aerio
+#RA21 / RB21
+2001-2007|RA21S / RB21S|1.5 petrol M15A
+2001-2007|RC51S / RD51S|1.8-2.0 petrol M18A / J20A
+grades: S, SX, GS
+@Alto
+#HA23 / HA24
+1998-2009|HA23S / HA24S|0.66 petrol K6A
+#HA25 / HA36
+2009-2021|HA25S|0.66 petrol K6A
+2014-2021|HA36S|0.66 petrol R06A
+#HA37 / HA97
+2021-|HA37S / HA97S|0.66 petrol R06A / mild hybrid R06D
+#Alto 800 / K10 (India)
+2000-|Alto 800 / K10|0.8-1.0 petrol F8D / K10B
+grades: F, L, S, X, Works, Turbo RS, K10, LXi, VXi
+@Alto Lapin
+#HE21 / HE22 / HE33
+2002-2008|HE21S|0.66 petrol K6A
+2008-2015|HE22S|0.66 petrol K6A
+2015-|HE33S|0.66 petrol R06A
+grades: G, X, L, Chocolat
+@Alto Works
+#HA21 / HA36
+1994-2000|HA21S / HB21S|0.66 turbo petrol K6A / F6A
+2015-2021|HA36S|0.66 turbo petrol R06A
+grades: RS-R, Works
+@APV
+#GC415
+2004-|GC415|1.5-1.6 petrol G15A / G16A
+grades: Arena, Luxury, Pickup, Van
+@Baleno
+#SY / EG
+1995-2002|SY413 / SY416|1.3-1.6 petrol G13BB / G16B
+1995-2002|SY418|1.8 petrol J18A
+#EW / WB
+2015-|EW / WB|1.2-1.5 petrol K12C / K15B
+2016-2019|EW Turbo|1.0 turbo petrol K10C (Boosterjet)
+grades: GL, GLX, Sigma, Delta, Zeta, Alpha
+@Brezza
+#YBA / YCA
+2016-2022|YBA|1.3 diesel D13A / 1.5 petrol K15B
+#WB
+2022-|WB|1.5 petrol K15C / mild hybrid
+grades: LXi, VXi, ZXi, ZXi+
+@Vitara Brezza
+#YBA
+2016-2022|YBA|1.3 diesel D13A
+2020-2022|YBA petrol|1.5 petrol K15B
+grades: LDi, VDi, ZDi, ZXi
+@Cappuccino
+#EA11R / EA21R
+1991-1998|EA11R|0.66 turbo petrol F6A
+1995-1998|EA21R|0.66 turbo petrol K6A
+grades: Standard
+@Carry
+#DA / DB 52 / 62 / 63
+1999-2013|DA52T / DA63T|0.66 petrol F6A / K6A
+#DA16T
+2013-|DA16T|0.66 petrol R06A
+#Carry (Asia / Super Carry)
+2019-|GA / GD|1.2-1.5 petrol K12M / K15B
+grades: KC, KX, Truck, Dump, Super Carry
+@Super Carry
+#SK / SKD
+1999-2018|SK410 / SK416|1.0-1.6 petrol F10A / G16A
+2016-|Super Carry new|0.8 diesel / 1.2 petrol
+grades: Pickup, Van, Cab
+@Celerio
+#AB / FE
+2014-2021|AB|1.0 petrol K10B
+#FE (2nd gen)
+2021-|FE|1.0 petrol K10C
+grades: LXi, VXi, ZXi, GL, GLX
+@Cervo
+#HG21S
+2006-2009|HG21S|0.66 petrol K6A / turbo
+grades: G, T, TX, SR
+@Ciaz
+#VL / VC
+2014-|VL|1.4-1.5 petrol K14B / K15B
+2014-|VL D|1.3 diesel D13A
+grades: GL, GLX, Sigma, Delta, Zeta, Alpha
+@Dzire
+#AZF / ZC
+2008-2017|AZF|1.2 petrol K12M / 1.3 diesel D13A
+#ZC (3rd / 4th gen)
+2017-|ZC|1.2 petrol K12M / K12N / Z12E
+grades: LXi, VXi, ZXi, Tour
+@Eeco
+#WB
+2010-|WB|1.2 petrol G12B
+grades: 5 Seater, 7 Seater, Cargo
+@Ertiga
+#ZE / NC
+2012-2018|ZE|1.4 petrol K14B / 1.3 diesel D13A
+#NC (2nd gen)
+2018-|NC|1.5 petrol K15B / mild hybrid K15C
+grades: GA, GL, GLX, VXi, ZXi, Sport
+@XL7
+#NC (XL7 / XL6)
+2020-|NC XL7|1.5 petrol K15B / mild hybrid
+grades: GL, GLX, Alpha, Beta, Zeta
+@Escudo
+#TA / TD (1st gen)
+1988-1998|TA01W / TD01W|1.6 petrol G16A
+1994-1998|TD11W|2.0 petrol J20A / 2.0 diesel RF
+#TA / TD / TL (2nd gen)
+1997-2005|TA02W / TD02W|1.6 petrol G16A
+1997-2005|TD52W / TL52W|2.0 petrol J20A
+1997-2005|TD62W|2.5 petrol H25A V6
+#TA / TD 74 / 94 (3rd gen)
+2005-2017|TA74W|2.0 petrol J20A
+2005-2017|TDA4W|2.4 petrol J24B
+2005-2017|TD54W|2.0 petrol J20A
+2005-2017|TD94W|2.7 petrol H27A V6
+#YD / YE (4th gen)
+2015-|YD21S / YE21S|1.4 turbo petrol K14C
+grades: Nomade, Helly Hansen, XG, XL, 1.6, 2.0, 2.4
+@Grand Escudo
+#TX92W
+2000-2005|TX92W|2.7 petrol H27A V6
+grades: Standard
+@Grand Vitara
+#FT / GT (1st gen)
+1998-2005|FT / GT|1.6-2.5 petrol G16B / J20A / H25A
+1998-2005|FT D|2.0 diesel RHZ / RF
+#JT (2nd gen)
+2005-2017|JT 2.0|2.0 petrol J20A
+2005-2017|JT 2.4|2.4 petrol J24B
+2005-2017|JT 3.2|3.2 petrol N32A V6
+2005-2017|JT D|1.9 diesel F9Q
+#Grand Vitara (2022-, India)
+2022-|YFG|1.5 petrol K15C / 1.5 hybrid M15D-FXE
+grades: JLX, JX, Sport, XL-7, Sigma, Delta, Zeta, Alpha
+@Vitara
+#ET / TA (1st gen)
+1988-1998|ET / TA|1.6 petrol G16A / G16B
+#LY (2015-)
+2015-|LY 1.6|1.6 petrol M16A
+2015-|LY 1.4|1.4 turbo petrol K14C (S)
+2015-|LY D|1.6 diesel D16AA
+2020-|LY Hybrid|1.4 mild hybrid K14D
+grades: GL, GLX, SZ4, SZ-T, S, AllGrip
+@Every
+#DA52 / DA62 / DA64
+1999-2005|DA52V / DA62V|0.66 petrol F6A / K6A
+2005-2015|DA64V|0.66 petrol K6A
+#DA17V
+2015-|DA17V|0.66 petrol R06A
+grades: PA, PC, JOIN, Buster
+@Every Wagon
+#DA64W / DA17W
+2005-2015|DA64W|0.66 turbo petrol K6A
+2015-|DA17W|0.66 turbo petrol R06A
+grades: JP, PZ Turbo
+@Fronx
+#YTB
+2023-|YTB|1.2 petrol K12N / 1.0 turbo K10C / mild hybrid
+grades: Sigma, Delta, Zeta, Alpha, GL, GLX
+@Hustler
+#MR31S / MR41S
+2014-2019|MR31S|0.66 petrol R06A
+2014-2019|MR41S|0.66 mild hybrid R06A
+#MR52S / MR92S
+2019-|MR52S / MR92S|0.66 mild hybrid R06A / R06D
+grades: A, G, X, Turbo
+@Ignis
+#HR51 / FH
+2000-2008|HR51S / HT51S|1.3-1.5 petrol M13A / M15A
+#FF21S / MF
+2016-|FF21S|1.2 petrol K12C / mild hybrid
+grades: GA, GL, GLX, Hybrid MX, Zeta, Alpha
+@Jimny
+#JA11 / JA12 / JA22
+1990-1998|JA11 / JA12|0.66 petrol F6A
+1995-1998|JA22W|0.66 turbo petrol K6A
+#JB23 / JB33 / JB43
+1998-2018|JB23W|0.66 turbo petrol K6A
+1998-2018|JB43|1.3 petrol M13A / G13BB
+#JB64 / JB74
+2018-|JB64W|0.66 turbo petrol R06A
+2018-|JB74|1.5 petrol K15B
+grades: XG, XL, XC, Sierra, Wide
+@Jimny Sierra
+#JB43W
+1998-2018|JB43W|1.3 petrol M13A
+#JB74W
+2018-|JB74W|1.5 petrol K15B
+grades: JL, JC
+@Jimny Wide
+#JB33W
+1998-2002|JB33W|1.3 petrol G13BB
+grades: JM, JZ
+@Samurai
+#SJ413
+1984-2004|SJ413|1.3 petrol G13A / G13BB
+grades: JL, JX
+@Kei
+#HN11 / HN21 / HN22
+1998-2009|HN11S / HN21S|0.66 petrol F6A / K6A turbo
+1998-2009|HN22S|0.66 petrol K6A
+grades: B-Turbo, Works, N-1
+@Kizashi
+#RE91S / RF91S
+2009-2015|RE91S / RF91S|2.4 petrol J24B
+grades: Base, S, SE, Sport
+@Landy
+#C25 / C26 / C27 (Nissan Serena based)
+2007-2016|SC25 / SNC25|2.0 petrol MR20DE
+2016-2022|SGC27|2.0 S-Hybrid MR20DD
+2022-|MC28|2.0 petrol MR20DD / 1.4 e-Power
+grades: X, G, Hybrid
+@Liana
+#RH413 / RH416
+2001-2007|RH413|1.3 petrol M13A
+2001-2007|RH416|1.6 petrol M16A
+2001-2007|RH D|1.4 diesel DV4
+grades: GL, GLX
+@Maruti 800
+#SS80
+1983-2014|SS80|0.8 petrol F8B / F8D
+grades: Std, AC, Duo
+@MR Wagon
+#MF21 / MF22 / MF33
+2001-2006|MF21S|0.66 petrol K6A
+2006-2011|MF22S|0.66 petrol K6A
+2011-2016|MF33S|0.66 petrol R06A
+grades: E, G, Wit, Turbo
+@Palette
+#MK21S
+2008-2013|MK21S|0.66 petrol K6A / turbo
+grades: G, X, T, SW
+@S-Presso
+#S-Presso
+2019-|S-Presso|1.0 petrol K10B / K10C
+grades: Std, LXi, VXi, VXi+
+@Solio
+#MA15S / MA26S / MA36S
+2010-2015|MA15S|1.2 petrol K12B
+2015-2020|MA26S / MA36S|1.2 petrol K12C / mild hybrid
+#MA27S / MA37S
+2020-|MA27S / MA37S|1.2 mild hybrid K12C
+grades: G, X, Bandit, Hybrid MX, Hybrid MZ
+@Spacia
+#MK32S / MK42S / MK53S
+2013-2017|MK32S / MK42S|0.66 petrol R06A / mild hybrid
+2017-2023|MK53S|0.66 mild hybrid R06A
+#MK54S / MK94S
+2023-|MK54S / MK94S|0.66 mild hybrid R06D
+grades: X, G, Custom, Gear, Base
+@Splash
+#EX
+2008-2015|EX|1.0-1.2 petrol K10B / K12B
+2008-2015|EX D|1.3 diesel D13A
+grades: GA, GL, GLS
+@Swace
+#E210 (Toyota Corolla Touring based)
+2020-|ZWE211 Swace|1.8 hybrid 2ZR-FXE
+grades: GL, SZ-T
+@Swift
+#HT / RS (1st Japanese gen)
+2000-2004|HT51S / HT81S|1.3-1.5 petrol M13A / M15A
+#ZC / ZD 11 / 21 / 71
+2004-2010|ZC11S|1.3 petrol M13A
+2004-2010|ZC21S / ZD21S|1.5 petrol M15A
+2004-2010|ZC31S|1.6 petrol M16A (Sport)
+2004-2010|ZC D|1.3 diesel D13A
+#ZC72 / ZC32
+2010-2017|ZC72S|1.2 petrol K12B
+2010-2017|ZD72S|1.2 petrol K12B 4WD
+2011-2017|ZC32S|1.6 petrol M16A (Sport)
+#ZC83 / ZC33 / ZC13
+2017-2023|ZC83S|1.2 petrol K12C
+2017-2023|ZC53S|1.2 mild hybrid K12C
+2017-2023|ZC13S|1.0 turbo petrol K10C (RSt)
+2017-2023|ZC33S|1.4 turbo petrol K14C (Sport)
+#AZ
+2023-|AZ|1.2 mild hybrid Z12E
+grades: XG, XL, RS, RSt, Hybrid, Sport, GL, GLX, LXi, VXi, ZXi
+@Swift Sport
+#ZC31S / ZC32S / ZC33S
+2005-2010|ZC31S|1.6 petrol M16A
+2011-2017|ZC32S|1.6 petrol M16A
+2017-2024|ZC33S|1.4 turbo petrol K14C
+grades: Standard, Safety Package
+@SX4
+#YA / YB / GY
+2006-2014|YA11S / YB11S|1.5 petrol M15A
+2006-2014|YA41S / YB41S|2.0 petrol J20A
+2006-2014|GY D|1.6-2.0 diesel DDiS
+#JY (S-Cross)
+2013-|JY 1.6|1.6 petrol M16A
+2015-|JY 1.4|1.4 turbo petrol K14C
+2020-|JY Hybrid|1.4 mild hybrid K14D
+grades: GL, GLX, S-Cross, Sedan, AllGrip
+@Twin
+#EC22S
+2003-2005|EC22S|0.66 petrol K6A / hybrid
+grades: Gasoline A, B, Hybrid
+@Wagon R
+#MC / MH21 / MH22
+1998-2008|MC21S / MC22S|0.66 petrol K6A
+2003-2008|MH21S / MH22S|0.66 petrol K6A / turbo
+#MH23 / MH34 / MH35
+2008-2017|MH23S|0.66 petrol K6A
+2012-2017|MH34S|0.66 petrol R06A
+2017-|MH35S / MH55S|0.66 mild hybrid R06A
+#Wagon R (India)
+1999-|Wagon R India|1.0-1.2 petrol K10B / K12M
+grades: FX, FZ, FA, Stingray, Smile, LXi, VXi, ZXi
+@Wagon R Stingray
+#MH23S / MH34S / MH55S
+2007-2012|MH23S|0.66 petrol K6A / turbo
+2012-2017|MH34S / MH44S|0.66 petrol R06A / turbo
+2017-|MH55S|0.66 mild hybrid R06A
+grades: X, T, Hybrid X, Hybrid T
+@Xbee
+#MN71S
+2017-|MN71S|1.0 turbo mild hybrid K10C
+grades: MX, MV, MZ
+!Daihatsu
+@Altis
+#SXV / ACV / AXV (Toyota Camry based)
+2000-2006|SXV20N / ACV30N|2.2-2.4 petrol 5S-FE / 2AZ-FE
+2006-2017|AHV40N / AVV50N|2.4-2.5 hybrid 2AZ-FXE / 2AR-FXE
+2017-|AXVH70N|2.5 hybrid A25A-FXS
+grades: G, G Digital Navi Package
+@Applause
+#A101 / A111
+1989-2000|A101S / A111S|1.6 petrol HD-E
+grades: Li, Xi, Zi
+@Atrai
+#S220 / S230 / S320 / S330
+1999-2005|S220G / S230G|0.66 petrol EF-VE / EF-DET
+2005-2021|S320G / S330G|0.66 petrol EF-VE / KF-VE
+#S700 / S710
+2021-|S700V / S710V|0.66 petrol KF / turbo
+grades: Wagon, Custom Turbo, RS, Deck Van
+@Ayla
+#B100 / B400 (Toyota Agya twin)
+2013-2022|B100RA / B400RA|1.0-1.2 petrol 1KR-VE / 3NR-VE
+#A300
+2023-|A300|1.0-1.2 petrol 1KR-VE / WA-VE
+grades: D, M, X, R
+@Boon
+#M300 / M600 / M700
+2004-2010|M300S / M310S|1.0-1.3 petrol 1KR-FE / K3-VE
+2010-2016|M600S / M610S|1.0-1.3 petrol 1KR-FE / 1NR-FE
+2016-|M700S / M710S|1.0 petrol 1KR-FE
+grades: CL, CX, Style, Cilq, X4
+@Cast
+#LA250 / LA260
+2015-2023|LA250S / LA260S|0.66 petrol KF / turbo
+grades: Activa, Style, Sport
+@Charade
+#G100 / G200
+1987-2000|G100 / G200|1.0-1.5 petrol CB23 / HC-E / HE-E
+#M300 (Europe, Toyota Vitz / Boon based)
+2003-2013|M301 / KSP90|1.0-1.3 petrol 1KR-FE / K3-VE
+grades: TS, CX, GT-ti
+@Coo
+#M401S / M411S
+2006-2012|M401S|1.3 petrol K3-VE
+2006-2012|M411S|1.5 petrol 3SZ-VE
+grades: CX, CL, CG
+@Copen
+#L880K
+2002-2012|L880K|0.66 turbo petrol JB-DET
+#LA400K
+2014-|LA400K|0.66 turbo petrol KF-VET
+grades: Active Top, Ultimate, Robe, XPLAY, Cero, GR Sport
+@Delta
+#V100 / V116 / B-series
+1984-2000|V116 / V118|3.0-3.7 diesel 3B / 15B
+2000-|Delta (Dyna based)|3.0-4.0 diesel 5L / N04C
+grades: 1.5 ton, 2 ton, Dump
+@Esse
+#L235S / L245S
+2005-2011|L235S / L245S|0.66 petrol KF-VE
+grades: D, L, X, ECO
+@Feroza
+#F300
+1989-1998|F300|1.6 petrol HD-E
+grades: EL, EX, SX
+@Gran Max
+#S402 / S412
+2007-|S402RV / S402RP|1.3-1.5 petrol K3-DE / 3SZ-VE
+2020-|S403 / S413|1.5 petrol 2NR-VE
+grades: Van, Pickup, Blind Van, AC
+@Gran Move
+#G300
+1996-2002|G301G|1.5-1.6 petrol HE-EG / HD-EP
+grades: CX, CL
+@Hijet
+#S200 / S210 / S320 / S330
+1999-2014|S200P / S210P|0.66 petrol EF-SE / EF-VE
+2004-2021|S320V / S330V|0.66 petrol EF-VE / KF-VE
+#S500 / S510 / S700 / S710
+2014-|S500P / S510P|0.66 petrol KF-VE (truck)
+2021-|S700V / S710V|0.66 petrol KF-VE (van)
+grades: Truck, Van, Cargo, Jumbo, Deck Van
+@Luxio
+#S402M (Gran Max based)
+2009-|S402M / S412M|1.5 petrol 3SZ-VE
+grades: D, X
+@Materia
+#M401 / M402
+2006-2012|M401|1.3 petrol K3-VE
+2006-2012|M402|1.5 petrol 3SZ-VE
+grades: Base
+@Mebius
+#ZVW41N (Toyota Prius Alpha based)
+2013-2021|ZVW41N|1.8 hybrid 2ZR-FXE
+grades: S, G
+@Mira
+#L500 / L700 / L250 / L275
+1994-1998|L500S / L502S|0.66 petrol EF
+1998-2002|L700S / L710S|0.66 petrol EF-VE
+2002-2006|L250S / L260S|0.66 petrol EF-VE
+2006-2018|L275S / L285S|0.66 petrol KF-VE
+grades: TR-XX, Avy, Custom, Gino, Van
+@Mira Cocoa
+#L675S / L685S
+2009-2018|L675S / L685S|0.66 petrol KF-VE
+grades: L, X, Plus G
+@Mira e:S
+#LA300S / LA310S
+2011-2017|LA300S / LA310S|0.66 petrol KF-VE
+#LA350S / LA360S
+2017-|LA350S / LA360S|0.66 petrol KF-VE
+grades: B, L, X, G SA
+@Move
+#L900 / L150 / L175 / LA100
+1998-2002|L900S / L910S|0.66 petrol EF-VE / EF-DET
+2002-2006|L150S / L160S|0.66 petrol EF-VE / EF-DET
+2006-2010|L175S / L185S|0.66 petrol KF-VE / KF-DET
+2010-2014|LA100S / LA110S|0.66 petrol KF-VE / KF-DET
+#LA150 / LA160
+2014-2023|LA150S / LA160S|0.66 petrol KF / KF turbo
+grades: L, X, G, Custom, Custom RS
+@Move Canbus
+#LA800S / LA810S / LA850S
+2016-2022|LA800S / LA810S|0.66 petrol KF
+2022-|LA850S / LA860S|0.66 petrol KF
+grades: X, G, Theory, Stripes
+@Naked
+#L750S / L760S
+1999-2004|L750S / L760S|0.66 petrol EF-VE / EF-DET
+grades: G, X, Turbo
+@Pyzar
+#G301G / G303G
+1996-2002|G303G|1.5-1.6 petrol HE-EG / HD-EP
+grades: CX, CL
+@Rocky
+#F300 (1st gen)
+1989-1998|F300S / F310S|1.6 petrol HD-E
+#A200 / A210 (Toyota Raize twin)
+2019-|A200S / A210S|1.0 turbo petrol 1KR-VET
+2021-|A201S / A202S|1.2 petrol WA-VE / 1.2 hybrid WA-VEX
+grades: L, X, G, Premium, Premium G HEV
+@Rugger
+#F70 / F73 / F75
+1984-2002|F70 / F73 / F75|2.8 diesel DL / 2.2 petrol 3Y
+grades: Hardtop, Soft Top
+@Sigra
+#B400 (Toyota Calya twin)
+2016-|B401RS|1.0-1.2 petrol 1KR-VE / 3NR-VE
+grades: D, M, X, R
+@Sirion
+#M100 / M300 / M600 / M700
+1998-2004|M100 / M101|1.0-1.3 petrol EJ-DE / K3-VE
+2004-2011|M301 / M311|1.0-1.3 petrol 1KR-FE / K3-VE
+2011-2018|M600 / M610|1.0-1.3 petrol 1KR-FE / 1NR-FE
+2018-|M700|1.0-1.3 petrol 1KR-FE / 1NR-VE
+grades: D, M, X, Sport
+@Sonica
+#L405S / L415S
+2006-2009|L405S / L415S|0.66 turbo petrol KF-DET
+grades: R, RS
+@Storia
+#M100S / M101S / M112S
+1998-2004|M100S|1.0 petrol EJ-DE
+1998-2004|M101S|1.3 petrol K3-VE
+1998-2004|M112S|0.7 turbo petrol EJ-VE (X4)
+grades: CL, CX, X4
+@Taft
+#F10 / F20 (1st gen)
+1974-1984|F10 / F20|1.0-2.5 petrol / diesel FE / DG
+#LA900S / LA910S
+2020-|LA900S / LA910S|0.66 petrol KF / turbo
+grades: X, G, G Turbo
+@Tanto
+#L350S / L375S / LA600S
+2003-2007|L350S / L360S|0.66 petrol EF-VE / EF-DET
+2007-2013|L375S / L385S|0.66 petrol KF-VE / KF-DET
+2013-2019|LA600S / LA610S|0.66 petrol KF / KF turbo
+#LA650S / LA660S
+2019-|LA650S / LA660S|0.66 petrol KF / turbo
+grades: L, X, G, Custom, Fun Cross
+@Tanto Custom
+#L375S / LA600S / LA650S
+2007-2013|L375S / L385S|0.66 petrol KF-VE / KF-DET
+2013-2019|LA600S / LA610S|0.66 petrol KF / turbo
+2019-|LA650S / LA660S|0.66 petrol KF / turbo
+grades: X, RS, Top Edition
+@Terios
+#J100 / J102 / J111
+1997-2006|J100G / J102G|1.3 petrol HC-EJ / K3-VE
+1997-2006|J111G|0.66 turbo petrol JB-DET (Terios Kid)
+#J200 / J210 / F700
+2006-2017|J200 / J210|1.5 petrol 3SZ-VE
+2017-|F800|1.5 petrol 2NR-VE
+grades: CX, CL, Kid, X, R, TX
+@Thor
+#M900S / M910S (Toyota Roomy twin)
+2016-|M900S / M910S|1.0 petrol 1KR-FE / 1KR-VET turbo
+grades: X, G, Custom G, Custom G-T
+@Wake
+#LA700S / LA710S
+2014-2022|LA700S / LA710S|0.66 petrol KF / turbo
+grades: L, X, G, SA
+@Xenia
+#F600 / F650 / W100 (Toyota Avanza twin)
+2004-2011|F601RV / F602RV|1.0-1.3 petrol EJ-VE / K3-VE
+2011-2021|F651RV / F653RV|1.0-1.5 petrol 1KR-DE / 1NR-VE / 2NR-VE
+2021-|W101RS / W100RS|1.3-1.5 petrol 1NR-VE / 2NR-VE
+grades: D, M, X, R, Li, Mi, Xi
+@YRV
+#M200G / M201G / M211G
+2000-2005|M201G|1.3 petrol K3-VE
+2000-2005|M211G|1.3 turbo petrol K3-VET
+2000-2005|M200G|1.0 petrol EJ-DE
+grades: CL, CX, Turbo

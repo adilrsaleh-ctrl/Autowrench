@@ -1,0 +1,738 @@
+!Nissan
+@Note
+#E11
+2005-2012|E11|1.5 petrol HR15DE
+2005-2012|NE11|1.5 petrol HR15DE 4WD
+2005-2012|ZE11|1.6 petrol HR16DE
+#E12
+2012-2020|E12|1.2 petrol HR12DE
+2012-2020|NE12|1.2 petrol HR12DE 4WD
+2012-2020|E12 DIG-S|1.2 supercharged petrol HR12DDR
+2016-2020|HE12|1.2 e-Power hybrid HR12DE
+#E13
+2020-|E13|1.2 e-Power hybrid HR12DE
+2020-|SNE13|1.2 e-Power hybrid HR12DE 4WD
+grades: 15S, 15X, Rider, Medalist, e-Power X, e-Power Nismo, Aura
+@Note e-Power
+#E12
+2016-2020|HE12|1.2 e-Power hybrid HR12DE
+#E13
+2020-|E13|1.2 e-Power hybrid HR12DE
+2020-|SNE13|1.2 e-Power hybrid HR12DE 4WD
+grades: S, X, Medalist, Nismo
+@Dualis
+#J10
+2007-2014|KJ10|2.0 petrol MR20DE
+2007-2014|KNJ10|2.0 petrol MR20DE 4WD
+grades: 20G, 20S, Urban Black Leather
+@Qashqai
+#J10
+2006-2014|J10|1.6 petrol HR16DE
+2006-2014|J10 2.0|2.0 petrol MR20DE
+2006-2014|J10 dCi|1.5-2.0 diesel K9K / M9R
+#J11
+2014-2021|J11|1.2-1.3 turbo petrol HRA2DDT / HR13DDT
+2014-2021|J11 dCi|1.5-1.6 diesel K9K / R9M
+2014-2021|J11 2.0|2.0 petrol MR20DD
+#J12
+2021-|J12|1.3 mild hybrid HR13DDT
+2022-|J12 e-Power|1.5 e-Power hybrid KR15DDT
+grades: Visia, Acenta, N-Connecta, Tekna, +2
+@X-Trail
+#T30
+2000-2007|NT30|2.0 petrol QR20DE
+2000-2007|T30 2.5|2.5 petrol QR25DE
+2000-2007|PNT30|2.0 turbo petrol SR20VET
+2003-2007|DNT30|2.2 diesel YD22DDTi
+#T31
+2007-2013|NT31|2.0 petrol MR20DE
+2007-2013|TNT31|2.5 petrol QR25DE
+2008-2013|DNT31|2.0 diesel M9R
+#T32
+2013-2022|NT32|2.0 petrol MR20DD
+2013-2022|T32 2.5|2.5 petrol QR25DE
+2015-2022|HNT32|2.0 hybrid MR20DD
+2014-2022|T32 dCi|1.6 diesel R9M
+#T33
+2022-|T33|1.5 e-Power hybrid KR15DDT
+2022-|SNT33|1.5 e-Power hybrid KR15DDT 4WD (e-4orce)
+grades: S, X, Xtt, GT, 20X, 20Xi, Hybrid, Autech
+@X-Trail Hybrid
+#T32
+2015-2022|HT32|2.0 hybrid MR20DD
+2015-2022|HNT32|2.0 hybrid MR20DD 4WD
+grades: 20X, 20Xi
+@March
+#K11
+1992-2002|K11|1.0-1.3 petrol CG10DE / CG13DE
+#K12
+2002-2010|AK12|1.2 petrol CR12DE
+2002-2010|BK12|1.4 petrol CR14DE
+2002-2010|BNK12|1.4 petrol CR14DE 4WD
+2002-2010|YK12|1.5 petrol HR15DE
+#K13
+2010-2022|K13|1.2 petrol HR12DE
+2010-2022|NK13|1.2 petrol HR12DE 4WD
+2013-2022|K13 1.5|1.5 petrol HR15DE (Nismo S)
+grades: 12S, 12X, 12G, Bolero, Nismo
+@Micra
+#K11
+1992-2002|K11|1.0-1.4 petrol CG10DE / CG13DE / CGA3DE
+#K12
+2002-2010|K12|1.2-1.4 petrol CR12DE / CR14DE
+2002-2010|K12 dCi|1.5 diesel K9K
+#K13
+2010-2017|K13|1.2 petrol HR12DE
+#K14
+2017-2023|K14|0.9-1.0 turbo petrol H4Bt / HR10DET
+grades: Visia, Acenta, Tekna, N-Sport
+@Juke
+#F15
+2010-2019|YF15|1.5 petrol HR15DE
+2010-2019|F15|1.6 petrol HR16DE
+2010-2019|NF15|1.6 turbo petrol MR16DDT
+2010-2019|F15 dCi|1.5 diesel K9K
+#F16
+2019-|F16|1.0 turbo petrol HRA0DET
+2022-|F16 Hybrid|1.6 hybrid HR16DE
+grades: 15RX, 16GT, Nismo, Visia, Acenta, Tekna
+@350Z
+#Z33
+2002-2008|Z33|3.5 petrol VQ35DE / VQ35HR V6
+grades: Base, Touring, Nismo, Roadster
+@370Z
+#Z34
+2008-2020|Z34|3.7 petrol VQ37VHR V6
+grades: Base, Sport, Nismo, Roadster
+@Z (Fairlady)
+#Z32
+1989-2000|Z32|3.0 petrol VG30DE / VG30DETT V6
+#Z33
+2002-2008|Z33|3.5 petrol VQ35DE V6
+#Z34
+2008-2022|Z34|3.7 petrol VQ37VHR V6
+#RZ34
+2022-|RZ34|3.0 twin-turbo petrol VR30DDTT V6
+grades: Base, Version S, Version ST, Nismo
+@AD
+#Y11
+1999-2008|VY11|1.3-1.5 petrol QG13DE / QG15DE
+1999-2008|VFY11|1.8 petrol QG18DE
+1999-2008|VHNY11|2.2 diesel YD22DD
+#Y12
+2006-|VY12|1.5 petrol HR15DE
+2006-|VJY12|1.6 petrol HR16DE
+2006-|VZNY12|1.8 petrol MR18DE 4WD
+grades: VE, DX, Expert, GX
+@Expert
+#Y11
+2000-2006|VW11 / VENW11|1.8-2.0 petrol QG18DE / QR20DE
+2000-2006|VEW11|2.2 diesel YD22DD
+grades: GX, LV, LX
+@Almera
+#N15
+1995-2000|N15|1.4-1.6 petrol GA14DE / GA16DE
+1995-2000|N15 2.0|2.0 petrol SR20DE
+1995-2000|N15 D|2.0 diesel CD20
+#N16
+2000-2006|N16|1.5-1.8 petrol QG15DE / QG18DE
+2000-2006|N16 D|2.2 diesel YD22DDT
+#N17
+2011-2019|N17|1.5 petrol HR15DE
+#N18
+2019-|N18|1.0 turbo petrol HRA0DET
+grades: E, V, VL, Tino
+@Altima
+#L30
+1998-2001|L30|2.4 petrol KA24DE
+#L31
+2001-2006|L31|2.5 petrol QR25DE
+2001-2006|L31 3.5|3.5 petrol VQ35DE V6
+#L32
+2006-2012|L32|2.5 petrol QR25DE
+2006-2012|L32 3.5|3.5 petrol VQ35DE V6
+2007-2011|L32 Hybrid|2.5 hybrid QR25DE
+#L33
+2012-2018|L33|2.5 petrol QR25DE
+2012-2018|L33 3.5|3.5 petrol VQ35DE V6
+#L34
+2018-|L34|2.5 petrol PR25DD
+2018-|L34 VC-T|2.0 turbo petrol KR20DDET
+grades: S, SV, SR, SL, Platinum
+@Ariya
+#FE0
+2022-|FE0|Electric, front motor (FWD)
+2022-|FE0 e-4orce|Electric, two motors (AWD)
+grades: B6, B9, Engage, Evolve, Empower, Platinum
+@Armada
+#TA60
+2003-2015|TA60|5.6 petrol VK56DE V8
+#Y62
+2016-2024|Y62|5.6 petrol VK56VD V8
+#Y63
+2025-|Y63|3.5 twin-turbo petrol VR35DDTT V6
+grades: SV, SL, Platinum
+@Atlas
+#F23 / F24
+1992-2007|F23|2.7-3.2 diesel TD27 / QD32
+1992-2007|F24|3.0 diesel ZD30 / 2.0 petrol NA20
+#F24 (2007-)
+2007-|F24 new|3.0 diesel ZD30DDTi
+2007-|F24 petrol|2.0 petrol QR20DE
+grades: 1.5 ton, 2 ton, Double Cab, Dump
+@Avenir
+#W10
+1990-1998|W10|1.8-2.0 petrol SR18DE / SR20DE
+1990-1998|W10 D|2.0 diesel CD20
+#W11
+1998-2005|W11|1.8-2.0 petrol QG18DE / QR20DE
+1998-2005|W11 Turbo|2.0 turbo petrol SR20DET
+1998-2005|W11 D|2.2 diesel YD22DD
+grades: Salut, GT Turbo, Blaster
+@Bluebird
+#U13
+1991-1996|U13|1.8-2.0 petrol SR18DE / SR20DE
+1991-1996|U13 2.4|2.4 petrol KA24DE
+1991-1996|U13 D|2.0 diesel CD20
+#U14
+1996-2001|U14|1.8-2.0 petrol SR18DE / QG18DE / SR20DE
+1996-2001|U14 D|2.0 diesel CD20
+grades: SSS, Eprise, Arxis
+@Bluebird Sylphy
+#G10
+2000-2005|FG10|1.5 petrol QG15DE
+2000-2005|TG10|1.8 petrol QG18DE
+2000-2005|TNG10|1.8 petrol QG18DE 4WD
+2003-2005|G10 2.0|2.0 petrol QR20DD
+#G11
+2005-2012|KG11|1.5 petrol HR15DE
+2005-2012|G11 2.0|2.0 petrol MR20DE
+2005-2012|NG11|1.5 petrol HR15DE 4WD
+grades: 15i, 18Vi, 20G, 20M
+@Sylphy
+#G11
+2005-2012|KG11|1.5 petrol HR15DE
+2005-2012|G11 2.0|2.0 petrol MR20DE
+#B17
+2012-2020|TB17|1.8 petrol MRA8DE
+2012-2020|B17 1.6|1.6 petrol HR16DE
+#B18
+2019-|B18|1.6 petrol HR16DE
+2021-|B18 e-Power|1.2 e-Power hybrid HR12DE
+grades: S, X, G, XV, XL
+@Cabstar
+#F23 / F24
+1993-2006|F23|2.7-3.2 diesel TD27 / QD32
+2006-|F24|2.5-3.0 diesel YD25DDTi / ZD30DDTi
+#NT400
+2014-|F24 NT400|2.5-3.0 diesel YD25 / ZD30
+grades: 35.13, 35.15, Single Cab, Double Cab
+@Caravan
+#E24
+1986-2001|E24|2.0-2.4 petrol NA20S / KA24E
+1986-2001|E24 D|2.7 diesel TD27 / QD32
+#E25
+2001-2012|E25|2.0-2.4 petrol QR20DE / QR25DE
+2001-2012|E25 D|3.0 diesel ZD30DDTi
+#E26 (NV350)
+2012-|E26|2.0-2.5 petrol QR20DE / QR25DE
+2012-|E26 D|2.5 diesel YD25DDTi
+2021-|E26 2.4|2.4 diesel YS23DDT
+grades: DX, GX, Premium GX, Super Long, Microbus
+@NV350 Caravan
+#E26
+2012-2021|E26|2.0-2.5 petrol QR20DE / QR25DE
+2012-2021|E26 D|2.5 diesel YD25DDTi
+2012-2021|CS4E26|2.5 petrol QR25DE 4WD
+grades: DX, GX, Premium GX, Super Long
+@Urvan
+#E24
+1986-2001|E24|2.4 petrol KA24E
+1986-2001|E24 D|2.7 diesel TD27
+#E25
+2001-2012|E25|2.4 petrol KA24DE
+2001-2012|E25 D|3.0 diesel ZD30DDTi
+#E26
+2012-|E26|2.5 petrol QR25DE
+2012-|E26 D|2.5 diesel YD25DDTi
+grades: Escapade, Premium, 15 Seater, 18 Seater
+@Cedric
+#Y31
+1987-1999|Y31|2.0-3.0 petrol RB20E / VG20E / VG30E
+1987-1999|Y31 D|2.8 diesel RD28
+#Y32 / Y33
+1991-1999|Y32 / Y33|2.5-3.0 petrol VG30DE / VQ25DE / VQ30DET
+#Y34
+1999-2004|Y34|2.5-3.0 petrol VQ25DD / VQ30DD / VQ30DET
+grades: Brougham, Gran Turismo, Taxi
+@Gloria
+#Y32 / Y33
+1991-1999|Y32 / Y33|2.5-3.0 petrol VG30DE / VQ25DE / VQ30DET
+#Y34
+1999-2004|Y34|2.5-3.0 petrol VQ25DD / VQ30DD / VQ30DET
+grades: Brougham, Gran Turismo
+@Cefiro
+#A31
+1988-1994|A31|2.0 petrol RB20DE / RB20DET
+#A32
+1994-1998|A32|2.0-3.0 petrol VQ20DE / VQ25DE / VQ30DE V6
+#A33
+1998-2003|A33|2.0-2.5 petrol VQ20DE / VQ25DD V6
+grades: Excimo, Cruising, Wagon
+@Civilian
+#W40
+1999-2015|W40|4.2 diesel TD42
+1999-2015|W41|4.5 petrol TB45E / TB48
+grades: 26 Seater, 30 Seater, GL, SV
+@Clipper
+#U71 / U72
+2003-2013|U71T / U71V|0.66 petrol 3G83
+#DR16 / DR17
+2013-|DR16T / DR17V|0.66 petrol R06A
+grades: Truck, Van, Rio, DX, GX
+@Condor
+#MK / PK
+1990-2014|MK / PK|5.0-7.0 diesel FE6 / GE13 / MD92
+#MK / PK (UD)
+2014-|MK / PK UD|5.0 diesel GH5E
+grades: 2 ton, 3 ton, 6 ton
+@Cube
+#Z10
+1998-2002|Z10|1.3 petrol CG13DE
+#Z11
+2002-2008|BZ11|1.4 petrol CR14DE
+2002-2008|BNZ11|1.4 petrol CR14DE 4WD
+2003-2008|YZ11|1.5 petrol HR15DE
+2003-2008|BGZ11|1.4 petrol CR14DE (Cubic)
+#Z12
+2008-2019|Z12|1.5 petrol HR15DE
+2008-2019|NZ12|1.5 petrol HR15DE 4WD
+grades: 15S, 15X, 15G, Rider, Cubic
+@Dayz
+#B21W
+2013-2019|B21W|0.66 petrol 3B20
+#B43W
+2019-|B43W|0.66 petrol BR06
+grades: J, S, X, Highway Star
+@Dayz Roox
+#B21A
+2014-2020|B21A|0.66 petrol 3B20
+grades: S, X, Highway Star
+@Roox
+#ML21S
+2009-2013|ML21S|0.66 petrol K6A
+#B44A
+2020-|B44A / B45A|0.66 petrol BR06
+grades: S, X, Highway Star
+@Elgrand
+#E50
+1997-2002|E50 / ALE50|3.3 petrol VG33E V6
+1997-2002|ATWE50|3.2 diesel QD32ETi
+#E51
+2002-2010|E51|2.5-3.5 petrol VQ25DE / VQ35DE V6
+#E52
+2010-|E52|2.5 petrol QR25DE
+2010-|PE52|3.5 petrol VQ35DE V6
+grades: Highway Star, Rider, VIP, 250XG, 350HWS
+@Frontier
+#D22
+1997-2004|D22|2.4 petrol KA24DE
+1997-2004|D22 D|2.5-3.0 diesel QD32 / ZD30
+#D40
+2004-2021|D40|4.0 petrol VQ40DE V6
+2004-2021|D40 2.5|2.5 petrol QR25DE
+#D41
+2021-|D41|3.8 petrol VQ38DD V6
+grades: S, SV, PRO-4X, King Cab, Crew Cab
+@Hardbody
+#D21
+1986-1997|D21|2.4 petrol Z24 / KA24E
+1986-1997|D21 D|2.5-2.7 diesel TD25 / TD27
+#D22 (NP300 Hardbody)
+1997-2021|D22|2.4 petrol KA24DE
+1997-2021|D22 D|2.5 diesel YD25 / QD25
+grades: Single Cab, King Cab, Double Cab, 2WD, 4x4
+@Fuga
+#Y50
+2004-2009|Y50|2.5 petrol VQ25HR V6
+2004-2009|PY50|3.5 petrol VQ35HR V6
+2004-2009|GY50|4.5 petrol VK45DE V8
+#Y51
+2009-|KY51|2.5 petrol VQ25HR V6
+2009-|Y51|3.7 petrol VQ37VHR V6
+2010-|HY51|3.5 hybrid VQ35HR
+grades: 250GT, 370GT, Hybrid, Type S
+@GT-R
+#R35
+2007-|R35|3.8 twin-turbo petrol VR38DETT V6
+grades: Pure, Premium, Black Edition, Track Edition, Nismo
+@Interstar
+#X70
+2002-2010|X70|2.5-3.0 diesel G9U / ZD3
+#X62
+2021-|X62|2.3 diesel M9T
+grades: Van, Bus, Chassis Cab
+@Kicks
+#P15
+2016-|P15|1.6 petrol HR16DE
+2020-|P15 e-Power|1.2 e-Power hybrid HR12DE
+grades: S, SV, SR, X, Autech
+@Lafesta
+#B30
+2004-2012|B30|2.0 petrol MR20DE
+2004-2012|NB30|2.0 petrol MR20DE 4WD
+#B35 (Highway Star)
+2011-2018|B35|2.0 petrol LF-VD (Mazda)
+grades: 20S, 20M, Highway Star
+@Latio
+#C11
+2004-2012|SC11|1.5 petrol HR15DE
+2004-2012|SNC11|1.5 petrol HR15DE 4WD
+#N17
+2012-2016|N17|1.2 petrol HR12DE
+grades: 15S, 15M, 15G
+@Tiida Latio
+#C11
+2004-2012|SC11|1.5 petrol HR15DE
+2004-2012|SNC11|1.5 petrol HR15DE 4WD
+2004-2012|SJC11|1.8 petrol MR18DE
+grades: 15S, 15M, 15G
+@Tiida
+#C11
+2004-2012|C11|1.5 petrol HR15DE
+2004-2012|NC11|1.5 petrol HR15DE 4WD
+2004-2012|JC11|1.8 petrol MR18DE
+2004-2012|C11 1.6|1.6 petrol HR16DE
+#C12 / C13
+2011-2019|C12|1.6 petrol HR16DE
+2015-2019|C13|1.6-1.8 petrol HR16DE / MRA8DE
+grades: 15S, 15M, 15G, 18G, Axis
+@Laurel
+#C33
+1989-1993|C33|2.0-2.8 petrol RB20DE / RB25DE / RD28 diesel
+#C34
+1993-1997|C34|2.0-2.5 petrol RB20E / RB25DE / RB25DET
+#C35
+1997-2002|C35|2.0-2.5 petrol RB20DE / RB25DE / RB25DET
+1997-2002|C35 D|2.8 diesel RD28
+grades: Medalist, Club S, Club S Turbo
+@Leaf
+#ZE0
+2010-2017|ZE0 / AZE0|Electric, 24-30 kWh battery
+#ZE1
+2017-|ZE1|Electric, 40 kWh battery
+2019-|ZE1 e+|Electric, 62 kWh battery
+grades: S, X, G, SV, SL, Nismo, e+
+@Liberty
+#M12
+1998-2004|RM12|2.0 petrol SR20DE
+1998-2004|RNM12|2.0 petrol SR20DE 4WD
+2001-2004|PM12|2.0 petrol QR20DE
+grades: L, G, Highway Star
+@Prairie
+#M10 / M11
+1982-1998|M11|1.8-2.4 petrol CA18 / KA24DE
+grades: JX, SGX
+@Magnite
+#EM2
+2020-|EM2|1.0 petrol B4D
+2020-|EM2 Turbo|1.0 turbo petrol HRA0
+grades: XE, XL, XV, XV Premium
+@Maxima
+#A32
+1994-2000|A32|2.0-3.0 petrol VQ20DE / VQ30DE V6
+#A33
+2000-2004|A33|2.0-3.5 petrol VQ20DE / VQ30DE / VQ35DE V6
+#A34
+2004-2008|A34|3.5 petrol VQ35DE V6
+#A35
+2008-2015|A35|3.5 petrol VQ35DE V6
+#A36
+2015-2023|A36|3.5 petrol VQ35DE V6
+grades: S, SV, SL, SR, Platinum
+@Moco
+#MG21S / MG22S
+2002-2011|MG21S / MG22S|0.66 petrol K6A
+#MG33S
+2011-2016|MG33S|0.66 petrol R06A
+grades: E, S, G, Dolce
+@Otti
+#H91W / H92W
+2006-2013|H92W|0.66 petrol 3G83
+grades: S, RX, Rivista
+@Pino
+#HC24S
+2007-2010|HC24S|0.66 petrol K6A
+grades: E, S, Pino
+@Murano
+#Z50
+2002-2008|Z50 / PZ50|3.5 petrol VQ35DE V6
+2004-2008|TZ50|2.5 petrol QR25DE
+#Z51
+2008-2015|Z51 / PNZ51|3.5 petrol VQ35DE V6
+2008-2015|TZ51 / TNZ51|2.5 petrol QR25DE
+2010-2015|Z51 dCi|2.5 diesel YD25DDTi
+#Z52
+2015-|Z52|3.5 petrol VQ35DE V6
+2015-|Z52 Hybrid|2.5 supercharged hybrid QR25DER
+grades: 250XL, 350XV, S, SV, SL, Platinum
+@Navara
+#D22
+1997-2005|D22|2.4 petrol KA24DE
+1997-2005|D22 D|2.5-3.0 diesel QD32 / YD25 / ZD30
+#D40
+2005-2015|D40|2.5 diesel YD25DDTi
+2005-2015|D40 V6|3.0 diesel V9X V6
+2005-2015|D40 4.0|4.0 petrol VQ40DE V6
+#D23 (NP300)
+2014-|D23|2.3 diesel YS23DDT / YS23DDTT
+2014-|D23 2.5|2.5 diesel YD25DDTi
+2014-|D23 petrol|2.5 petrol QR25DE
+grades: Single Cab, King Cab, Double Cab, SE, LE, ST, ST-X, Pro-4X
+@NP300
+#D22 (NP300 Hardbody)
+2008-2021|D22|2.4 petrol KA24DE
+2008-2021|D22 D|2.5 diesel YD25DDTi
+#D23
+2014-|D23|2.3-2.5 diesel YS23DDT / YD25DDTi
+grades: Single Cab, King Cab, Double Cab, 2WD, 4x4
+@NP200
+#U12 (Logan based)
+2008-2021|NP200|1.5-1.6 petrol / diesel K7M / K9K
+grades: Base, SE, Stoke
+@NV200
+#M20
+2009-|M20 / VM20|1.6 petrol HR16DE
+2009-|M20 dCi|1.5 diesel K9K
+2014-|ME0 (e-NV200)|Electric, 24-40 kWh battery
+grades: VX, DX, GX, Vanette, Taxi
+@Vanette
+#C22
+1986-1994|C22|1.5-2.0 petrol A15 / CA20 / LD20 diesel
+#C23 (Serena based)
+1994-2001|C23|1.6-2.3 petrol GA16DE / SR20DE / LD23 diesel
+#SK (Bongo based)
+1999-2017|SK22 / SKP2|1.8 petrol F8 / R2 diesel
+#M20 (NV200 Vanette)
+2009-|M20|1.6 petrol HR16DE
+grades: Van, Truck, Largo, Cargo
+@Pathfinder
+#WD21
+1986-1995|WD21|3.0 petrol VG30E V6
+1986-1995|WD21 D|2.7 diesel TD27
+#R50
+1995-2004|R50|3.3-3.5 petrol VG33E / VQ35DE V6
+1995-2004|R50 D|2.7-3.2 diesel TD27 / QD32
+#R51
+2004-2014|R51|4.0 petrol VQ40DE V6
+2004-2014|R51 D|2.5 diesel YD25DDTi
+2010-2014|R51 V6|3.0 diesel V9X V6
+#R52
+2013-2021|R52|3.5 petrol VQ35DD V6
+#R53
+2021-|R53|3.5 petrol VQ35DD V6
+grades: S, SV, SL, Platinum, Rock Creek
+@Terrano
+#WD21
+1986-1995|WD21|2.7 diesel TD27
+1986-1995|WD21 V6|3.0 petrol VG30E V6
+#R50
+1995-2002|R50|2.7-3.2 diesel TD27 / QD32
+1995-2002|R50 V6|3.3 petrol VG33E V6
+#Terrano II (R20)
+1993-2006|R20|2.4 petrol KA24E
+1993-2006|R20 D|2.7-3.0 diesel TD27 / ZD30
+#Terrano (D10, Duster based)
+2013-2020|D10|1.6 petrol H4M / 1.5 diesel K9K
+grades: R3m, Wide, XE, XV
+@Terrano Regulus
+#JR50
+1996-2002|JLR50 / JRR50|3.3 petrol VG33E V6
+1996-2002|JTR50|3.2 diesel QD32ETi
+grades: Regulus, Regulus Plus
+@Patrol
+#Y60
+1987-1997|Y60|4.2 diesel TD42
+1987-1997|Y60 2.8|2.8 diesel RD28T
+1987-1997|Y60 petrol|4.2 petrol TB42
+#Y61
+1997-2013|Y61|4.2 diesel TD42T / TD42Ti
+1997-2013|Y61 3.0|3.0 diesel ZD30DDTi
+1997-2013|Y61 4.8|4.8 petrol TB48DE
+2013-|Y61 (pickup)|4.0 petrol VQ40DE V6 / 4.2 diesel TB42
+#Y62
+2010-|Y62|5.6 petrol VK56VD V8
+2010-|Y62 4.0|4.0 petrol VQ40DE V6
+#Y63
+2025-|Y63|3.5 twin-turbo petrol VR35DDTT V6
+grades: LE, SE, XE, Platinum, Nismo, Safari, Super Safari
+@Safari
+#Y60
+1987-1997|Y60|4.2 diesel TD42
+#Y61
+1997-2007|Y61|4.2-4.8 petrol / diesel TD42Ti / ZD30DDTi / TB48DE
+grades: Granroad, Super Safari
+@Presage
+#U30
+1998-2003|U30|2.4 petrol KA24DE
+1998-2003|U30 V6|3.0 petrol VQ30DE V6
+1998-2003|U30 D|2.5 diesel YD25DDTi
+#U31
+2003-2009|TU31|2.5 petrol QR25DE
+2003-2009|PU31|3.5 petrol VQ35DE V6
+grades: 250S, 350XL, Highway Star, Rider
+@Presea
+#R11
+1995-2000|R11|1.5-2.0 petrol GA15DE / SR18DE / SR20DE
+grades: Ct.I, Ct.II
+@Primastar
+#X83
+2002-2014|X83|1.9-2.5 diesel F9Q / M9R / G9U
+#X82
+2014-|X82|1.6-2.0 diesel R9M / M9R
+grades: Van, Combi, Bus
+@Primera
+#P10
+1990-1996|P10|1.6-2.0 petrol GA16DS / SR20DE
+#P11
+1996-2002|P11|1.6-2.0 petrol GA16DE / QG18DE / SR20DE
+1996-2002|P11 D|2.0 diesel CD20
+#P12
+2002-2008|P12|1.8-2.0 petrol QG18DE / QR20DE
+2002-2008|P12 dCi|1.9-2.2 diesel F9Q / YD22DDT
+grades: GX, G, 20V, Camino, Wagon
+@Pulsar
+#N14 / N15 / N16
+1990-2005|N15|1.5-1.8 petrol GA15DE / SR18DE
+1990-2005|N16|1.5-1.8 petrol QG15DE / QG18DE
+#C12
+2014-2018|C12|1.2-1.6 turbo petrol HRA2DDT / MR16DDT
+grades: Serie, ST, ST-L, SSS
+@Rasheen
+#B14
+1994-2000|B14|1.5-2.0 petrol GA15DE / SR18DE / SR20DE 4WD
+grades: Type I, Type II, Forza
+@Rogue
+#S35
+2007-2013|S35|2.5 petrol QR25DE
+#T32
+2013-2020|T32|2.5 petrol QR25DE
+2017-2020|T32 Hybrid|2.0 hybrid MR20DD
+#T33
+2020-|T33|1.5 turbo petrol KR15DDT
+2020-|T33 2.5|2.5 petrol PR25DD
+grades: S, SV, SL, Platinum, Sport
+@Sentra
+#B14 / B15
+1995-2006|B15|1.6-1.8 petrol QG16DE / QG18DE
+#B16
+2006-2012|B16|2.0 petrol MR20DE
+2006-2012|B16 2.5|2.5 petrol QR25DE (SE-R)
+#B17
+2012-2019|B17|1.8 petrol MRA8DE
+2016-2019|B17 Turbo|1.6 turbo petrol MR16DDT
+#B18
+2019-|B18|2.0 petrol MR20DD
+grades: S, SV, SR, SL, Nismo
+@Serena
+#C23
+1991-1999|C23|1.6-2.0 petrol GA16DE / SR20DE
+1991-1999|C23 D|2.3 diesel LD23
+#C24
+1999-2005|C24|2.0 petrol QR20DE
+1999-2005|C24 2.5|2.5 petrol QR25DE
+#C25
+2005-2010|C25|2.0 petrol MR20DE
+2005-2010|NC25|2.0 petrol MR20DE 4WD
+#C26
+2010-2016|C26|2.0 petrol MR20DD
+2012-2016|HC26|2.0 S-Hybrid MR20DD
+2010-2016|NC26|2.0 petrol MR20DE 4WD
+#C27
+2016-2022|GC27 / GFC27|2.0 S-Hybrid MR20DD
+2018-2022|GFNC27|1.2 e-Power hybrid HR12DE
+2016-2022|GNC27|2.0 petrol MR20DD 4WD
+#C28
+2022-|C28|2.0 petrol MR20DD
+2023-|C28 e-Power|1.4 e-Power hybrid HR14DDe
+grades: 20S, 20G, Highway Star, Rider, e-Power, Autech
+@Silvia
+#S13
+1988-1993|S13|1.8-2.0 petrol CA18DET / SR20DE / SR20DET
+#S14
+1993-1998|S14|2.0 petrol SR20DE / SR20DET
+#S15
+1999-2002|S15|2.0 petrol SR20DE / SR20DET
+grades: Q's, K's, Spec-R, Spec-S
+@Skyline
+#R32
+1989-1994|R32|2.0-2.6 petrol RB20DE / RB20DET / RB25DE / RB26DETT
+#R33
+1993-1998|R33|2.0-2.6 petrol RB20E / RB25DE / RB25DET / RB26DETT
+#R34
+1998-2002|R34|2.0-2.6 petrol RB20DE / RB25DE / RB25DET / RB26DETT
+#V35
+2001-2007|V35|2.5-3.5 petrol VQ25DD / VQ30DD / VQ35DE V6
+#V36
+2006-2014|V36|2.5-3.7 petrol VQ25HR / VQ35HR / VQ37VHR V6
+#V37
+2014-|V37|2.0 turbo petrol 274A (Mercedes)
+2014-|HV37|3.5 hybrid VQ35HR
+2019-|RV37|3.0 twin-turbo petrol VR30DDTT V6
+grades: GTS, GTS-t, GT-R, 250GT, 350GT, 400R
+@Skyline Crossover
+#J50
+2009-2016|J50 / NJ50|3.7 petrol VQ37VHR V6
+grades: 370GT, 370GT FOUR
+@Stagea
+#C34 / WC34
+1996-2001|WC34|2.0-2.6 petrol RB20E / RB25DE / RB25DET / RB26DETT
+#M35
+2001-2007|M35|2.5-3.5 petrol VQ25DD / VQ25DET / VQ35DE V6
+grades: 250RS, 250t RS, 300RX, 350S
+@Stanza
+#T12 / U12
+1986-1992|U12|2.0-2.4 petrol CA20E / KA24E
+grades: XE, GXE
+@Sunny
+#B14
+1993-1998|B14|1.3-1.6 petrol GA13DE / GA15DE / GA16DE
+1993-1998|B14 D|1.7 diesel CD17
+#B15
+1998-2004|FB15|1.5 petrol QG15DE
+1998-2004|FNB15|1.5 petrol QG15DE 4WD
+1998-2004|QB15|1.8 petrol QG18DE
+#N17
+2011-2019|N17|1.5 petrol HR15DE
+grades: EX Saloon, Super Saloon, Truck, Neo
+@Teana
+#J31
+2003-2008|J31|2.3 petrol VQ23DE V6
+2003-2008|PJ31|3.5 petrol VQ35DE V6
+2003-2008|TNJ31|2.5 petrol QR25DE 4WD
+#J32
+2008-2014|J32|2.5 petrol VQ25DE V6
+2008-2014|PJ32|3.5 petrol VQ35DE V6
+2008-2014|TNJ32|2.5 petrol QR25DE 4WD
+#L33
+2014-2020|L33|2.5 petrol QR25DE
+grades: 230JK, 250XL, 350XV, XL, XE
+@Titan
+#A60
+2003-2015|A60|5.6 petrol VK56DE V8
+#A61
+2016-2024|A61|5.6 petrol VK56VD V8
+2016-2019|A61 XD|5.0 diesel Cummins ISV V8
+grades: S, SV, SL, Pro-4X, Platinum, XD
+@Wingroad
+#Y10
+1996-1999|Y10|1.5-1.8 petrol GA15DE / SR18DE
+#Y11
+1999-2005|WFY11|1.5 petrol QG15DE
+1999-2005|WHNY11|1.8 petrol QG18DE 4WD
+1999-2005|WRY11|2.0 petrol SR20DE
+#Y12
+2005-2018|Y12|1.5 petrol HR15DE
+2005-2018|NY12|1.5 petrol HR15DE 4WD
+2005-2018|JY12|1.8 petrol MR18DE
+grades: 15M, 15S, 18RX, Rider, Aero

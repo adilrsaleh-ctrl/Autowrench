@@ -1,0 +1,291 @@
+!Mitsubishi Fuso
+@Aero
+#MS / MM
+1992-2017|MS8 / MS9|12.0-19.0 diesel 6M70 / 8M21
+2017-|MS06|7.7 diesel 6S10
+grades: Aero Queen, Aero Star, Aero Ace, Aero Midi
+@Canter
+#FE / FB (7th gen)
+1993-2010|FE53 / FE63|4.2-4.9 diesel 4D33 / 4M51
+1993-2010|FE7 / FE8|4.9 diesel 4M50
+#FE / FG (8th gen)
+2010-|FEA / FEB / FEC|3.0 turbo diesel 4P10
+2010-|FGB|3.0 turbo diesel 4P10 4WD
+grades: 2 ton, 3 ton, 4 ton, Wide Cab, Dump, Crew Cab
+@Canter Guts
+#FB / FBA
+1993-2013|FB70 / FBA00|3.0-3.9 diesel 4D33 / 4M42
+grades: 1.5 ton, 2 ton
+@eCanter
+#FEB / FEC
+2017-|FEB / FEC|Electric, 83 kWh battery
+grades: 3.5 ton, 7.5 ton
+@Fighter
+#FK / FM
+1992-2007|FK61 / FK71|8.2 diesel 6D16 / 6M61
+#FK / FM (2007-)
+2007-|FK62 / FK71|7.5 diesel 6M60
+2017-|FK6|7.7 diesel 6S10
+grades: 6 ton, 8 ton, Dump, Crane, Long
+@Fighter Mignon
+#FK / FE
+1992-2007|FK337 / FK617|5.0-7.5 diesel 6D16 / 4M50
+grades: 4 ton, 6 ton
+@FJ
+#FJ
+2014-|FJ2523 / FJ1623|7.5 diesel 6M60
+grades: 4x2, 6x4, Tipper
+@FM
+#FM
+1990-2015|FM65 / FM657|7.5-8.2 diesel 6D16 / 6M61
+grades: Tipper, Cargo
+@FN
+#FN
+1990-2015|FN527 / FN62F|12.0 diesel 6D24 / 6M70
+grades: 6x4, Tipper
+@FV
+#FV
+1985-2015|FV415 / FV517|16.0-19.0 diesel 8DC9 / 8M21
+grades: 6x4 Tractor, Tipper
+@Rosa
+#BE6 / BE7
+1997-2008|BE64 / BE66|4.2-4.9 diesel 4D34 / 4M51
+#BE6 / BE7 (2008-)
+2008-|BE640 / BE740|3.0-3.9 diesel 4P10 / 4M50
+grades: 25 Seater, 29 Seater, Deluxe
+@Super Great
+#FU / FV / FP
+1996-2017|FU / FV / FP|12.0-16.0 diesel 6M70 / 8M21
+#Super Great (2017-)
+2017-|FS / FV|10.7-12.8 diesel 6R20 / 6R10
+grades: Tractor, 6x4, 8x4
+@TV Series
+#TV
+2014-|TV33 / TV51|7.5 diesel 6M60 (Bharat Benz)
+grades: Cargo, Tipper
+!Hino
+@300 Series (Dutro)
+#XZU
+2011-|XZU600 / XZU710|4.0 diesel N04C
+2011-|XKU|4.0 hybrid N04C-UL
+grades: 714, 716, 916, 917, Wide Cab, Crew Cab
+@Dutro
+#XZU / BU
+1999-2011|XZU300 / XZU400|4.0-4.7 diesel N04C / S05C
+1999-2011|BU306 / BU416|3.7-4.1 diesel 15B / W04D
+#XZU (2011-)
+2011-|XZU600 / XZU710|4.0 diesel N04C
+grades: 2 ton, 3 ton, 4 ton, Dump, Wide Cab
+@500 Series (Ranger)
+#FC / FD / FG
+2002-|FC9J / FD8J / FG8J|5.1-7.7 diesel J05E / J08E
+grades: FC, FD, FG, FL, FM, Tipper, Cargo
+@500 Wide Cab
+#FE / FG / FM
+2003-|FE7J / FG8J / FM8J|7.7 diesel J08E
+grades: FG 1628, FM 2628, Tipper
+@Ranger
+#FC / FD / FE / FG
+1989-2002|FC3J / FD3H|6.5-8.0 diesel H07C / J08C
+2002-|FC9J / FD8J / FE7J|5.1-7.7 diesel J05E / J08E
+grades: FC, FD, FE, FG, Pro
+@FC
+#FC
+1989-2002|FC3J / FC4J|6.5 diesel H07C
+2002-|FC9J|5.1 diesel J05E
+grades: FC 1022, Tipper, Cargo
+@FM
+#FM
+1989-2002|FM1J / FM2P|8.0-10.5 diesel J08C / K13C
+2002-|FM8J / FM1A|7.7-8.9 diesel J08E / A09C
+grades: FM 2628, FM 2632, Tipper, Tractor
+@700 Series (Profia)
+#SS / SH / FS
+2003-|SS1E / FS1E|12.9 diesel E13C
+2017-|SS2P / FS2P|8.9-12.9 diesel A09C / E13C
+grades: 2841, 2844, 700 Tipper, Tractor
+@Profia
+#FS / FR / SH
+1992-2003|FS / FR|13.3-16.2 diesel K13C / F17E
+2003-|FS1E / FR1E|12.9 diesel E13C
+2017-|FS2P|8.9-12.9 diesel A09C / E13C
+grades: FS, FR, SH, Tractor
+@Liesse
+#RX / RB
+1995-2011|RX4J / RB4W|4.1-4.7 diesel W04D / J05C
+grades: Liesse, Liesse II
+@Melpha
+#RR
+1990-2004|RR1J|6.5 diesel H07C
+#RR (2004-)
+2004-|RR7J|7.7 diesel J07E
+grades: 9m, Deluxe
+@Rainbow
+#RR / RJ
+1980-2004|RJ / RR|6.5 diesel H07C
+#Rainbow II
+2004-|HR7J|7.7 diesel J07E
+grades: 7m, 9m
+@Selega
+#RU
+1990-2005|RU / RX|13.3-16.2 diesel K13C / F17E
+#Selega (2005-)
+2005-|RU1E / RU8J|12.9-8.9 diesel E13C / A09C
+grades: HD, SHD, GD
+!Isuzu
+@Aska
+#CJ / CV
+1983-2002|CJ2 / CV|1.8-2.2 petrol / diesel 4ZB1 / 4FG1
+grades: LS, LX
+@Bighorn
+#UBS
+1991-2002|UBS69|3.1 diesel 4JG2
+1991-2002|UBS25|3.2 petrol 6VD1 V6
+1998-2002|UBS73|3.0 diesel 4JX1
+grades: Irmscher, Handling by Lotus, Plaisir
+@Trooper
+#UBS
+1991-2002|UBS25 / UBS26|3.2-3.5 petrol 6VD1 / 6VE1 V6
+1991-2002|UBS69|3.1 diesel 4JG2
+1998-2002|UBS73|3.0 diesel 4JX1
+grades: LS, LT, SE, Limited
+@Como
+#E25 (Nissan Caravan based)
+2001-2012|E25|2.0-3.0 petrol QR20DE / diesel ZD30
+#E26
+2012-|E26|2.5 diesel YD25DDTi
+grades: GL, DX, Super Long
+@D-Max
+#TF (1st gen)
+2002-2012|TFR / TFS|2.5 diesel 4JA1 / 4JH1
+2007-2012|TFR 3.0|3.0 diesel 4JJ1
+2002-2012|TFR petrol|2.4 petrol 4ZE1 / C24SE
+#RT50 / RT85 (2nd gen)
+2012-2020|RT50|2.5 diesel 4JK1
+2012-2020|RT85|3.0 diesel 4JJ1
+2017-2020|RT 1.9|1.9 diesel RZ4E
+#RG (3rd gen)
+2020-|RG|1.9 diesel RZ4E
+2020-|RG 3.0|3.0 diesel 4JJ3
+grades: Single Cab, Space Cab, Crew Cab, LS, LS-U, X-Terrain, V-Cross
+@KB
+#TF
+1988-2002|TF / KB|2.2-2.8 diesel C223 / 4JB1
+#TF (2002-2013)
+2002-2013|KB250 / KB300|2.5-3.0 diesel 4JA1 / 4JH1 / 4JJ1
+#RT
+2013-2022|KB 250 / KB 300|2.5-3.0 diesel 4JK1 / 4JJ1
+grades: Fleetside, LE, LX, Fleetside, Single Cab, Double Cab
+@MU-7
+#UC (D-Max based)
+2004-2013|MU-7|2.5-3.0 diesel 4JK1 / 4JJ1
+grades: Activo, Primo, Choiz
+@MU-X
+#UC (1st gen)
+2013-2020|MU-X|2.5-3.0 diesel 4JK1 / 4JJ1
+2017-2020|MU-X 1.9|1.9 diesel RZ4E
+#RJ (2nd gen)
+2020-|MU-X new|1.9-3.0 diesel RZ4E / 4JJ3
+grades: LS, LS-M, LS-T, Activo
+@Elf
+#NKR / NPR (5th / 6th gen)
+1993-2006|NKR66 / NPR66|4.3-4.8 diesel 4HF1 / 4HG1
+1993-2006|NKR69 / NPR69|4.3 diesel 4HF1
+#NLR / NMR / NPR (7th gen)
+2006-|NLR85 / NMR85|3.0 diesel 4JJ1
+2006-|NPR85 / NPR75|5.2 diesel 4HK1
+2023-|NLR88 / NMR88|1.9 diesel 4JZ1
+grades: 1.5 ton, 2 ton, 3 ton, Dump, Double Cab, Wide Cab
+@N-Series
+#NHR / NKR / NPR
+1993-2006|NHR / NKR|2.8-4.3 diesel 4JB1 / 4HF1
+2006-|NLR / NMR / NPR|3.0-5.2 diesel 4JJ1 / 4HK1
+grades: NHR, NKR, NMR, NPR, NQR
+@NKR
+#NKR
+1993-2006|NKR55 / NKR66|2.8-4.3 diesel 4JB1 / 4HF1
+2006-|NKR85|3.0 diesel 4JJ1
+grades: 1.5 ton, 2 ton, Cargo, Tipper
+@NMR
+#NMR
+2006-|NMR85|3.0 diesel 4JJ1
+grades: Cargo, Tipper
+@NPR
+#NPR
+1993-2006|NPR66 / NPR70|4.3-4.8 diesel 4HF1 / 4HG1
+2006-|NPR75 / NPR85|5.2 diesel 4HK1
+grades: Cargo, Tipper, Bus
+@NPS
+#NPS
+1993-2006|NPS|4.3 diesel 4HF1 4WD
+2006-|NPS75|5.2 diesel 4HK1 4WD
+grades: 4x4 Cargo, Crew Cab
+@NQR
+#NQR
+1993-2006|NQR66 / NQR70|4.8 diesel 4HG1
+2006-|NQR75 / NQR90|5.2 diesel 4HK1
+grades: Cargo, Tipper, Bus
+@F-Series
+#FRR / FSR / FTR / FVR
+1995-2007|FSR / FTR / FVR|7.1-9.8 diesel 6HH1 / 6HE1 / 6SD1
+2007-|FRR / FSR / FVR|5.2-7.8 diesel 4HK1 / 6HK1
+grades: FRR, FSR, FTR, FVR, FVZ
+@Forward
+#FRR / FSR / FTR / FVR
+1994-2007|FRR / FSR|7.1 diesel 6HH1 / 6HE1
+2007-|FRR90 / FSR90|5.2-7.8 diesel 4HK1 / 6HK1
+grades: 4 ton, 6 ton, 8 ton, Dump
+@FRR
+#FRR
+1994-2007|FRR32 / FRR33|7.1 diesel 6HH1 / 6HE1
+2007-|FRR90|5.2 diesel 4HK1
+grades: Cargo, Tipper
+@FTR
+#FTR
+1994-2007|FTR32|7.1 diesel 6HE1
+2007-|FTR90|7.8 diesel 6HK1
+grades: Cargo, Tipper
+@FVR
+#FVR
+1994-2007|FVR32 / FVR33|9.8 diesel 6SD1
+2007-|FVR34 / FVR90|7.8 diesel 6HK1
+grades: Cargo, Tipper
+@FVZ
+#FVZ
+1994-2007|FVZ34|9.8 diesel 6SD1
+2007-|FVZ34 / FVZ90|7.8 diesel 6HK1
+grades: 6x4 Cargo, Tipper
+@Fargo
+#WFR / WFS
+1980-2001|WFR / WFS|2.0-2.8 petrol / diesel 4ZC1 / 4JB1
+grades: Van, Wagon
+@Gemini
+#JT / MJ
+1985-2000|JT191 / MJ1|1.5-1.6 petrol 4XE1 / 4XC1
+grades: LS, C/C
+@Giga
+#CYZ / CXZ / EXZ
+1994-2015|CXZ / CYZ|15.7-19.0 diesel 10PE1 / 6WF1
+2015-|CYJ / CXM|9.8-15.7 diesel 6UZ1 / 6WG1
+grades: 6x4, 8x4, Tractor, Tipper
+@Journey
+#MR / SR
+1984-2015|MR / SR|4.3-5.2 diesel 4HF1 / 4HG1 / 4HK1
+grades: Journey J, Journey Q
+@Panther
+#TBR
+1991-2015|TBR|2.5 diesel 4JA1
+grades: Grand Royale, Touring, Pick-up
+@Rodeo
+#TF
+1988-2012|TFR / TFS|2.2-3.0 diesel 4JB1 / 4JH1 / 4JJ1
+1988-2012|TFR petrol|2.4-3.2 petrol 4ZE1 / 6VD1
+grades: Denver, LX, LS, Crew Cab
+@Vehicross
+#UGS25
+1997-2001|UGS25|3.2-3.5 petrol 6VD1 / 6VE1 V6
+grades: Standard
+@Wizard
+#UES
+1998-2002|UES25 / UES73|3.2 petrol 6VD1 / 3.0 diesel 4JX1
+grades: Limited, Version

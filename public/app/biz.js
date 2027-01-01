@@ -26,14 +26,33 @@
   AW.savePart = (p) => { const o = Object.assign({}, p); delete o.builtIn; return AW.put('parts', o); };
   AW.partByNumber = (num) => { const s = AW.slug(num); return AW.parts().find((p) => AW.slug(p.number) === s || (p.other && AW.slug(p.other).includes(s) && s.length > 5)); };
   AW.stock = () => AW.parts().filter((p) => p.inInventory || p.qty > 0);
-  AW.partsFor = (variantId, type) => AW.parts().filter((p) => (p.fits || []).includes(variantId) && (!type || p.type === type));
+  AW.partsFor = (variantId, type) => AW.parts().filter((p) => AW.fitsCar(p, variantId) && (!type || p.type === type));
   AW.lowStock = () => AW.stock().filter((p) => p.alertOn && p.qty <= (p.alert || 0));
   AW.allTypes = memo(() => { const out = []; D.groups.forEach(([g, subs]) => subs.forEach(([s, list]) => list.forEach((t) => out.push({ g, s, t })))); return out; });
 
 
   /* ---------- car variants: built-in list + ones added by the owner ---------- */
-  AW.variants = memo(() => D.variants.concat(((AW.settings() || {}).customVariants) || []));
-  AW.variant = (id) => AW.variants().find((v) => v.id === id);
+  /* cars.js has one line per real version. Old ids that were merged stay as hidden lines with
+     alias: [new ids], so customers' cars, job cards and part matches saved with them keep working. */
+  AW.allVariants = memo(() => D.variants.concat(((AW.settings() || {}).customVariants) || []));
+  AW.variants = memo(() => AW.allVariants().filter((v) => !v.hidden));
+  const vmap = memo(() => new Map(AW.allVariants().map((v) => [v.id, v])));
+  AW.variant = (id) => (id ? vmap().get(id) : undefined);
+  /* the visible ids an id stands for: itself, or the new lines an old merged id became */
+  AW.vx = (id) => { if (!id) return []; const v = vmap().get(id); return v && v.alias ? v.alias : [id]; };
+  /* an old id that became exactly one new line is shown as that line in pickers */
+  AW.vPick = (id) => { const x = AW.vx(id); return x.length === 1 ? x[0] : id || ''; };
+  const fitCache = new WeakMap();
+  AW.fitSet = (p) => { const f = (p && p.fits) || []; let s = fitCache.get(f); if (!s) { s = new Set(f.flatMap(AW.vx)); fitCache.set(f, s); } return s; };
+  AW.fitsCar = (p, vid) => { if (!vid) return false; const s = AW.fitSet(p); return AW.vx(vid).some((x) => s.has(x)); };
+  AW.grades = (make, model) => ((D.grades || {})[make + '|' + model]) || [];
+  /* "1999–2005" or "2019 – now" */
+  AW.yrs = (v) => { const m = String((v && v.years) || '').match(/(\d{4})\s*[-–]\s*(\d{4})?/); return m ? (m[2] ? m[1] + '–' + m[2] : m[1] + ' – ' + (AW.nowWord || 'now')) : String((v && v.years) || ''); };
+  const y0 = (v) => { const m = String(v.years || '').match(/\d{4}/); return m ? +m[0] : 9999; };
+  /* one option of the "Year and engine" box: years · engine · chassis */
+  AW.vopt = (v) => v ? AW.vj(AW.yrs(v), v.engine, String(v.chassis || '').split(' / ')[0], v.drive === '4WD' && !/4WD/.test(v.engine) ? '4WD' : '', v.hidden ? (AW.oldWord || 'old list, please choose again') : '') : '';
+  /* the versions of one model for a picker, oldest first; a hidden old id the car still has is kept as the last option */
+  AW.vlist = (make, model, cur) => { const list = AW.variants().filter((v) => v.make === make && v.model === model).sort((a, b) => y0(a) - y0(b) || String(a.engine).localeCompare(String(b.engine), 'en', { numeric: true })); const c = cur && AW.variant(cur); if (c && c.hidden && AW.vx(cur).length > 1 && c.make === make && c.model === model) list.push(c); return list; };
   AW.makes = () => [...new Set(AW.variants().map((v) => v.make))].sort();
   AW.models = (make) => [...new Set(AW.variants().filter((v) => v.make === make).map((v) => v.model))].sort((x, y) => String(x).localeCompare(String(y), 'en', { numeric: true, sensitivity: 'base' }));
   AW.vj = (...xs) => xs.filter((x) => x != null && String(x).trim() !== '').join(' · ');
@@ -231,7 +250,7 @@
         if (r() < 0.55) {
           const ss = [pick(svcs, r)].concat(r() < 0.4 ? [pick(svcs, r)] : []);
           const lines = ss.map((s) => ({ kind: 'service', ref: s.id, name: s.name, qty: 1, price: s.price, cost: 0, minutes: s.minutes }));
-          const pp = stockParts.filter((p) => p.fits.includes(car.variantId)); if (pp.length && r() < 0.6) { const p = pick(pp, r); lines.push({ kind: 'part', ref: p.id, name: p.type + ' ' + p.number, qty: 1, price: AW.workshopPartPrice(p), shopPrice: p.price, cost: p.cost }); }
+          const pp = stockParts.filter((p) => AW.fitsCar(p, car.variantId)); if (pp.length && r() < 0.6) { const p = pick(pp, r); lines.push({ kind: 'part', ref: p.id, name: p.type + ' ' + p.number, qty: 1, price: AW.workshopPartPrice(p), shopPrice: p.price, cost: p.cost }); }
           const sub = sum(lines, (l) => l.price * l.qty), vat = set.vatOn ? Math.round(sub * set.vatRate / 100) : 0;
           const jid = uid('jo'); ino++; jno++;
           const inv = { id: uid('in'), no: 'INV-' + String(ino).padStart(4, '0'), kind: 'workshop', custId: c.id, name: c.name, plate: car.plate, lines, subtotal: sub, vat, total: sub + vat, cost: sum(lines, (l) => (l.cost || 0) * l.qty), payments: [{ method: pick(set.payMethods, r), amount: sub + vat, at }], at, jobId: jid, sample: true };
@@ -251,7 +270,7 @@
     live.forEach(([status, done], i) => {
       const c = custs[i + 1], car = c.cars[0], s = svcs[(i * 7 + 3) % svcs.length]; jno++;
       const lines = [{ kind: 'service', ref: s.id, name: s.name, qty: 1, price: s.price, cost: 0, minutes: s.minutes, approved: status === 'Waiting approval' ? null : true }];
-      const pp = stockParts.filter((p) => p.fits.includes(car.variantId)); if (pp.length) { const p = pp[0]; lines.push({ kind: 'part', ref: p.id, name: p.type + ' ' + p.number, qty: 1, price: AW.workshopPartPrice(p), shopPrice: p.price, cost: p.cost, approved: status === 'Waiting approval' ? null : true }); }
+      const pp = stockParts.filter((p) => AW.fitsCar(p, car.variantId)); if (pp.length) { const p = pp[0]; lines.push({ kind: 'part', ref: p.id, name: p.type + ' ' + p.number, qty: 1, price: AW.workshopPartPrice(p), shopPrice: p.price, cost: p.cost, approved: status === 'Waiting approval' ? null : true }); }
       const acc = s.minutes * 60000 * done;
       jobs.push({ id: uid('jo'), no: 'JOB-' + String(jno).padStart(4, '0'), custId: c.id, name: c.name, plate: car.plate, variantId: car.variantId, vehicle: car.make + ' ' + car.model, lines, tech: techs[i % 3].id, bay: set.bays[i % set.bays.length].id, status, timer: status === 'Working' ? { acc, run: true, startedAt: now - 60000 } : { acc, run: false }, inspection: { items: {}, notes: '' }, createdAt: now - 3 * 3600000, sample: true });
     });

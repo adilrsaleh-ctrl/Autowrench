@@ -47,9 +47,11 @@ label{font-size:13px;color:var(--mut);font-weight:500}
       </div>
       <div class="row2">
         <div class="f"><label for="pl">{{ $t('Plate number') }}</label><input id="pl" class="in plate" name="plate" maxlength="20" placeholder="T 123 ABC" value="{{ old('plate') }}" required>@error('plate')<div class="err">{{ $message }}</div>@enderror</div>
-        <div class="f"><label for="yr">{{ $t('Year') }} <span class="opt">({{ $t('optional') }})</span></label><input id="yr" class="in" name="year" inputmode="numeric" maxlength="4" placeholder="2012" value="{{ old('year') }}">@error('year')<div class="err">{{ $message }}</div>@enderror</div>
+        <div class="f"><label for="gr">{{ $t('Grade') }} <span class="opt">({{ $t('optional') }})</span></label><input id="gr" class="in" name="grade" maxlength="40" list="grl" placeholder="{{ $t('e.g. G, Sport') }}" value="{{ old('grade') }}"><datalist id="grl"></datalist></div>
       </div>
-      <div class="f"><label for="en">{{ $t('Engine') }} <span class="opt">({{ $t('optional') }})</span></label><input id="en" class="in" name="engine" maxlength="60" placeholder="1.5 1NZ-FE" value="{{ old('engine') }}"></div>
+      <div class="f"><label for="vr">{{ $t('Year and engine') }} <span class="opt">({{ $t('optional') }})</span></label><select id="vr" class="sel" name="variantId" data-old="{{ old('variantId') }}" disabled><option value="">{{ $t('Choose the model first') }}</option></select>
+        <div class="hint" id="vrh" style="font-size:12.5px;color:var(--mut,#6b6b6b);margin-top:6px">{{ $t('Each line is one version: the years it was made, the engine and the chassis code. It is on your registration card.') }}</div></div>
+      <div class="f" id="nlw" style="{{ old('variantId') === 'none' ? '' : 'display:none' }}"><label for="en">{{ $t('Type your car\'s year and engine') }}</label><input id="en" class="in" name="engine" maxlength="80" placeholder="{{ $t('e.g. 2012, 1.5 petrol 1NZ-FE') }}" value="{{ old('engine') }}"><div style="font-size:12.5px;color:var(--mut,#6b6b6b);margin-top:6px">{{ $t('We will add your car to the list.') }}</div></div>
       <p class="mut" style="font-size:13px;margin-top:16px">{{ $t('We send a 6-digit code by SMS to check your number.') }}</p>
       @unless ($smsOn)<div class="note">{{ $t('Registering online is not open yet. Please call or WhatsApp us.') }}</div>@endunless
       <button class="btn btn-gold" {{ $smsOn ? '' : 'disabled style=opacity:.5;cursor:not-allowed' }}>{{ $t('Send me a code') }}{!! $I['arrow'] !!}</button>
@@ -58,7 +60,18 @@ label{font-size:13px;color:var(--mut);font-weight:500}
     <script>
     (function(){var C=@json($cars, JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT);var mk=document.getElementById('mk'),md=document.getElementById('md'),first=@json($t('Choose'));
     function fill(){var list=C[mk.value]||[],want=md.getAttribute('data-old')||md.value;md.textContent='';var o=document.createElement('option');o.value='';o.textContent=mk.value?first:@json($t('Choose the make first'));md.appendChild(o);list.forEach(function(m){var x=document.createElement('option');x.textContent=m;if(m===want)x.selected=true;md.appendChild(x);});md.setAttribute('data-old','');}
-    mk.addEventListener('change',fill);fill();})();
+    var vr=document.getElementById('vr'),gl=document.getElementById('grl'),nlw=document.getElementById('nlw'),L={!! json_encode(['choose' => $t('Choose the model first'), 'notsure' => $t('Not sure'), 'none' => $t('My car is not in the list'), 'now' => $t('now'), 'wait' => $t('Loading…')], JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE) !!};
+    function opt(v,t){var o=document.createElement('option');o.value=v;o.textContent=t;return o;}
+    function vers(){var want=vr.getAttribute('data-old')||vr.value;vr.textContent='';gl.textContent='';nlw.style.display=want==='none'?'':'none';
+      if(!mk.value||!md.value){vr.appendChild(opt('',L.choose));vr.disabled=true;return;}
+      vr.appendChild(opt('',L.wait));vr.disabled=true;
+      fetch('/cars/versions?make='+encodeURIComponent(mk.value)+'&model='+encodeURIComponent(md.value),{headers:{Accept:'application/json'}}).then(function(r){return r.json();}).then(function(j){
+        vr.textContent='';vr.appendChild(opt('',L.notsure));(j.versions||[]).forEach(function(x){var o=opt(x[0],String(x[1]).replace(' \u2013 now',' \u2013 '+L.now));if(x[0]===want)o.selected=true;vr.appendChild(o);});
+        var n=opt('none',L.none);if(want==='none')n.selected=true;vr.appendChild(n);vr.disabled=false;vr.setAttribute('data-old','');
+        (j.grades||[]).forEach(function(g){gl.appendChild(opt(g,''));});
+      }).catch(function(){vr.textContent='';vr.appendChild(opt('',L.notsure));vr.appendChild(opt('none',L.none));vr.disabled=false;});}
+    vr.addEventListener('change',function(){nlw.style.display=vr.value==='none'?'':'none';if(vr.value==='none')document.getElementById('en').focus();});
+    mk.addEventListener('change',function(){fill();vers();});md.addEventListener('change',vers);fill();vers();})();
     </script>
   @else
     <h1>{{ $t('Enter the code') }}</h1><p class="mut">{{ $t('We sent a code by SMS to :phone. It works for 10 minutes.', ['phone' => $phone]) }}</p>

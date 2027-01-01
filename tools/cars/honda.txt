@@ -1,0 +1,570 @@
+!Honda
+@Fit
+#GD
+2001-2007|GD1|1.3 petrol L13A
+2001-2007|GD2|1.3 petrol L13A 4WD
+2002-2007|GD3|1.5 petrol L15A
+2002-2007|GD4|1.5 petrol L15A 4WD
+#GE / GP
+2007-2013|GE6|1.3 petrol L13A
+2007-2013|GE7|1.3 petrol L13A 4WD
+2007-2013|GE8|1.5 petrol L15A
+2007-2013|GE9|1.5 petrol L15A 4WD
+2010-2013|GP1|1.3 hybrid LDA
+2012-2013|GP4|1.5 hybrid LEA (RS)
+#GK / GP
+2013-2020|GK3|1.3 petrol L13B
+2013-2020|GK4|1.3 petrol L13B 4WD
+2013-2020|GK5|1.5 petrol L15B
+2013-2020|GK6|1.5 petrol L15B 4WD
+2013-2020|GP5|1.5 hybrid LEB
+2013-2020|GP6|1.5 hybrid LEB 4WD
+#GR / GS
+2020-|GR1|1.3 petrol L13B
+2020-|GR2|1.3 petrol L13B 4WD
+2020-|GR3|1.5 e:HEV hybrid LEB
+2020-|GR4|1.5 e:HEV hybrid LEB 4WD
+2022-|GS4|1.5 petrol L15Z (RS)
+grades: 13G, 15X, RS, Hybrid, Home, Luxe, Crosstar
+@Fit Hybrid
+#GP1 / GP4
+2010-2013|GP1|1.3 hybrid LDA
+2012-2013|GP4|1.5 hybrid LEA
+#GP5 / GP6
+2013-2020|GP5|1.5 hybrid LEB
+2013-2020|GP6|1.5 hybrid LEB 4WD
+grades: Base, L Package, S Package, F Package
+@Fit Aria
+#GD6 / GD8
+2002-2009|GD6|1.3 petrol L13A
+2002-2009|GD7|1.3 petrol L13A 4WD
+2002-2009|GD8|1.5 petrol L15A
+2002-2009|GD9|1.5 petrol L15A 4WD
+grades: 1.3A, 1.5W
+@Fit Shuttle
+#GG / GP2
+2011-2015|GG7|1.5 petrol L15A
+2011-2015|GG8|1.5 petrol L15A 4WD
+2011-2015|GP2|1.3 hybrid LDA
+grades: 15X, 15C, Hybrid
+@Shuttle
+#GK8 / GP7
+2015-2022|GK8|1.5 petrol L15B
+2015-2022|GK9|1.5 petrol L15B 4WD
+2015-2022|GP7|1.5 hybrid LEB
+2015-2022|GP8|1.5 hybrid LEB 4WD
+grades: G, Hybrid, Hybrid X, Hybrid Z
+@Jazz
+#GD
+2001-2008|GD1 / GD3|1.2-1.4 petrol L12A / L13A
+#GE
+2008-2015|GE6 / GE8|1.2-1.4 petrol L12B / L13Z
+2011-2015|GP1|1.3 hybrid LDA
+#GK
+2015-2020|GK3 / GK5|1.3-1.5 petrol L13B / L15B
+#GR
+2020-|GR3|1.5 e:HEV hybrid LEB
+grades: S, SE, EX, Crosstar
+@CR-V
+#RD1
+1995-2001|RD1|2.0 petrol B20B
+1995-2001|RD2|2.0 petrol B20B 2WD
+#RD4 / RD5
+2001-2006|RD4|2.0 petrol K20A
+2001-2006|RD5|2.0 petrol K20A 4WD
+2001-2006|RD7|2.4 petrol K24A
+2004-2006|RE CTDi|2.2 diesel N22A
+#RE
+2006-2012|RE3|2.4 petrol K24A 2WD
+2006-2012|RE4|2.4 petrol K24A 4WD
+2006-2012|RE5 / RE7|2.0 petrol R20A
+2007-2012|RE6|2.2 diesel N22A
+#RM
+2012-2018|RM1|2.0 petrol R20A
+2012-2018|RM4|2.4 petrol K24Z / K24W
+2012-2018|RM D|1.6-2.2 diesel N16A / N22B
+#RW / RT
+2017-2022|RW1|1.5 turbo petrol L15B
+2017-2022|RW2|1.5 turbo petrol L15B 4WD
+2017-2022|RT5 / RT6|2.0 hybrid LFB
+2017-2022|RW 2.4|2.4 petrol K24W
+#RS
+2022-|RS|1.5 turbo petrol L15B
+2022-|RS Hybrid|2.0 e:HEV hybrid LFB
+grades: LX, EX, EX-L, Touring, Hybrid, Black Edition
+@CR-V Hybrid
+#RT
+2018-2022|RT5|2.0 hybrid LFB
+2018-2022|RT6|2.0 hybrid LFB 4WD
+#RS
+2022-|RS5 / RS6|2.0 e:HEV hybrid LFB
+grades: EX, EX Masterpiece, Sport Touring
+@Accord
+#CB / CD
+1989-1997|CB3 / CD3|2.0-2.2 petrol F20A / F22B
+#CF / CG / CL
+1997-2002|CF4 / CG5|2.0-2.3 petrol F20B / F23A
+1997-2002|CG1 / CG2|3.0 petrol J30A V6
+#CL / CM
+2002-2008|CL7 / CL8|2.0 petrol K20A
+2002-2008|CL9 / CM2|2.4 petrol K24A
+2002-2008|CM6|3.0 petrol J30A V6
+2004-2008|CN1|2.2 diesel N22A
+#CU / CW
+2008-2013|CU1|2.0 petrol R20A
+2008-2013|CU2 / CW2|2.4 petrol K24Z
+2008-2013|CP2 / CS1|3.5 petrol J35Z V6
+2008-2013|CU3|2.2 diesel N22B
+#CR
+2013-2017|CR1|2.4 petrol K24W
+2013-2017|CR2|3.5 petrol J35Y V6
+2013-2017|CR6 / CR7|2.0 hybrid LFA
+#CV
+2017-2022|CV1|1.5 turbo petrol L15B
+2017-2022|CV2|2.0 turbo petrol K20C
+2017-2022|CV3|2.0 hybrid LFB
+#CY
+2022-|CY|1.5 turbo petrol L15B / 2.0 e:HEV hybrid LFB
+grades: LX, EX, EX-L, Sport, Touring, Euro R, Type S, Hybrid
+@Acty
+#HA / HH
+1988-1999|HA3 / HA4|0.66 petrol E07A
+#HA6 / HH5
+1999-2021|HA6 / HA7|0.66 petrol E07Z
+1999-2021|HH5 / HH6|0.66 petrol E07Z (van)
+grades: Truck, Van, SDX, Town
+@Airwave
+#GJ
+2005-2010|GJ1|1.5 petrol L15A
+2005-2010|GJ2|1.5 petrol L15A 4WD
+grades: G, L, ST
+@Amaze
+#DF
+2013-2018|DF|1.2 petrol L12B / 1.5 diesel N15A
+#DF2
+2018-|DF2|1.2 petrol L12B / 1.5 diesel N15A
+grades: E, S, V, VX
+@Ascot
+#CB / CE
+1989-1997|CB1 / CE4|2.0-2.5 petrol F20A / G25A
+grades: FBX, FTBi
+@Avancier
+#TA
+1999-2003|TA1 / TA2|2.3 petrol F23A
+1999-2003|TA3 / TA4|3.0 petrol J30A V6
+#TC (China)
+2016-|TC|2.0 turbo petrol K20C
+grades: 2.3L, 3.0V, Premium
+@Beat
+#PP1
+1991-1996|PP1|0.66 petrol E07A
+grades: Standard, Version F
+@BR-V
+#DG
+2015-|DG1|1.5 petrol L15Z
+#DG2
+2021-|DG2|1.5 petrol L15ZF
+grades: S, E, V, Prestige
+@Brio
+#DD / DD1
+2011-2018|DD1|1.2 petrol L12B
+2016-2018|DD1 1.3|1.3 petrol L13Z
+#DD2
+2018-|DD2|1.2 petrol L12B
+grades: S, E, V, RS, Satya
+@Capa
+#GA4 / GA6
+1998-2002|GA4|1.5 petrol D15B
+1998-2002|GA6|1.5 petrol D15B 4WD
+grades: A, B
+@City
+#GD / GM / GN
+2002-2008|GD6 / GD8|1.3-1.5 petrol L13A / L15A
+#GM2 / GM3
+2008-2014|GM2 / GM3|1.3-1.5 petrol L13A / L15A
+#GM6
+2014-2020|GM6|1.5 petrol L15Z / 1.5 diesel N15A
+#GN
+2020-|GN|1.5 petrol L15ZF / 1.0 turbo P10A / 1.5 e:HEV
+grades: S, E, V, VX, ZX, RS, Hybrid
+@Civic
+#EG
+1991-1995|EG3 / EG4|1.3-1.5 petrol D13B / D15B
+1991-1995|EG6|1.6 petrol B16A (SiR)
+#EK / EJ
+1995-2000|EK2 / EK3|1.3-1.5 petrol D13B / D15B
+1995-2000|EK4|1.6 petrol B16A
+1995-2000|EK9|1.6 petrol B16B (Type R)
+#EU / ES / EP
+2000-2005|EU1 / ES1|1.5 petrol D15B
+2000-2005|EU3 / EU4|1.7 petrol D17A
+2000-2005|ES9|1.3 hybrid LDA
+2001-2005|EP3|2.0 petrol K20A (Type R)
+#FD / FK
+2005-2011|FD1|1.8 petrol R18A
+2005-2011|FD2|2.0 petrol K20A (Type R)
+2005-2011|FD3|1.3 hybrid LDA
+2005-2011|FK1 / FN1|1.4-1.8 petrol L13Z / R18A
+#FB / FK
+2011-2015|FB2|1.8 petrol R18Z
+2011-2015|FB3|1.8 petrol R18Z (hatch)
+2011-2015|FB4|1.5 hybrid LEA
+2011-2015|FB6|2.4 petrol K24Z (Si)
+#FC / FK
+2015-2021|FC1|2.0 petrol K20C2
+2015-2021|FC5|1.5 turbo petrol L15B
+2015-2021|FK7|1.5 turbo petrol L15B (hatch)
+2015-2021|FK8|2.0 turbo petrol K20C1 (Type R)
+#FE / FL
+2021-|FE1|2.0 petrol K20C2
+2021-|FL1|1.5 turbo petrol L15B
+2021-|FL4|2.0 e:HEV hybrid LFC
+2022-|FL5|2.0 turbo petrol K20C1 (Type R)
+grades: LX, EX, Sport, Si, RS, Type R, Hybrid
+@Civic Type R
+#EK9
+1997-2000|EK9|1.6 petrol B16B
+#EP3 / FD2 / FN2
+2001-2011|EP3 / FD2 / FN2|2.0 petrol K20A / K20Z
+#FK2
+2015-2017|FK2|2.0 turbo petrol K20C1
+#FK8
+2017-2021|FK8|2.0 turbo petrol K20C1
+#FL5
+2022-|FL5|2.0 turbo petrol K20C1
+grades: Type R, Limited Edition, GT
+@Concerto
+#HW / MA
+1988-1995|HW / MA|1.5-1.6 petrol D15B / D16A
+grades: JX, JXi
+@CR-Z
+#ZF1 / ZF2
+2010-2016|ZF1 / ZF2|1.5 hybrid LEA
+grades: Alpha, Beta, Mugen
+@Crossroad
+#RT
+2007-2010|RT1|1.8 petrol R18A
+2007-2010|RT2|1.8 petrol R18A 4WD
+2007-2010|RT3 / RT4|2.0 petrol R20A
+grades: 18L, 18X, 20X
+@Domani
+#MA / MB
+1992-2000|MA4 / MB3|1.5-1.6 petrol D15B / D16A
+1992-2000|MB5|1.8 petrol B18B
+grades: Ti, Si, Li
+@e:Ny1
+#e:N
+2023-|e:Ny1|Electric, 68.8 kWh battery
+grades: Elegance, Advance
+@Edix
+#BE
+2004-2009|BE1|1.7 petrol D17A
+2004-2009|BE3|2.0 petrol K20A
+2004-2009|BE4|2.4 petrol K24A
+grades: 17X, 20X, 24S
+@Element
+#YH
+2002-2011|YH2|2.4 petrol K24A
+grades: DX, LX, EX, SC
+@Elevate
+#DG3
+2023-|DG3|1.5 petrol L15ZF
+grades: SV, V, VX, ZX
+@WR-V
+#DG3 / GG
+2016-|WR-V|1.2-1.5 petrol L12B / L15ZF
+grades: S, VX, Z
+@Elysion
+#RR
+2004-2013|RR1|2.4 petrol K24A
+2004-2013|RR2|2.4 petrol K24A 4WD
+2004-2013|RR5|3.0-3.5 petrol J30A / J35A V6
+grades: G, X, Prestige
+@Freed
+#GB3 / GB4 / GP3
+2008-2016|GB3|1.5 petrol L15A
+2008-2016|GB4|1.5 petrol L15A 4WD
+2011-2016|GP3|1.5 hybrid LEA
+#GB5 / GB6 / GB7 / GB8
+2016-2024|GB5|1.5 petrol L15B
+2016-2024|GB6|1.5 petrol L15B 4WD
+2016-2024|GB7|1.5 hybrid LEB
+2016-2024|GB8|1.5 hybrid LEB 4WD
+#GT
+2024-|GT|1.5 e:HEV hybrid LEC / 1.5 petrol L15Z
+grades: G, B, Hybrid, Spike, Crosstar, Air
+@Grace
+#GM4 / GM5 / GM9
+2014-2020|GM4|1.5 hybrid LEB
+2014-2020|GM5|1.5 hybrid LEB 4WD
+2015-2020|GM6 / GM9|1.5 petrol L15B
+grades: DX, LX, EX, Hybrid
+@Horizon
+#UBS
+1994-1999|UBS25|3.2 petrol 6VD1 (Isuzu)
+1994-1999|UBS69|3.1 diesel 4JG2 (Isuzu)
+grades: Standard
+@HR-V
+#GH
+1998-2006|GH1 / GH2|1.6 petrol D16A
+1998-2006|GH3 / GH4|1.6 petrol D16A (5-door)
+#RU
+2014-2021|RU1 / RU2|1.5-1.8 petrol L15B / R18Z
+2014-2021|RU3 / RU4|1.5 hybrid LEB
+#RV
+2021-|RV|1.5 petrol L15ZF / 1.5 e:HEV hybrid LEC / 2.0 petrol
+grades: S, E, RS, EX, Hybrid
+@Vezel
+#RU
+2013-2021|RU1|1.5 petrol L15B
+2013-2021|RU2|1.5 petrol L15B 4WD
+2013-2021|RU3|1.5 hybrid LEB
+2013-2021|RU4|1.5 hybrid LEB 4WD
+2019-2021|RU1 Turbo|1.5 turbo petrol L15C (Touring)
+#RV
+2021-|RV3|1.5 petrol L15Z
+2021-|RV5|1.5 e:HEV hybrid LEC
+2021-|RV6|1.5 e:HEV hybrid LEC 4WD
+grades: G, X, Z, RS, Hybrid, Touring, PLaY
+@ZR-V
+#RZ
+2023-|RZ3 / RZ4|1.5 turbo petrol L15C
+2023-|RZ5 / RZ6|2.0 e:HEV hybrid LFA
+grades: X, Z, e:HEV Z
+@Insight
+#ZE1
+1999-2006|ZE1|1.0 hybrid ECA
+#ZE2 / ZE3
+2009-2014|ZE2|1.3 hybrid LDA
+2011-2014|ZE3|1.5 hybrid LEA
+#ZE4
+2018-2022|ZE4|1.5 hybrid LEB
+grades: G, L, LS, EX, Touring
+@Insight Hybrid
+#ZE2 / ZE3
+2009-2014|ZE2|1.3 hybrid LDA
+2011-2014|ZE3|1.5 hybrid LEA
+grades: G, L, LS, XL
+@Inspire
+#UA / UC
+1995-2007|UA1 / UA2|2.5 petrol G25A / J25A V6
+1998-2003|UA4 / UA5|2.5-3.2 petrol J25A / J32A V6
+2003-2007|UC1|3.0 petrol J30A V6
+#CP3
+2007-2012|CP3|3.5 petrol J35A V6
+#CR
+2018-2022|CV / CR|2.0 hybrid LFA / 1.5 turbo L15B
+grades: 30TL, 35iL, Type S
+@Integra
+#DA / DB / DC
+1989-2001|DB6 / DB8|1.8 petrol B18B / B18C
+1989-2001|DC2|1.8 petrol B18C (Type R)
+#DC5
+2001-2006|DC5|2.0 petrol K20A
+#DE4 / DE5 (China / Acura)
+2022-|DE4 / DE5|1.5 turbo petrol L15B / 2.0 turbo K20C
+grades: LS, GS, Type R, Type S
+@Jade
+#FR
+2015-2020|FR4|1.5 hybrid LEB
+2015-2020|FR5|1.5 turbo petrol L15B
+grades: Hybrid X, RS, G
+@Lagreat
+#RL1
+1999-2004|RL1|3.5 petrol J35A V6
+grades: Standard
+@Legend
+#KA
+1990-1996|KA7 / KA8|3.2 petrol C32A V6
+#KA9
+1996-2004|KA9|3.5 petrol C35A V6
+#KB
+2004-2012|KB1 / KB2|3.5-3.7 petrol J35A / J37A V6
+#KC
+2014-2022|KC2|3.5 hybrid JNB V6 (SH-AWD)
+grades: SH-AWD, Hybrid EX, Hybrid Ex Elite
+@Life
+#JA / JB
+1997-2008|JB1 / JB2|0.66 petrol E07Z / P07A
+#JC / JB5
+2008-2014|JC1|0.66 petrol P07A
+2008-2014|JC2|0.66 petrol P07A 4WD
+grades: C, G, Diva, Pastel
+@Logo
+#GA3
+1996-2001|GA3|1.3 petrol D13B
+grades: G, L, TS
+@MDX
+#YD1
+2000-2006|YD1|3.5 petrol J35A V6
+#YD2
+2006-2013|YD2|3.7 petrol J37A V6
+#YD3 / YD4
+2013-2020|YD3 / YD4|3.5 petrol J35Y V6
+#YD5 / YD6
+2021-|YD5 / YD6|3.5 petrol J35Y V6 / 3.0 turbo J30AC
+grades: Base, Technology, Advance, A-Spec, Type S
+@Mobilio
+#GB1 / GB2
+2001-2008|GB1|1.5 petrol L15A
+2001-2008|GB2|1.5 petrol L15A 4WD
+#DD4 (Asia)
+2014-2021|DD4|1.5 petrol L15Z
+grades: A, W, Spike, E, S, RS
+@N-Box
+#JF1 / JF2
+2011-2017|JF1|0.66 petrol S07A
+2011-2017|JF2|0.66 petrol S07A 4WD
+#JF3 / JF4
+2017-2023|JF3|0.66 petrol S07B
+2017-2023|JF4|0.66 petrol S07B 4WD
+#JF5 / JF6
+2023-|JF5 / JF6|0.66 petrol S07B
+grades: G, L, Custom, Turbo, Slash
+@N-One
+#JG1 / JG2
+2012-2020|JG1 / JG2|0.66 petrol S07A
+#JG3 / JG4
+2020-|JG3 / JG4|0.66 petrol S07B
+grades: Original, Premium, RS
+@N-Van
+#JJ1 / JJ2
+2018-|JJ1 / JJ2|0.66 petrol S07B
+grades: G, L, +Style
+@N-WGN
+#JH1 / JH2
+2013-2019|JH1 / JH2|0.66 petrol S07A
+#JH3 / JH4
+2019-|JH3 / JH4|0.66 petrol S07B
+grades: G, L, Custom
+@Odyssey
+#RA1 / RA3
+1994-1999|RA1 / RA2|2.2 petrol F22B
+1997-1999|RA5|3.0 petrol J30A V6
+#RA6 / RA8
+1999-2003|RA6 / RA7|2.3 petrol F23A
+1999-2003|RA8 / RA9|3.0 petrol J30A V6
+#RB1 / RB2
+2003-2008|RB1|2.4 petrol K24A
+2003-2008|RB2|2.4 petrol K24A 4WD
+#RB3 / RB4
+2008-2013|RB3|2.4 petrol K24A
+2008-2013|RB4|2.4 petrol K24A 4WD
+#RC
+2013-2022|RC1|2.4 petrol K24W
+2013-2022|RC2|2.4 petrol K24W 4WD
+2016-2022|RC4|2.0 hybrid LFA
+#RL (North America)
+1999-2017|RL1 / RL3 / RL5|3.5 petrol J35A / J35Z V6
+2017-|RL6|3.5 petrol J35Y V6
+grades: G, M, Absolute, Hybrid, Touring, Elite
+@Orthia
+#EL
+1996-2002|EL1 / EL2|1.8-2.0 petrol B18B / B20B
+grades: GX, MX
+@Partner
+#EY / GJ
+1996-2010|EY7 / EY8|1.5-1.6 petrol D15B / D16A
+2006-2010|GJ3 / GJ4|1.5 petrol L15A
+grades: EL, GL
+@Passport
+#YF
+2019-|YF7 / YF8|3.5 petrol J35Y V6
+grades: Sport, EX-L, TrailSport, Elite
+@Pilot
+#YF1 / YF2
+2002-2008|YF1 / YF2|3.5 petrol J35A V6
+#YF3 / YF4
+2008-2015|YF3 / YF4|3.5 petrol J35Z V6
+#YF5 / YF6
+2015-2022|YF5 / YF6|3.5 petrol J35Y V6
+#YG
+2022-|YG|3.5 petrol J35Y V6
+grades: LX, EX, EX-L, Touring, Elite, TrailSport
+@Prelude
+#BB
+1991-2001|BB1 / BB4|2.2 petrol H22A
+1991-2001|BB6|2.2 petrol H22A (Type S)
+grades: Si, Si VTEC, SiR, Type S
+@Rafaga
+#CE
+1993-1998|CE4 / CE5|2.0-2.5 petrol G20A / G25A
+grades: S, G
+@Ridgeline
+#YK1
+2005-2014|YK1|3.5 petrol J35A V6
+#YK2 / YK3
+2016-|YK2 / YK3|3.5 petrol J35Y V6
+grades: RT, RTS, RTL, Sport, Black Edition
+@S660
+#JW5
+2015-2022|JW5|0.66 turbo petrol S07A
+grades: Alpha, Beta, Modulo X
+@S2000
+#AP1 / AP2
+1999-2009|AP1|2.0 petrol F20C
+2004-2009|AP2|2.2 petrol F22C
+grades: Standard, Type S
+@Saber
+#UA
+1995-2003|UA1 / UA2 / UA4|2.5-3.2 petrol G25A / J25A / J32A
+grades: 25B, 32S
+@Stepwgn
+#RF1 / RF2
+1996-2001|RF1|2.0 petrol B20B
+1996-2001|RF2|2.0 petrol B20B 4WD
+#RF3 / RF4 / RF5
+2001-2005|RF3|2.0 petrol K20A
+2001-2005|RF4|2.0 petrol K20A 4WD
+2003-2005|RF5|2.4 petrol K24A
+#RG
+2005-2009|RG1|2.0 petrol K20A
+2005-2009|RG2|2.0 petrol K20A 4WD
+2005-2009|RG3 / RG4|2.4 petrol K24A
+#RK
+2009-2015|RK1|2.0 petrol R20A
+2009-2015|RK2|2.0 petrol R20A 4WD
+#RP
+2015-2022|RP1|1.5 turbo petrol L15B
+2015-2022|RP2|1.5 turbo petrol L15B 4WD
+2017-2022|RP5|2.0 hybrid LFA
+#RP6 / RP8
+2022-|RP6|1.5 turbo petrol L15C
+2022-|RP8|2.0 e:HEV hybrid LFA
+grades: G, L, Spada, Air, Hybrid
+@Stepwgn Spada
+#RG / RK
+2005-2015|RG1 / RK5|2.0 petrol K20A / R20A
+2005-2015|RG3 / RK6|2.4 petrol K24A
+#RP
+2015-2022|RP3 / RP4|1.5 turbo petrol L15B
+2017-2022|RP5|2.0 hybrid LFA
+#RP7 / RP8
+2022-|RP7|1.5 turbo petrol L15C
+2022-|RP8|2.0 e:HEV hybrid LFA
+grades: Z, Cool Spirit, Hybrid G-EX
+@Stream
+#RN1 / RN3
+2000-2006|RN1|1.7 petrol D17A
+2000-2006|RN2|1.7 petrol D17A 4WD
+2000-2006|RN3|2.0 petrol K20A
+#RN6 / RN8
+2006-2014|RN6|1.8 petrol R18A
+2006-2014|RN7|1.8 petrol R18A 4WD
+2006-2014|RN8|2.0 petrol R20A
+grades: X, RSZ, ZS
+@Torneo
+#CF3 / CL1
+1997-2002|CF3 / CF4|1.8-2.0 petrol F18B / F20B
+1997-2002|CL1|2.2 petrol H22A (Euro R)
+grades: VTS, SiR-T, Euro R
+@Vamos
+#HM1 / HM2
+1999-2018|HM1|0.66 petrol E07Z
+1999-2018|HM2|0.66 petrol E07Z 4WD
+grades: G, L, Hobio
+@Zest
+#JE1 / JE2
+2006-2012|JE1|0.66 petrol P07A
+2006-2012|JE2|0.66 petrol P07A 4WD
+grades: G, W, Spark, Sports

@@ -12,12 +12,12 @@
 
   /* =================== MATCH WITH: make > model > variants =================== */
   AW.matchModal = (part, onDone) => {
-    const sel = new Set(part.fits || []); const st = { makes: new Set(), models: new Set(), eng: '' };
+    const sel = new Set((part.fits || []).flatMap(AW.vx)); /* old merged ids show as the new lines they became */ const st = { makes: new Set(), models: new Set(), eng: '' };
     [...sel].map(AW.variant).filter(Boolean).forEach((v) => { st.makes.add(v.make); st.models.add(v.make + '|' + v.model); });
     const key = (mk, md) => mk + '|' + md;
     const engCodes = (e) => (String(e || '').match(/\b(?:\d[A-Z]{1,3}(?:-[A-Z]{1,5})?|[A-Z]{1,4}\d{1,3}[A-Z]{0,4}(?:-[A-Z]{1,5})?)\b/g) || []).filter((c) => /[A-Z]/.test(c) && c.length >= 3);
     const engOk = (v) => !st.eng || engCodes(v.engine).includes(st.eng);
-    const vsOf = (k) => { const [mk, md] = k.split('|'); return AW.variants().filter((v) => v.make === mk && v.model === md); };
+    const vsOf = (k) => { const [mk, md] = k.split('|'); return AW.vlist(mk, md); };
     const draw = () => {
       const makes = AW.makes(); const chosenMakes = makes.filter((m) => st.makes.has(m));
       const models = [...st.models].filter((k) => st.makes.has(k.split('|')[0]));
@@ -180,7 +180,7 @@
     render: (r) => {
       const s = ui('cm', { make: 'Toyota', model: 'Vitz', vid: '', vin: '' });
       const models = AW.models(s.make); if (!s.model || !models.includes(s.model)) s.model = models[0] || '';
-      const vs = AW.variants().filter((v) => v.make === s.make && v.model === s.model); if (!vs.find((v) => v.id === s.vid)) s.vid = (vs[0] || {}).id || '';
+      const vs = AW.vlist(s.make, s.model); if (!vs.find((v) => v.id === s.vid)) s.vid = (vs[0] || {}).id || '';
       const v = AW.variant(s.vid); const ps = v ? AW.partsFor(v.id) : [];
       const byG = {}; ps.forEach((p) => (byG[p.group || 'Other'] = byG[p.group || 'Other'] || []).push(p));
       const counts = (vv) => AW.partsFor(vv.id).length;
