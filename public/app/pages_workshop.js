@@ -19,6 +19,12 @@
   AW.ring = (pct, size, label) => `<div class="ring" style="--p:${pct};width:${size}px;height:${size}px"><div><b class="num">${label != null ? label : pct + '%'}</b></div></div>`;
 
   /* ---------- shared: status badge ---------- */
+  /* ask for a free bay when the wanted one is in use; resolves bay id, '' (wait) or null (cancel) */
+  AW.pickBayModal = (msg, svcIds, alt) => new Promise((res) => {
+    let done = false; const fin = (v) => { if (done) return; done = true; AW.closeModal(); res(v); };
+    const ok = AW.baysForServices(svcIds).filter((b) => !AW.bayJob(b));
+    AW.modal(AW.mhead('The bay is in use', msg) + `<label class="field"><span>Put the car in</span><select class="in" data-pb>${ok.map((b) => `<option value="${b}" ${b === alt ? 'selected' : ''}>${esc(AW.bayName(b))}</option>`).join('')}<option value="" ${ok.length ? '' : 'selected'}>Waiting, no bay yet</option></select></label><div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn line" data-pbx>Cancel</button><button class="btn dark" data-pbok>Continue</button></div>`, { nofocus: true, onclose: () => fin(null), bind: (m) => { m.querySelector('[data-pbx]').onclick = () => fin(null); m.querySelector('[data-pbok]').onclick = () => fin(m.querySelector('[data-pb]').value); } });
+  });
   AW.statusBadge = (s) => { const cls = { 'Working': 'gold', 'Ready': 'ink', 'Released': 'line', 'Waiting parts': 'warn', 'Waiting approval': 'warn', 'Requested': 'warn', 'Cancelled': 'line', 'Paid': 'ink', 'Unpaid': 'warn', 'Part paid': 'warn', 'Pending': 'warn', 'Partly received': 'warn', 'Received': 'ink', 'Ordered': 'warn', 'Arrived': 'gold', 'Collected': 'ink', 'Approved': 'gold', 'Open': 'gold', 'Sold': 'ink', 'Ready to send': 'warn', 'Part sent': 'warn', 'Sent': 'ink', 'Skipped': 'line' }[s] || ''; return `<span class="badge ${cls}">${esc(s)}</span>`; };
 
   /* ---------- vehicle picker (make > model > variant) ---------- */
@@ -60,7 +66,8 @@
         const slots = kind === 'booking' ? AW.freeSlots(st.date, st.svc) : [];
         if (kind === 'booking' && (st.start == null || !slots.includes(st.start))) st.start = slots[0] != null ? slots[0] : null;
         const bayOk = AW.baysForServices(st.svc);
-        if (!st.bay || !bayOk.includes(st.bay)) st.bay = kind === 'booking' && st.start != null ? AW.pickBay(st.svc, st.date, st.start, mins) || bayOk[0] : bayOk[0];
+        if (kind === 'job') { if (st.bay !== 'none' && (!st.bay || !bayOk.includes(st.bay) || AW.bayJob(st.bay))) st.bay = AW.freeBayFor(st.svc) || 'none'; }
+        else if (!st.bay || !bayOk.includes(st.bay)) st.bay = st.start != null ? AW.pickBay(st.svc, st.date, st.start, mins) || bayOk[0] : bayOk[0];
         if (!st.tech) st.tech = (kind === 'booking' && st.start != null ? AW.pickTech(st.date, st.start, mins) : '') || (AW.techs()[0] || {}).id || '';
         h += `<div class="card cream" style="padding:14px;margin-bottom:14px"><div class="row"><span class="av">${esc(AW.initials(c.name))}</span><div class="grow"><b>${esc(c.name)}</b><div class="tiny muted">${esc(c.phone || '')}</div></div>${preset && preset.custId ? '' : `<button class="btn ghost sm" data-chg>Change</button>`}</div>
           <div class="row wrap" style="margin-top:12px;gap:6px">${(c.cars || []).map((x, i) => `<button class="chip ${i === st.carIdx && !st.addCar ? 'on' : ''}" data-car="${i}">${icon('car', 14)} ${esc(AW.carLabel(x))}</button>`).join('')}${st.addCar ? '' : `<button class="btn line sm" data-addcar>${icon('plus', 14)} Add new car</button>`}</div>
@@ -71,7 +78,7 @@
           <div class="row tiny muted" style="margin-bottom:12px"><span class="grow">${chosen.length} chosen · about ${AW.fmtMin(mins)}</span><b class="num" style="color:var(--ink);font-size:14px">${tzs(sum(chosen, (s) => s.price))}</b></div>
           <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px">
             ${kind === 'booking' ? `<label class="field"><span>Day</span><input class="in" type="date" data-date value="${st.date}" min="${AW.today()}"></label><label class="field"><span>Free times</span><select class="in" data-start>${slots.map((h) => `<option value="${h}" ${h === st.start ? 'selected' : ''}>${AW.hhmm(h)}</option>`).join('') || '<option value="">No free time this day</option>'}</select></label>` : ''}
-            <label class="field"><span>Bay</span><select class="in" data-bay>${AW.bays().map((b) => `<option value="${b.id}" ${b.id === st.bay ? 'selected' : ''} ${bayOk.includes(b.id) ? '' : 'disabled'}>${esc(b.name)}${bayOk.includes(b.id) ? '' : ' (not for these services)'}</option>`).join('')}</select></label>
+            <label class="field"><span>Bay</span><select class="in" data-bay>${AW.bays().map((b) => { const used = kind === 'job' && AW.bayJob(b.id); const ok = bayOk.includes(b.id) && !used; return `<option value="${b.id}" ${b.id === st.bay ? 'selected' : ''} ${ok ? '' : 'disabled'}>${esc(b.name)}${used ? ` (in use: ${esc(used.plate || used.no)})` : bayOk.includes(b.id) ? '' : ' (not for these services)'}</option>`; }).join('')}${kind === 'job' ? `<option value="none" ${st.bay === 'none' ? 'selected' : ''}>Waiting, no bay yet</option>` : ''}</select>${kind === 'job' && st.bay === 'none' ? `<div class="tiny muted" style="margin-top:4px">${bayOk.length && bayOk.every((b) => AW.bayJob(b)) ? 'All bays for these services are in use.' : ''} The car waits. Give it a bay on the job card when one is free.</div>` : ''}</label>
             <label class="field"><span>Referred by a fundi? (code or phone)</span><input class="in" data-fq value="${esc(st.fundiQ || '')}" placeholder="e.g. FD1002 (optional)"></label>
             <label class="field"><span>Technician</span><select class="in" data-tech><option value="">Not assigned</option>${AW.techs().map((t) => `<option value="${t.id}" ${t.id === st.tech ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select></label>
           </div>
@@ -112,7 +119,7 @@
       box.querySelectorAll('[data-svc]').forEach((b) => (b.onchange = () => { const id = b.dataset.svc; st.svc = b.checked ? st.svc.concat(id) : st.svc.filter((x) => x !== id); st.bay = ''; paint(); }));
       const dt = box.querySelector('[data-date]'); if (dt) dt.onchange = () => { st.date = dt.value || AW.today(); st.start = null; st.bay = ''; paint(); };
       const sl = box.querySelector('[data-start]'); if (sl) sl.onchange = () => { st.start = Number(sl.value); st.bay = ''; st.tech = ''; paint(); };
-      const by_ = box.querySelector('[data-bay]'); if (by_) by_.onchange = () => { st.bay = by_.value; };
+      const by_ = box.querySelector('[data-bay]'); if (by_) by_.onchange = () => { st.bay = by_.value; if (kind === 'job') draw(); };
       const te = box.querySelector('[data-tech]'); if (te) te.onchange = () => { st.tech = te.value; };
       const fq = box.querySelector('[data-fq]'); if (fq) fq.oninput = () => { st.fundiQ = fq.value; };
       const sv = box.querySelector('[data-save]'); if (sv) sv.onclick = async () => {
@@ -126,7 +133,8 @@
           AW.closeModal(); AW.toast('Booking saved for ' + AW.fmtShort(st.date) + ' at ' + AW.hhmm(st.start));
           const bm = AW.all('messages').find((x) => x.event === 'booking' && x.refId === nb.id); if (bm) setTimeout(() => AW.sendMsgModal(bm), 120);
         } else {
-          const j = await AW.makeJob(c, car, chosen, st.bay, st.tech, '', ref);
+          const bay = st.bay === 'none' ? '' : st.bay; const busy = AW.bayInUse(bay); if (busy) { AW.toast(busy + '. Choose another bay.'); st.bay = ''; return draw(); }
+          const j = await AW.makeJob(c, car, chosen, bay, st.tech, '', ref);
           AW.closeModal(); AW.go('#/job/' + j.id);
         }
       };
@@ -221,6 +229,7 @@
       const bc = m.querySelector('[data-bcancel]'); if (bc) bc.onclick = async () => { if (await AW.confirm('Cancel this booking?', 'The time becomes free again.', 'Cancel booking')) save({ status: 'Cancelled' }); };
       const bo = m.querySelector('[data-bconfirm]'); if (bo) bo.onclick = async () => { await save({ status: 'Confirmed' }); AW.closeModal(); AW.toast('Booking confirmed'); const bm = AW.all('messages').find((x) => x.event === 'booking' && x.refId === b.id); if (bm) setTimeout(() => AW.sendMsgModal(bm), 120); };
       const bs = m.querySelector('[data-bstart]'); if (bs) bs.onclick = async () => {
+        if (AW.bayJob(b.bay)) { const alt = AW.freeBayFor(b.svcIds); const pick = await AW.pickBayModal(AW.bayInUse(b.bay), b.svcIds, alt); if (pick == null) return; b.bay = pick; }
         let c = b.custId && AW.get('customers', b.custId); const car = c ? ((c.cars || []).find((x) => AW.slug(x.plate) === AW.slug(b.plate)) || (c.cars || [])[0] || {}) : { plate: b.plate };
         if (!c) c = { id: '', name: b.name, phone: b.phone };
         const j = await AW.makeJob(c, car, svcs, b.bay, b.tech, b.id, b.fundiId ? { fundiId: b.fundiId, fundiCode: b.fundiCode } : null);
@@ -345,6 +354,7 @@
     if (!(await AW.confirm('Open this job card again?', 'It goes back to the job list. If it had an invoice, make a new one when the work is done.', 'Open it again'))) return;
     const prev = (j.cancel || {}).prevStatus || 'Checked in';
     j.status = ['Ready', 'Released', 'Cancelled'].includes(prev) ? 'Quality check' : prev;
+    if (AW.bayJob(j.bay, j.id)) { AW.toast(AW.bayInUse(j.bay, j.id) + '. This car now waits with no bay.'); j.bay = ''; }
     j.cancelLog = (j.cancelLog || []).concat([{ do: 'reopen', by: AW.me.id, at: Date.now() }]);
     delete j.cancel; delete j.releasedAt;
     await AW.put('jobs', j); AW.toast('Job card opened again'); AW.render();
@@ -368,7 +378,7 @@
               ${AW.can('timer') && !cancelled ? `<div class="row wrap" style="margin-top:16px;gap:8px">${run ? `<button class="btn gold" data-pause>${icon('pause', 15)} Pause</button><button class="btn" style="background:rgba(255,248,230,.1);color:var(--ivory)" data-waitparts>Waiting for parts</button>` : `<button class="btn gold" data-start ${['Ready', 'Released'].includes(j.status) ? 'disabled' : ''}>${icon('play', 15)} ${AW.jobElapsed(j) ? 'Continue' : 'Start work'}</button>`}<button class="btn" style="background:rgba(255,248,230,.1);color:var(--ivory)" data-done ${['Quality check', 'Ready', 'Released'].includes(j.status) ? 'disabled' : ''}>${icon('check', 15)} Work done</button></div>` : ''}
               <div class="row tiny" style="margin-top:14px;color:#B9AE96;gap:14px"><span>${icon('bay', 14)} ${esc(AW.bayName(j.bay))}</span><span>${icon('user', 14)} ${esc(AW.staffName(j.tech))}</span></div>
             </div>
-            ${edit ? `<div class="card"><h2>Bay and technician</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><label class="field"><span>Bay</span><select class="in" data-jbay>${AW.bays().map((b) => `<option value="${b.id}" ${b.id === j.bay ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}</select></label><label class="field"><span>Technician</span><select class="in" data-jtech><option value="">Not assigned</option>${AW.techs().map((t) => `<option value="${t.id}" ${t.id === j.tech ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select></label></div><label class="field" style="margin-top:10px"><span>Kilometres on the car${AW.svcNeedsKm && AW.svcNeedsKm(j) ? '' : ' (optional)'}</span><input class="in" type="number" min="0" inputmode="numeric" data-jkm value="${j.km || ''}" placeholder="e.g. 85000"></label>${AW.svcJobFields ? AW.svcJobFields(j) : ''}</div>` : ''}
+            ${edit ? `<div class="card"><h2>Bay and technician</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><label class="field"><span>Bay</span><select class="in" data-jbay>${AW.bays().map((b) => { const used = b.id !== j.bay && AW.bayJob(b.id, j.id); return `<option value="${b.id}" ${b.id === j.bay ? 'selected' : ''} ${used ? 'disabled' : ''}>${esc(b.name)}${used ? ` (in use: ${esc(used.plate || used.no)})` : ''}</option>`; }).join('')}<option value="" ${!j.bay ? 'selected' : ''}>Waiting, no bay yet</option></select></label><label class="field"><span>Technician</span><select class="in" data-jtech><option value="">Not assigned</option>${AW.techs().map((t) => `<option value="${t.id}" ${t.id === j.tech ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select></label></div><label class="field" style="margin-top:10px"><span>Kilometres on the car${AW.svcNeedsKm && AW.svcNeedsKm(j) ? '' : ' (optional)'}</span><input class="in" type="number" min="0" inputmode="numeric" data-jkm value="${j.km || ''}" placeholder="e.g. 85000"></label>${AW.svcJobFields ? AW.svcJobFields(j) : ''}</div>` : ''}
             ${AW.can('inspect') || (ins.photos || []).length ? `<div class="card cream"><div class="row" style="margin-bottom:10px"><h2 style="margin:0" class="grow">Inspection</h2>${AW.can('inspect') && !cancelled ? `<button class="btn line sm" data-photo>${icon('camera', 14)} Add photo</button>` : ''}</div>
               <div class="col" style="gap:6px">${INSPECT.map((k) => { const v = AW.insVal(ins.items, k); return `<div class="row insp"><span class="grow tiny" style="font-size:12.5px">${esc(k)}</span><div class="seg sm">${['OK', 'Attention', 'Urgent'].map((o) => `<button class="${v === o ? 'on ' + o.toLowerCase() : ''}" ${AW.can('inspect') && !cancelled ? `data-ins="${esc(k)}" data-v="${o}"` : 'disabled'}>${o}</button>`).join('')}</div></div>`; }).join('')}</div>
               ${(ins.photos || []).length ? `<div class="row wrap" style="margin-top:12px;gap:8px">${ins.photos.map((ph, i) => `<button class="pthumb" data-view="${i}"><img src="${ph}" alt="Inspection photo ${i + 1}"></button>`).join('')}</div>` : ''}
@@ -389,7 +399,7 @@
     after: (root, r) => {
       const j = AW.get('jobs', r.arg); if (!j) return;
       const save = () => AW.put('jobs', j);
-      root.querySelectorAll('[data-step]').forEach((b) => (b.onclick = () => { const s = b.dataset.step; if (s === 'Released' && AW.svcReleaseBlocked && AW.svcReleaseBlocked(j)) return; if (s === 'Released' && AW.svcStamp) AW.svcStamp(j); if (s === 'Working') return AW.timerStart(j); if (['Waiting parts', 'Quality check', 'Ready', 'Released', 'Waiting approval'].includes(s) && j.timer && j.timer.run) return AW.timerPause(j, s); j.status = s; save(); }));
+      root.querySelectorAll('[data-step]').forEach((b) => (b.onclick = () => { const s = b.dataset.step; if (!AW.BAY_FREE.includes(s) && AW.BAY_FREE.includes(j.status) && AW.bayInUse(j.bay, j.id)) return AW.toast(AW.bayInUse(j.bay, j.id) + '. Move this car to a free bay first.'); if (s === 'Released' && AW.svcReleaseBlocked && AW.svcReleaseBlocked(j)) return; if (s === 'Released' && AW.svcStamp) AW.svcStamp(j); if (s === 'Working') return AW.timerStart(j); if (['Waiting parts', 'Quality check', 'Ready', 'Released', 'Waiting approval'].includes(s) && j.timer && j.timer.run) return AW.timerPause(j, s); j.status = s; save(); }));
       const on = (sel, fn) => { const el = root.querySelector(sel); if (el) el.onclick = fn; };
       on('[data-start]', () => AW.timerStart(j));
       on('[data-jcancel]', () => AW.cancelJob(j));
@@ -397,7 +407,7 @@
       on('[data-pause]', () => AW.timerPause(j));
       on('[data-waitparts]', () => { AW.timerPause(j, 'Waiting parts'); AW.toast('Paused: waiting for parts'); });
       on('[data-done]', () => { AW.timerPause(j, 'Quality check'); AW.toast('Sent to quality check'); });
-      const jb = root.querySelector('[data-jbay]'); if (jb) jb.onchange = () => { j.bay = jb.value; save(); };
+      const jb = root.querySelector('[data-jbay]'); if (jb) jb.onchange = () => { const busy = !AW.BAY_FREE.includes(j.status) && AW.bayInUse(jb.value, j.id); if (busy) { jb.value = j.bay; return AW.toast(busy + '. Choose another bay.'); } j.bay = jb.value; save(); };
       const jt = root.querySelector('[data-jtech]'); if (jt) jt.onchange = () => { j.tech = jt.value; save(); };
       const jk = root.querySelector('[data-jkm]'); if (jk) jk.onchange = () => { j.km = Math.max(0, Number(jk.value) || 0) || null; save(); AW.toast('Kilometres saved'); };
       if (AW.svcJobBind) AW.svcJobBind(root, j, save);
@@ -437,6 +447,7 @@
       const cols = ['Checked in', 'Inspection', 'Estimate', 'Waiting approval', 'Working', 'Waiting parts', 'Quality check', 'Ready'];
       return AW.top('Workshop board', 'Live: every bay with its car, technician and countdown. Waiting for parts pauses the timer.') +
         `<div class="grid g4" style="margin-bottom:18px">${AW.bays().map((b, i) => { const j = jobs.find((x) => x.bay === b.id && ['Working', 'Waiting parts', 'Quality check', 'Inspection', 'Checked in', 'Estimate', 'Waiting approval'].includes(x.status)); const p = j ? AW.jobProgress(j) : null; return `<${j ? `a href="#/job/${j.id}"` : 'div'} class="card baycard ${['ink', 'gold', 'champ', 'cream'][i % 4]} lift"><div class="row"><b style="font:600 11px Inter;letter-spacing:1.4px;opacity:.75" class="grow">${esc(b.name.toUpperCase())}</b>${j ? AW.statusBadge(j.status) : '<span class="badge line">Free</span>'}</div>${j ? `<div class="row" style="margin-top:12px;align-items:flex-end"><div class="grow"><div class="num" style="font-size:20px;font-weight:700">${esc(j.plate)}</div><div class="tiny ell" style="opacity:.75">${esc(j.vehicle)} · ${esc(AW.staffName(j.tech))}</div><div class="tiny ell" style="opacity:.75">${esc((j.lines || []).filter((l) => l.kind === 'service').map((l) => l.name).join(', '))}</div></div><div class="ring" data-pct="${j.id}" data-ring="1" style="--p:${p.pct}"><div><b class="num" data-pct="${j.id}">${p.pct}%</b></div></div></div><div class="row tiny" style="margin-top:10px"><span class="grow" style="opacity:.75">${j.timer && j.timer.run ? 'Time left' : 'Paused'}</span><b class="num" style="font-size:16px" ${j.timer && j.timer.run ? `data-left="${j.id}"` : ''}>${AW.clock(p.left / 1000)}</b></div>` : `<div style="margin-top:22px;opacity:.6" class="tiny">No car in this bay.</div>`}</${j ? 'a' : 'div'}>`; }).join('')}</div>
+        ${(() => { const w = jobs.filter((j) => !j.bay && !AW.BAY_FREE.includes(j.status)); return w.length ? `<div class="card cream" style="margin-bottom:18px"><div class="row" style="margin-bottom:8px"><b class="grow">Waiting for a bay</b><span class="badge warn">${w.length}</span></div><div class="row wrap" style="gap:8px">${w.map((j) => `<a class="btn line sm" href="#/job/${j.id}">${esc(j.plate || j.no)}</a>`).join('')}</div><div class="tiny muted" style="margin-top:8px">Open the job card and choose a bay when one is free.</div></div>` : ''; })()}
         <div class="kanban">${cols.map((c) => { const js = jobs.filter((j) => j.status === c); return `<div class="kcol"><div class="row" style="margin-bottom:10px"><b class="grow tiny" style="letter-spacing:1px;font-size:11px">${c.toUpperCase()}</b><span class="badge line">${js.length}</span></div>${js.map((j) => `<a class="kcard" href="#/job/${j.id}"><b class="num">${esc(j.plate)}</b><div class="tiny muted ell">${esc(j.vehicle)}</div><div class="tiny ell" style="margin-top:4px">${esc(AW.staffName(j.tech))} · ${esc(AW.bayName(j.bay))}</div></a>`).join('') || '<div class="tiny muted" style="padding:6px 2px">Empty</div>'}</div>`; }).join('')}</div>`;
     }
   });

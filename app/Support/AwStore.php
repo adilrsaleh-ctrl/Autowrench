@@ -182,7 +182,7 @@ class AwStore
      */
     public static function publicSnapshot(): array
     {
-        $out = ['settings' => [], 'services' => [], 'parts' => [], 'staff' => [], 'bookings' => []];
+        $out = ['settings' => [], 'services' => [], 'parts' => [], 'staff' => [], 'bookings' => [], 'jobs' => []];
         foreach (self::all('settings') as $id => $d) {
             $s = self::clean('settings', $d);
             $s['ownerPinSet'] = !empty($d['ownerPinHash']);
@@ -201,6 +201,14 @@ class AwStore
                 continue;
             }
             $out['bookings'][$id] = array_intersect_key($b, array_flip(['id', 'date', 'start', 'minutes', 'bay', 'tech', 'status']));
+        }
+        /* cars still in a bay, so online booking does not offer that bay today (no customer details) */
+        foreach (self::all('jobs') as $id => $j) {
+            if (empty($j['bay']) || in_array($j['status'] ?? '', ['Ready', 'Released', 'Cancelled'], true)) {
+                continue;
+            }
+            $lines = array_map(fn ($l) => ['kind' => $l['kind'] ?? '', 'minutes' => $l['minutes'] ?? 0, 'approved' => $l['approved'] ?? true], array_values(array_filter($j['lines'] ?? [], fn ($l) => ($l['kind'] ?? '') === 'service')));
+            $out['jobs'][$id] = ['id' => $id, 'bay' => $j['bay'], 'status' => $j['status'] ?? '', 'timer' => $j['timer'] ?? null, 'lines' => $lines, 'custId' => ''];
         }
         return $out;
     }

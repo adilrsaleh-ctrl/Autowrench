@@ -81,7 +81,14 @@
   });
   AW.set = () => AW.settings() || AW.DEFAULT_SETTINGS();
   AW.bays = () => AW.set().bays || [];
-  AW.bayName = (id) => (AW.bays().find((b) => b.id === id) || {}).name || '—';
+  AW.bayName = (id) => id ? ((AW.bays().find((b) => b.id === id) || {}).name || '—') : 'No bay yet';
+  /* one car per bay: a job holds its bay until it is Ready, Released or Cancelled */
+  AW.BAY_FREE = ['Ready', 'Released', 'Cancelled'];
+  AW.bayJob = (bayId, ignoreJobId) => bayId ? AW.allRaw('jobs').find((j) => j.id !== ignoreJobId && j.bay === bayId && !AW.BAY_FREE.includes(j.status)) || null : null;
+  AW.bayInUse = (bayId, ignoreJobId) => { const j = AW.bayJob(bayId, ignoreJobId); return j ? `${AW.bayName(bayId)} is in use by ${j.plate || j.no}` : ''; };
+  AW.freeBayFor = (svcIds, ignoreJobId) => AW.baysForServices(svcIds).find((b) => !AW.bayJob(b, ignoreJobId)) || '';
+  /* today: bays with a car still in them are busy until that job's time is up (at least one more hour) */
+  AW.bayBusyUntil = (bayId) => { const j = AW.bayJob(bayId); if (!j) return 0; const n = new Date(); return n.getHours() + n.getMinutes() / 60 + Math.max(60, AW.jobProgress(j).left / 60000) / 60; };
   AW.baysForServices = (svcIds) => {
     let ok = AW.bays().map((b) => b.id);
     (svcIds || []).forEach((id) => { const s = AW.service(id); if (s && Array.isArray(s.bays) && s.bays.length) ok = ok.filter((b) => s.bays.includes(b)); });
@@ -94,7 +101,8 @@
   AW.pickBay = (svcIds, date, start, minutes, ignoreId) => {
     const allowed = AW.baysForServices(svcIds);
     const end = start + (minutes || 60) / 60;
-    const busy = AW.all('bookings').filter((b) => b.id !== ignoreId && b.date === date && b.status !== 'Cancelled' && b.start < end && b.start + (b.minutes || 60) / 60 > start).map((b) => b.bay);
+    const busy = AW.all('bookings').filter((b) => b.id !== ignoreId && b.date === date && b.status !== 'Cancelled' && b.status !== 'Arrived' && b.start < end && b.start + (b.minutes || 60) / 60 > start).map((b) => b.bay);
+    if (date === AW.today()) AW.bays().forEach((b) => { if (start < AW.bayBusyUntil(b.id)) busy.push(b.id); });
     return allowed.find((b) => !busy.includes(b)) || allowed[0] || null;
   };
   AW.pickTech = (date, start, minutes, ignoreId) => {
@@ -109,8 +117,8 @@
     const now = new Date(); const out = [];
     for (let h = st.openFrom; h + mins / 60 <= st.openTo + 0.001; h += 1) {
       if (date === AW.today() && h <= now.getHours() + 0.5) continue;
-      const over = AW.all('bookings').filter((b) => b.date === date && b.status !== 'Cancelled' && b.start < h + mins / 60 && b.start + (b.minutes || 60) / 60 > h);
-      const freeBays = allowed.filter((b) => !over.some((o) => o.bay === b)).length;
+      const over = AW.all('bookings').filter((b) => b.date === date && b.status !== 'Cancelled' && b.status !== 'Arrived' && b.start < h + mins / 60 && b.start + (b.minutes || 60) / 60 > h);
+      const freeBays = allowed.filter((b) => !over.some((o) => o.bay === b) && !(date === AW.today() && h < AW.bayBusyUntil(b))).length;
       if (freeBays > 0 && over.length < techN) out.push(h);
     }
     return out;
