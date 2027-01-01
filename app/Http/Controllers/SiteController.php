@@ -132,7 +132,11 @@ class SiteController extends Controller
     {
         $svc = self::services();
         $top = [];
-        foreach (['Minor service', 'Major service', 'Oil & oil filter change', 'Front brake pads replacement', 'Wheel alignment', 'AC gas refill'] as $want) {
+        // New website (preview): no minor/major service on the home page (Adil, 2027-01-02)
+        $wants = $this->isPreview($r)
+            ? ['Oil & oil filter change', 'Wheel balancing', 'Wheel alignment', 'Front brake pads replacement', 'Computer diagnostics scan', 'AC refrigerant gas refill', 'AC gas refill']
+            : ['Minor service', 'Major service', 'Oil & oil filter change', 'Front brake pads replacement', 'Wheel alignment', 'AC gas refill'];
+        foreach ($wants as $want) {
             foreach ($svc as $list) {
                 foreach ($list as $s) {
                     if (stripos($s['name'], $want) === 0 && count($top) < 6 && !in_array($s, $top, true)) {
@@ -147,7 +151,7 @@ class SiteController extends Controller
                 if (count($top) >= 6) {
                     break 2;
                 }
-                if (!in_array($s, $top, true)) {
+                if (!in_array($s, $top, true) && !($this->isPreview($r) && preg_match('/^(minor|major) service/i', $s['name']))) {
                     $top[] = $s;
                 }
             }
