@@ -24,7 +24,7 @@
 .medal .tag .ico svg{width:17px;height:17px}
 .medal .tag b{display:block;font:600 14px/1.2 Saira,sans-serif;color:#fff}
 .medal .tag span{color:var(--mut);font-size:12px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.medal .t1{top:12%;left:-6%}.medal .t2{bottom:14%;right:-4%}
+.medal .t1{top:12%;left:-6%}.medal .t2{bottom:14%;right:0}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding:46px 0 70px}.medal{max-width:340px;justify-self:center;order:-1}.medal .t1{left:0}.medal .t2{right:0}}
 @media (max-width:520px){.medal{display:none}.stats div{padding-right:18px;margin-right:18px}}

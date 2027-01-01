@@ -294,9 +294,10 @@ a.card{display:block;text-decoration:none;color:inherit}
 .rp-t tfoot td{border-top:1.5px solid var(--ink);background:#FFFBF0}
 /* keep every text inside its box */
 body{overflow-wrap:break-word}
+select.in{max-width:100%;min-width:0;text-overflow:ellipsis}
 .top>.grow{flex:1 1 220px}
 .row.wrap>.grow{flex:1 1 150px}
-.row>b.grow{min-width:fit-content}
+.row>b.grow{min-width:fit-content}.row>.grow.ell,.row>b.grow.ell{min-width:0}
 .seg{max-width:100%;overflow-x:auto;scrollbar-width:none}.seg::-webkit-scrollbar{display:none}.seg button{white-space:nowrap}
 @media (max-width:600px){.kpi .v{font-size:clamp(16px,5.4vw,22px)!important}.a4 [style*="Chakra Petch"]{font-size:16px!important}.a4 .serif{font-size:22px!important}}
 .pe-bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:22px 0 6px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#FFFDF6,#FFF6DC);box-shadow:0 1px 0 rgba(0,0,0,.03)}
