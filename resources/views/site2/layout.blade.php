@@ -141,7 +141,7 @@ section{padding:96px 0;position:relative}
 @media (max-width:700px){.topbar .hide-s{display:none}.topbar .r{margin-left:0}}
 .nav a{font-size:14px;padding:9px 12px}
 .acct .av{width:22px;height:22px;border-radius:50%;background:var(--gold2);color:var(--ink);display:grid;place-items:center;font:700 10px/1 Saira,sans-serif}
-@media (max-width:1340px){.brand small{display:none}}
+@media (max-width:1340px){.brand small{display:none}.nav a{padding:9px 10px}}
 @media (max-width:1120px){.nav a{padding:9px 9px;font-size:13.5px}.hd .wrap{gap:14px}}
 /* app tab bar on phones */
 .tabbar{display:none}
