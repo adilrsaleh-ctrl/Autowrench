@@ -15,7 +15,7 @@
     'Overview': 'Muhtasari', 'History': 'Historia', 'Bills': 'Bili', 'Bookings': 'Miadi', 'Parts kept for me': 'Vipuri nilivyowekewa', 'My cars': 'Magari yangu',
     'Your car': 'Gari lako', 'Services': 'Huduma', 'Day and time': 'Siku na saa', 'Confirm': 'Thibitisha', 'Next': 'Endelea', 'Back': 'Rudi',
     'Which car is it for?': 'Ni kwa gari gani?', 'Add another car': 'Ongeza gari jingine', 'Add a car': 'Ongeza gari', 'Save car': 'Hifadhi gari', 'Cancel': 'Ghairi',
-    'Make': 'Aina', 'Model': 'Modeli', 'Year and engine': 'Mwaka na injini', 'Grade': 'Daraja', 'e.g. G, Sport': 'mf. G, Sport', 'now': 'sasa', 'old list, please choose again': 'orodha ya zamani, chagua tena', 'My car is not in the list': 'Gari langu halipo kwenye orodha', "Type your car's year and engine": 'Andika mwaka na injini ya gari lako', 'e.g. 2012, 1.5 petrol 1NZ-FE': 'mf. 2012, 1.5 petroli 1NZ-FE', 'We will add your car to the list.': 'Tutaongeza gari lako kwenye orodha.', 'Each line is one version: the years it was made, the engine and the chassis code. It is on your registration card.': 'Kila mstari ni toleo moja: miaka lilipotengenezwa, injini na namba ya chasisi. Vipo kwenye kadi ya usajili wa gari.', 'Engine and years': 'Injini na miaka', 'Not sure': 'Sina uhakika', 'Plate number': 'Namba ya gari', 'Year': 'Mwaka', 'optional': 'si lazima', 'Choose': 'Chagua',
+    'Frame number': 'Namba ya chasisi', 'e.g. NZE121-3123456': 'mf. NZE121-3123456', 'Find my car': 'Tafuta gari langu', 'It is on your registration card as Chassis or Frame number. If you do not know it, choose the car below.': 'Iko kwenye kadi ya usajili kama Chassis au Frame number. Kama huijui, chagua gari hapa chini.', 'Found: :car': 'Imepatikana: :car', 'Found :n versions of :car. Choose yours below.': 'Matoleo :n ya :car yamepatikana. Chagua lako hapa chini.', 'This is a :make made around :y. Choose the model and engine below.': 'Hii ni :make ya mwaka :y hivi. Chagua modeli na injini hapa chini.', 'This is a :make. Choose the model and engine below.': 'Hii ni :make. Chagua modeli na injini hapa chini.', 'We could not read this number. Choose the car below.': 'Hatukuweza kusoma namba hii. Chagua gari hapa chini.', 'Make': 'Aina', 'Model': 'Modeli', 'Year and engine': 'Mwaka na injini', 'Grade': 'Daraja', 'e.g. G, Sport': 'mf. G, Sport', 'now': 'sasa', 'old list, please choose again': 'orodha ya zamani, chagua tena', 'My car is not in the list': 'Gari langu halipo kwenye orodha', "Type your car's year and engine": 'Andika mwaka na injini ya gari lako', 'e.g. 2012, 1.5 petrol 1NZ-FE': 'mf. 2012, 1.5 petroli 1NZ-FE', 'We will add your car to the list.': 'Tutaongeza gari lako kwenye orodha.', 'Each line is one version: the years it was made, the engine and the chassis code. It is on your registration card.': 'Kila mstari ni toleo moja: miaka lilipotengenezwa, injini na namba ya chasisi. Vipo kwenye kadi ya usajili wa gari.', 'Engine and years': 'Injini na miaka', 'Not sure': 'Sina uhakika', 'Plate number': 'Namba ya gari', 'Year': 'Mwaka', 'optional': 'si lazima', 'Choose': 'Chagua',
     'What does your car need?': 'Gari lako linahitaji nini?', 'All': 'Zote', 'Search services': 'Tafuta huduma', 'Search part name or number': 'Tafuta jina au namba ya kipuri',
     'Labour': 'Ufundi', 'Parts': 'Vipuri', 'Time': 'Muda', 'Total': 'Jumla', 'Estimate': 'Makadirio', 'services': 'huduma', 'service': 'huduma',
     'Parts needed for your car': 'Vipuri vinavyohitajika kwa gari lako', 'In stock': 'Kipo', 'Not available': 'Hakipo', 'Not matched to your car yet': 'Bado hakijalinganishwa na gari lako',
@@ -73,7 +73,10 @@
   /* ---------- car form (used by booking, my cars and parts) ---------- */
   const carForm = (o, prefix, withPlate) => {
     const models = o.make ? AW.models(o.make) : []; if (o.variantId && o.variantId !== 'none') o.variantId = AW.vPick(o.variantId); const vs = o.make && o.model ? AW.vlist(o.make, o.model, o.variantId) : []; const gr = o.make && o.model ? AW.grades(o.make, o.model) : [];
-    return `<div class="sa-2"><label class="sa-f"><span>${T('Make')}</span><select data-${prefix}="make"><option value="">${T('Choose')}</option>${AW.makes().map((m) => `<option ${m === o.make ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select></label>
+    const ff = o.frame && o._ff ? AW.frameFind(o.frame) : null;
+    const frameBox = `<label class="sa-f"><span>${T('Frame number')} (${T('optional')})</span><div style="display:flex;gap:8px;flex-wrap:wrap"><input data-${prefix}="frame" value="${esc(o.frame || '')}" maxlength="30" autocomplete="off" style="text-transform:uppercase;flex:1 1 180px;min-width:0" placeholder="${esc(T('e.g. NZE121-3123456'))}"><button type="button" class="sa-btn ol sm" data-${prefix}ff>${I('search', 14)} ${T('Find my car')}</button></div><small class="sa-hint">${T('It is on your registration card as Chassis or Frame number. If you do not know it, choose the car below.')}</small></label>`
+      + (ff ? `<p class="sa-tiny" style="margin:-4px 0 10px;padding:10px 12px;background:#FBF1D2;border-radius:12px;color:#6B5312;overflow-wrap:anywhere">${esc(AW.frameSay(ff, T))}</p>${ff.matches.length > 1 ? `<div class="sa-chips" style="margin:-2px 0 12px">${ff.matches.map((v, i) => `<button type="button" class="sa-chip ${v.id === o.variantId ? 'on' : ''}" data-${prefix}fp="${i}" style="white-space:normal;text-align:left">${esc(v.make + ' ' + v.model + ' · ' + AW.vopt(v))}</button>`).join('')}</div>` : ''}` : '');
+    return `${frameBox}<div class="sa-2"><label class="sa-f"><span>${T('Make')}</span><select data-${prefix}="make"><option value="">${T('Choose')}</option>${AW.makes().map((m) => `<option ${m === o.make ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select></label>
       <label class="sa-f"><span>${T('Model')}</span><select data-${prefix}="model" ${o.make ? '' : 'disabled'}><option value="">${T('Choose')}</option>${models.map((m) => `<option ${m === o.model ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select></label></div>
       ${o.make && o.model ? `<label class="sa-f"><span>${T('Year and engine')}</span><select data-${prefix}="variantId"><option value="">${T('Not sure')}</option>${vs.map((v) => `<option value="${esc(v.id)}" ${v.id === o.variantId ? 'selected' : ''}>${esc(AW.vopt(v))}</option>`).join('')}${withPlate ? `<option value="none" ${o.variantId === 'none' ? 'selected' : ''}>${T('My car is not in the list')}</option>` : ''}</select><small class="sa-hint">${T('Each line is one version: the years it was made, the engine and the chassis code. It is on your registration card.')}</small></label>` : ''}
       ${withPlate && o.variantId === 'none' ? `<label class="sa-f"><span>${T("Type your car's year and engine")}</span><input data-${prefix}="notListed" value="${esc(o.notListed || '')}" maxlength="80" placeholder="${esc(T('e.g. 2012, 1.5 petrol 1NZ-FE'))}"><small class="sa-hint">${T('We will add your car to the list.')}</small></label>` : ''}
@@ -83,15 +86,19 @@
     el.querySelectorAll(`[data-${prefix}]`).forEach((f) => {
       const k = f.getAttribute('data-' + prefix);
       const ev = f.tagName === 'SELECT' ? 'change' : 'input';
-      f.addEventListener(ev, () => { o[k] = f.value; if (k === 'make') { o.model = ''; o.variantId = ''; } if (k === 'model') o.variantId = ''; if (f.tagName === 'SELECT') after(); });
+      f.addEventListener(ev, () => { o[k] = f.value; if (k === 'make') { o.model = ''; o.variantId = ''; } if (k === 'model') o.variantId = ''; if (k === 'frame') o._ff = false; if (f.tagName === 'SELECT') after(); });
     });
+    const use = (v) => { o.make = v.make; o.model = v.model; o.variantId = v.id; };
+    const fb = el.querySelector(`[data-${prefix}ff]`);
+    if (fb) fb.addEventListener('click', (e) => { e.preventDefault(); o._ff = true; const f = AW.frameFind(o.frame); if (f.matches.length === 1) use(f.matches[0]); else if (f.matches.length > 1) { const ms = [...new Set(f.matches.map((v) => v.make + '|' + v.model))]; if (ms.length === 1) { o.make = f.matches[0].make; o.model = f.matches[0].model; o.variantId = ''; } } else if (f.make) { o.make = f.make; o.model = ''; o.variantId = ''; } after(); });
+    el.querySelectorAll(`[data-${prefix}fp]`).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); const f = AW.frameFind(o.frame); const v = f.matches[Number(b.getAttribute('data-' + prefix + 'fp'))]; if (v) { use(v); after(); } }));
   };
   const saveNewCar = async (o) => {
     const c = me(); if (!c) return false;
     const plate = String(o.plate || '').toUpperCase().replace(/\s+/g, ' ').trim();
     if (!o.make || !o.model || plate.length < 3) { AW.toast(T('Fill in the make, model and plate number.')); return false; }
     if ((c.cars || []).some((x) => AW.slug(x.plate) === AW.slug(plate))) { AW.toast(T('This car is already in your list.')); return false; }
-    const car = { make: o.make, model: o.model, plate }; if (o.variantId && o.variantId !== 'none') car.variantId = o.variantId; if (String(o.grade || '').trim()) car.grade = String(o.grade).trim().slice(0, 40);
+    const car = { make: o.make, model: o.model, plate }; if (o.variantId && o.variantId !== 'none') car.variantId = o.variantId; if (String(o.grade || '').trim()) car.grade = String(o.grade).trim().slice(0, 40); const fr = String(o.frame || '').toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 30); if (fr.length >= 5) car.frame = fr;
     const typed = o.variantId === 'none' ? String(o.notListed || '').trim().slice(0, 80) : ''; if (typed) car.notListed = typed;
     const nc = Object.assign({}, c, { cars: (c.cars || []).concat(car) });
     const saved = await AW.put('customers', nc); if (!saved) return false;
@@ -232,7 +239,7 @@
         : empty('box', T('No parts kept for you.'), T('Choose a part and press Reserve. We keep it aside and you pay at the shop.'), `<a class="sa-btn gold" href="/parts">${I('box')} ${T('Find parts for my car')}</a>`);
     }
     if (S.tab === 'cars') {
-      h += `<div class="sa-card">${cars.map((x, i) => `<div class="sa-row"><span class="sa-ico">${I('car')}</span><div class="g"><b>${esc(x.plate)}</b><div class="sa-tiny">${esc(carName(x))}${x.variantId ? ' · ' + esc(vLabel(x.variantId)) : ''}${x.year ? ' · ' + esc(x.year) : ''}</div></div><a class="sa-btn ol sm" href="/parts?car=${i}">${I('box', 14)} ${T('Parts')}</a></div>`).join('') || `<p class="sa-mut">${T('Add your car first.')}</p>`}</div>
+      h += `<div class="sa-card">${cars.map((x, i) => `<div class="sa-row"><span class="sa-ico">${I('car')}</span><div class="g"><b>${esc(x.plate)}</b><div class="sa-tiny">${esc(carName(x))}${x.variantId ? ' · ' + esc(vLabel(x.variantId)) : ''}${x.year ? ' · ' + esc(x.year) : ''}${x.frame ? ' · ' + esc(x.frame) : ''}</div></div><a class="sa-btn ol sm" href="/parts?car=${i}">${I('box', 14)} ${T('Parts')}</a></div>`).join('') || `<p class="sa-mut">${T('Add your car first.')}</p>`}</div>
         ${S.adding ? `<div class="sa-card"><h3 style="margin-bottom:12px">${T('Add a car')}</h3>${carForm(S.add, 'ac', true)}<div class="sa-acts"><button class="sa-btn dk" data-savecar>${I('check')} ${T('Save car')}</button><button class="sa-btn ol" data-noadd>${T('Cancel')}</button></div></div>` : `<button class="sa-btn dk" data-addcar>${I('plus')} ${T('Add a car')}</button>`}
         <div class="sa-card" style="margin-top:16px"><div class="sa-row" style="padding:0"><span class="sa-ico lt">${I('user')}</span><div class="g"><b>${esc(c.name)}</b><div class="sa-tiny">${esc(c.phone || '')}</div></div></div><div class="sa-lbl">${T('Language for our messages')}</div><div class="sa-chips"><button class="sa-chip ${c.lang !== 'sw' ? 'on' : ''}" data-clang="en">${T('English')}</button><button class="sa-chip ${c.lang === 'sw' ? 'on' : ''}" data-clang="sw">${T('Swahili')}</button></div>
         <form method="post" action="/logout" style="margin-top:8px"><input type="hidden" name="_token" value="${esc(xsrfToken())}"><button class="sa-btn ol">${I('logout')} ${T('Sign out')}</button></form></div>`;
@@ -256,31 +263,52 @@
     h += `</div>`;
     if (!vIds.length) return h + empty('car', T('Choose your car above to see the parts that fit.'));
     const q = S.pq.trim().toLowerCase(); const qs = AW.slug(q);
-    let list = AW.parts().filter((p) => !p.hidden && (p.universal || vIds.some((v) => AW.fitSet(p).has(v))));
+    /* the server sends only the parts for this car (part_fits table); if it can't be reached, work it out here */
+    const key = car.variantId && car.variantId !== 'none' ? 'v=' + car.variantId : 'm=' + car.make + '|' + car.model;
+    if (!S.pf || S.pf.key !== key) { S.pf = { key, data: null }; loadFits(key, car); }
+    if (!S.pf.data) return h + `<div class="sa-card"><p class="sa-mut">${T('Loading…')}</p></div>`;
+    const all = S.pf.data.parts;
+    let list = all.slice();
     const groups = [...new Set(list.map((p) => p.group || 'Other'))].sort();
     if (S.pg && !groups.includes(S.pg)) S.pg = '';
     if (S.pg) list = list.filter((p) => (p.group || 'Other') === S.pg);
     if (q) list = list.filter((p) => (p.type + ' ' + p.number + ' ' + (p.brand || '') + ' ' + (p.desc || '')).toLowerCase().includes(q) || (qs.length >= 3 && AW.slug(p.number).includes(qs)));
     list.sort(by((p) => (p.qty > 0 ? 0 : 1) + (p.universal ? 0.5 : 0) + String(p.type)));
-    const fitN = AW.parts().filter((p) => !p.hidden && !p.universal && vIds.some((v) => AW.fitSet(p).has(v))).length;
+    const fitN = S.pf.data.fitN;
     h += `<div class="sa-card"><div class="sa-row" style="padding:0 0 14px;border:0"><div class="g"><h2 style="margin:0">${esc(carName(car))}</h2><div class="sa-tiny">${fitN} ${fitN === 1 ? T('part fits this car') : T('parts fit this car')}</div></div></div>
       ${!car.variantId ? `<p class="sa-tiny" style="margin:-4px 0 14px;padding:10px 12px;background:#FBF1D2;border-radius:12px;color:#6B5312">${T('Choose the engine and years to see only the parts for your version.')}</p>` : ''}
       <label class="sa-search">${I('search')}<input id="sapq" placeholder="${T('Search part name or number')}" value="${esc(S.pq)}" autocomplete="off"></label>
       ${groups.length > 1 ? `<div class="sa-chips"><button class="sa-chip ${!S.pg ? 'on' : ''}" data-pg="">${T('All')}</button>${groups.map((g) => `<button class="sa-chip ${S.pg === g ? 'on' : ''}" data-pg="${esc(g)}">${esc(g)}</button>`).join('')}</div>` : ''}
       ${!fitN ? `<p class="sa-mut" style="margin-bottom:12px">${T('We are still adding parts for this car. Tell us what you need.')}</p>` : ''}
-      ${list.length ? list.map((p) => { const mine = activeRes(p.id); const some = !car.variantId && !p.universal && vIds.length > 1 && !(vIds.every((v) => AW.fitSet(p).has(v)));
+      ${list.length ? list.map((p) => { const mine = activeRes(p.id); const some = !car.variantId && p.some;
         const act = mine ? `<span class="sa-b dk">${I('check', 13)} ${T('Kept for you until :d', { d: dt(mine.until) })}</span>` : p.qty > 0 && p.price > 0 ? (c ? `<button class="sa-btn gold sm" data-res="${esc(p.id)}">${I('box', 14)} ${T('Reserve')}</button>` : `<a class="sa-btn gold sm" href="/register">${T('Register to reserve')}</a>`) : !(p.price > 0) && p.qty > 0 ? `<button class="sa-btn ol sm" data-ask="${esc(p.type + ' ' + p.number)}">${T('Ask for price')}</button>` : `<button class="sa-btn ol sm" data-ask="${esc(p.type + ' ' + p.number)}">${T('Ask us')}</button>`;
         return `<div class="sa-pcard">${p.photo ? `<img class="sa-ph" src="${esc(p.photo)}" alt="" loading="lazy">` : `<span class="sa-ico lt" style="width:54px;height:54px;border-radius:12px">${I('box', 22)}</span>`}<div class="g"><b>${esc(p.type)}</b><div class="sa-tiny">${esc(p.number)}${p.brand ? ' · ' + esc(p.brand) : ''}</div>${p.desc ? `<div class="sa-tiny" style="margin-top:3px">${esc(p.desc)}</div>` : ''}<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">${p.qty > 0 ? `<span class="sa-b ok">${I('check', 12)} ${T('In stock')}</span>` : `<span class="sa-b no">${T('Not available')}</span>`}${p.universal ? `<span class="sa-b gd">${T('Fits all cars')}</span>` : some ? `<span class="sa-b gd">${T('Fits some versions of this model')}</span>` : ''}</div></div><div class="r"><span class="sa-price">${p.price > 0 ? P(p.price) : ''}</span>${act}</div></div>`; }).join('') : `<p class="sa-mut">${T('Nothing found')}</p>`}
       </div>
       <div class="sa-card dk"><h3 style="color:#fff">${T("Can't find your part?")}</h3><p class="sa-mut" style="margin:6px 0 14px">${T('Tell us the part and we will find it for you.')}</p><div style="display:flex;gap:10px;flex-wrap:wrap"><input class="sa-in" id="saask" placeholder="${T('Which part do you need?')}" maxlength="120" style="flex:1 1 220px;background:#1F1C16;border-color:#3A3325;color:#fff"><button class="sa-btn gold" data-asknow>${I('send')} ${T('Send')}</button>${WA ? `<a class="sa-btn ol" href="https://wa.me/${esc(WA)}?text=${encodeURIComponent('Hello AutoWrench, I need a part for my ' + carName(car) + ': ')}" rel="noopener">WhatsApp</a>` : ''}</div></div>`;
     return h;
   }
+  /* parts for one car from the server; falls back to the parts list this page already has */
+  const localFits = (car) => {
+    const vIds = car.variantId && car.variantId !== 'none' ? AW.vx(car.variantId) : AW.variants().filter((v) => v.make === car.make && v.model === car.model).map((v) => v.id);
+    const parts = AW.parts().filter((p) => !p.hidden && (p.universal || vIds.some((v) => AW.fitSet(p).has(v)))).map((p) => Object.assign({}, p, { some: !p.universal && vIds.length > 1 && !vIds.every((v) => AW.fitSet(p).has(v)) }));
+    return { parts, fitN: parts.filter((p) => !p.universal).length };
+  };
+  async function loadFits(key, car) {
+    let data = null;
+    try {
+      const qs = car.variantId && car.variantId !== 'none' ? 'variant=' + encodeURIComponent(car.variantId) : 'make=' + encodeURIComponent(car.make) + '&model=' + encodeURIComponent(car.model);
+      const r = await fetch('/api/parts-for?' + qs, { headers: { Accept: 'application/json' }, credentials: 'same-origin' });
+      if (r.ok) data = await r.json();
+    } catch (e) { /* offline: use the local list */ }
+    if (!data || !Array.isArray(data.parts)) data = localFits(car);
+    if (S.pf && S.pf.key === key) { S.pf.data = data; draw(); }
+  }
   async function reserve(partId) {
     const c = me(); const p = AW.part(partId); if (!c || !p) return;
     const own = S.pcarIdx != null && S.pcarIdx >= 0 ? (c.cars || [])[S.pcarIdx] : null; const car = own || S.pcar;
     const j = await post('reserve', { partId, qty: 1, plate: own ? own.plate : '', vehicle: [carName(car), car.variantId ? vLabel(car.variantId) : ''].filter(Boolean).join(' · ') });
-    if (j._status !== 200) { AW.toast(j.error || T('Something went wrong. Please try again.')); if (j._status === 409) await AW.srv.boot(); draw(); return; }
-    await AW.srv.boot(); AW.toast(T('Reserved. We keep it for you until :d.', { d: dt(j.reserve.until) })); draw();
+    if (j._status !== 200) { AW.toast(j.error || T('Something went wrong. Please try again.')); if (j._status === 409) { S.pf = null; await AW.srv.boot(); } draw(); return; }
+    S.pf = null; await AW.srv.boot(); AW.toast(T('Reserved. We keep it for you until :d.', { d: dt(j.reserve.until) })); draw();
   }
   const ask = (what) => { const c = me(); const own = S.pcarIdx != null && S.pcarIdx >= 0 && c ? (c.cars || [])[S.pcarIdx] : null; const car = own || S.pcar;
     AW.note('Customer wants part', `${c ? c.name + ' (' + c.phone + ')' : 'A visitor on the website'} asked for ${what} for ${[carName(car), car.variantId ? vLabel(car.variantId) : '', own ? own.plate : ''].filter(Boolean).join(' ') || 'a car not chosen'}.${c ? '' : ' They are not registered, so ask them to call or WhatsApp.'}`, '#/inventory');

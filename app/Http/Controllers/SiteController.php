@@ -3,6 +3,8 @@
 namespace App\Http\Controllers;
 
 use App\Support\AwStore as St;
+use App\Support\CarFrame;
+use App\Support\PartFits;
 use App\Support\Phone;
 use App\Support\Sms;
 use Illuminate\Http\Request;
@@ -337,6 +339,30 @@ class SiteController extends Controller
             ->header('Cache-Control', 'public, max-age=3600');
     }
 
+    /**
+     * GET /api/parts-for?variant=ID or ?make=&model= (every version of that model), optional &type=.
+     * Only the parts that fit that car, as customers may see them.
+     */
+    public function partsFor(Request $r)
+    {
+        $v = substr((string) $r->query('variant'), 0, 40);
+        $ids = [];
+        if ($v !== '' && $v !== 'none') {
+            $ids = [$v];
+        } else {
+            $k = substr((string) $r->query('make'), 0, 60) . '|' . substr((string) $r->query('model'), 0, 80);
+            $ids = array_map(fn ($x) => $x[0], self::carVersions()['versions'][$k] ?? []);
+        }
+        $res = $ids ? PartFits::forCar($ids, substr((string) $r->query('type'), 0, 80)) : ['parts' => [], 'fitN' => 0];
+        return response()->json($res + ['versions' => count($ids)])->header('Cache-Control', 'no-store');
+    }
+
+    /** GET /cars/frame?n=NZE121-3123456 : which car versions a frame (chassis) number belongs to */
+    public function frame(Request $r)
+    {
+        return response()->json(CarFrame::find(substr((string) $r->query('n'), 0, 40)));
+    }
+
     public function register(Request $r)
     {
         if ($r->session()->get('aw_cust')) {
@@ -357,6 +383,7 @@ class SiteController extends Controller
             'engine' => ['nullable', 'string', 'max:80'],
             'variantId' => ['nullable', 'string', 'max:40'],
             'grade' => ['nullable', 'string', 'max:40'],
+            'frame' => ['nullable', 'string', 'max:30'],
             'plate' => ['required', 'string', 'min:3', 'max:20'],
             'email' => ['nullable', 'email', 'max:120'],
         ], [], ['name' => $this->t($r, 'Your name'), 'phone' => $this->t($r, 'Your phone number'), 'make' => $this->t($r, 'Make'), 'model' => $this->t($r, 'Model'), 'plate' => $this->t($r, 'Plate number')]);
@@ -388,7 +415,7 @@ class SiteController extends Controller
         $code = (string) random_int(100000, 999999);
         $reg = [
             'name' => trim($d['name']), 'phone' => $phone, 'email' => trim((string) ($d['email'] ?? '')), 'lang' => $lang,
-            'car' => array_filter(['make' => $d['make'], 'model' => $d['model'], 'variantId' => $vid, 'grade' => trim((string) ($d['grade'] ?? '')), 'year' => isset($d['year']) ? (string) $d['year'] : '', 'notListed' => $typed, 'plate' => strtoupper(preg_replace('/\s+/', ' ', trim($d['plate'])))], fn ($v) => $v !== ''),
+            'car' => array_filter(['make' => $d['make'], 'model' => $d['model'], 'variantId' => $vid, 'grade' => trim((string) ($d['grade'] ?? '')), 'year' => isset($d['year']) ? (string) $d['year'] : '', 'notListed' => $typed, 'frame' => substr((string) preg_replace('/[^A-Z0-9-]/', '', strtoupper((string) ($d['frame'] ?? ''))), 0, 30), 'plate' => strtoupper(preg_replace('/\s+/', ' ', trim($d['plate'])))], fn ($v) => $v !== ''),
         ];
         Cache::put('site-reg:' . Phone::digits9($phone), ['reg' => $reg, 'hash' => Hash::make($code), 'tries' => 0], now()->addMinutes(self::CODE_MINUTES));
         Sms::send($phone, $lang === 'sw'

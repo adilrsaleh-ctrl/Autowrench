@@ -41,6 +41,9 @@ label{font-size:13px;color:var(--mut);font-weight:500}
       <div class="f"><label for="ph">{{ $t('Your phone number') }}</label><div class="ph" style="margin:0"><span>+255</span><input id="ph" name="phone" inputmode="numeric" autocomplete="tel-national" maxlength="12" placeholder="7XX XXX XXX" value="{{ old('phone') }}" required></div>@error('phone')<div class="err">{{ $message }}</div>@enderror</div>
       <div class="f"><label for="em">{{ $t('Email') }} <span class="opt">({{ $t('optional') }})</span></label><input id="em" class="in" name="email" type="email" maxlength="120" autocomplete="email" value="{{ old('email') }}">@error('email')<div class="err">{{ $message }}</div>@enderror</div>
       <div class="sec">{{ $t('Your car') }}</div>
+      <div class="f"><label for="fr">{{ $t('Frame number') }} <span class="opt">({{ $t('optional') }})</span></label><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="fr" class="in plate" name="frame" maxlength="30" autocomplete="off" placeholder="{{ $t('e.g. NZE121-3123456') }}" value="{{ old('frame') }}" style="flex:1 1 180px;min-width:0"><button type="button" id="frb" class="btn" style="flex:0 0 auto;padding:0 16px;border:1px solid var(--gold2,#B8860B);background:transparent;color:inherit;border-radius:12px;cursor:pointer">{{ $t('Find my car') }}</button></div>
+        <div style="font-size:12.5px;color:var(--mut,#6b6b6b);margin-top:6px">{{ $t('It is on your registration card as Chassis or Frame number. If you do not know it, choose the car below.') }}</div>
+        <div id="frs" style="display:none;font-size:13px;margin-top:8px;padding:10px 12px;background:#FBF1D2;border-radius:12px;color:#6B5312;overflow-wrap:anywhere"></div><div id="frc" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"></div></div>
       <div class="row2">
         <div class="f"><label for="mk">{{ $t('Make') }}</label><select id="mk" class="sel" name="make" required><option value="">{{ $t('Choose') }}</option>@foreach (array_keys($cars) as $mk)<option @selected(old('make') === $mk)>{{ $mk }}</option>@endforeach</select>@error('make')<div class="err">{{ $message }}</div>@enderror</div>
         <div class="f"><label for="md">{{ $t('Model') }}</label><select id="md" class="sel" name="model" required data-old="{{ old('model') }}"><option value="">{{ $t('Choose the make first') }}</option></select>@error('model')<div class="err">{{ $message }}</div>@enderror</div>
@@ -71,7 +74,18 @@ label{font-size:13px;color:var(--mut);font-weight:500}
         (j.grades||[]).forEach(function(g){gl.appendChild(opt(g,''));});
       }).catch(function(){vr.textContent='';vr.appendChild(opt('',L.notsure));vr.appendChild(opt('none',L.none));vr.disabled=false;});}
     vr.addEventListener('change',function(){nlw.style.display=vr.value==='none'?'':'none';if(vr.value==='none')document.getElementById('en').focus();});
-    mk.addEventListener('change',function(){fill();vers();});md.addEventListener('change',vers);fill();vers();})();
+    mk.addEventListener('change',function(){fill();vers();});md.addEventListener('change',vers);fill();vers();
+    /* frame number: the model code at the start (NZE121-...) picks the make, model and version */
+    var fr=document.getElementById('fr'),frs=document.getElementById('frs'),frc=document.getElementById('frc'),F={!! json_encode(['one' => $t('Found: :car'), 'many' => $t('Found :n versions of :car. Choose yours below.'), 'vin' => $t('This is a :make made around :y. Choose the model and engine below.'), 'vin0' => $t('This is a :make. Choose the model and engine below.'), 'no' => $t('We could not read this number. Choose the car below.')], JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE) !!};
+    function say(t){frs.textContent=t;frs.style.display=t?'':'none';}
+    function pick(m){if(!C[m[1]])return;mk.value=m[1];md.setAttribute('data-old',m[2]);fill();vr.setAttribute('data-old',m[0]);vers();}
+    document.getElementById('frb').addEventListener('click',function(){frc.textContent='';var n=fr.value.trim();if(n.replace(/[^A-Za-z0-9]/g,'').length<4){say(F.no);return;}
+      fetch('/cars/frame?n='+encodeURIComponent(n),{headers:{Accept:'application/json'}}).then(function(r){return r.json();}).then(function(j){var ms=j.matches||[];
+        if(j.kind==='code'&&ms.length){var cars=[];ms.forEach(function(m){var c=m[1]+' '+m[2];if(cars.indexOf(c)<0)cars.push(c);});
+          if(ms.length===1){say(F.one.replace(':car',cars[0]+' · '+ms[0][3]));pick(ms[0]);}
+          else{say(F.many.replace(':n',ms.length).replace(':car',cars.join(', ')));ms.forEach(function(m){var b=document.createElement('button');b.type='button';b.textContent=m[1]+' '+m[2]+' · '+m[3];b.style.cssText='font:inherit;font-size:13px;text-align:left;padding:8px 12px;border-radius:999px;border:1px solid #E4D9BD;background:#fff;color:#1a1a1a;cursor:pointer;white-space:normal;max-width:100%';b.addEventListener('click',function(){pick(m);Array.prototype.forEach.call(frc.children,function(x){x.style.background='#fff';});b.style.background='#F6E7B6';});frc.appendChild(b);});}}
+        else if(j.kind==='vin'&&j.make){say((j.year?F.vin.replace(':y',j.year):F.vin0).replace(':make',j.make));if(C[j.make]){mk.value=j.make;fill();vers();}}
+        else say(F.no);}).catch(function(){say(F.no);});});})();
     </script>
   @else
     <h1>{{ $t('Enter the code') }}</h1><p class="mut">{{ $t('We sent a code by SMS to :phone. It works for 10 minutes.', ['phone' => $phone]) }}</p>

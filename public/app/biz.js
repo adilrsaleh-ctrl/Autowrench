@@ -45,6 +45,36 @@
   const fitCache = new WeakMap();
   AW.fitSet = (p) => { const f = (p && p.fits) || []; let s = fitCache.get(f); if (!s) { s = new Set(f.flatMap(AW.vx)); fitCache.set(f, s); } return s; };
   AW.fitsCar = (p, vid) => { if (!vid) return false; const s = AW.fitSet(p); return AW.vx(vid).some((x) => s.has(x)); };
+  /* ---------- frame (chassis) number -> car version ----------
+     A Japanese frame number is model code + serial: NZE121-3123456. The code (NZE121) is the same for every car of that
+     version, so the app finds the version from it; the serial is only that one car. The model designation on the
+     registration card (DBA-NZE121 / CBA-ACA31W) works too. A 17-character VIN gives only the maker and the year. */
+  const codeBase = (c) => String(c || '').toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/(\d)[A-Z]{1,2}$/, '$1');
+  const frameIdx = memo(() => { const m = new Map(); AW.variants().forEach((v) => String(v.chassis || '').split(/\s*\/\s*/).forEach((c) => { const b = codeBase(c); if (b.length >= 3 && /\d/.test(b) && /[A-Z]/.test(b)) { if (!m.has(b)) m.set(b, []); m.get(b).push(v); } })); return m; });
+  const WMI = { JT: 'Toyota', JN: 'Nissan', JM: 'Mazda', JF: 'Subaru', JH: 'Honda', JS: 'Suzuki', JA: 'Mitsubishi', JMB: 'Mitsubishi', JMY: 'Mitsubishi', JD: 'Daihatsu', JAL: 'Isuzu', JAA: 'Isuzu', WBA: 'BMW', WBS: 'BMW', WDB: 'Mercedes-Benz', WDD: 'Mercedes-Benz', WDC: 'Mercedes-Benz', WVW: 'Volkswagen', WV1: 'Volkswagen', WV2: 'Volkswagen', WAU: 'Audi', SAL: 'Land Rover', SAJ: 'Jaguar', KMH: 'Hyundai', KNA: 'Kia', KND: 'Kia', MR0: 'Toyota', MHF: 'Toyota', AHT: 'Toyota', MNT: 'Nissan', MMB: 'Mitsubishi', MA3: 'Suzuki', MAL: 'Hyundai', VF1: 'Renault', VF3: 'Peugeot', VF7: 'Citroen', YV1: 'Volvo', ZFA: 'Fiat', '1FA': 'Ford', WF0: 'Ford', MAJ: 'Ford' };
+  const VINY = 'ABCDEFGHJKLMNPRSTVWXY123456789';
+  AW.frameFind = (raw) => {
+    const t = String(raw || '').toUpperCase().replace(/[^A-Z0-9-]/g, '');
+    const flat = t.replace(/-/g, '');
+    if (flat.length < 4) return { kind: 'short', matches: [] };
+    const idx = frameIdx();
+    const tokens = t.split('-').filter(Boolean);
+    for (const tk of tokens) { const b = codeBase(tk); if (idx.has(b)) return { kind: 'code', code: b, matches: idx.get(b) }; }
+    /* no dash: the longest known code at the start, followed by the serial digits */
+    for (let n = Math.min(8, flat.length); n >= 3; n--) { const b = flat.slice(0, n); if (idx.has(b) && (/^\d*$/.test(flat.slice(n)))) return { kind: 'code', code: b, matches: idx.get(b) }; }
+    if (flat.length === 17 && !/[IOQ]/.test(flat)) {
+      const make = WMI[flat.slice(0, 3)] || WMI[flat.slice(0, 2)] || '';
+      const yi = VINY.indexOf(flat[9]); let year = 0;
+      if (yi >= 0) { year = 1980 + yi; while (year + 30 <= new Date().getFullYear() + 1) year += 30; }
+      return { kind: 'vin', make: AW.makes().includes(make) ? make : '', makeName: make, year, matches: [] };
+    }
+    return { kind: 'unknown', matches: [] };
+  };
+  /* the frame-number result as one short line for the screen */
+  AW.frameSay = (f, T) => { T = T || ((x, o) => String(x).replace(/:(\w+)/g, (m, k) => (o && o[k] != null ? o[k] : m))); if (!f || f.kind === 'short') return '';
+    if (f.kind === 'code') { const ms = [...new Set(f.matches.map((v) => v.make + ' ' + v.model))]; return f.matches.length === 1 ? T('Found: :car', { car: ms[0] + ' · ' + AW.vopt(f.matches[0]) }) : T('Found :n versions of :car. Choose yours below.', { n: f.matches.length, car: ms.join(', ') }); }
+    if (f.kind === 'vin') return f.makeName ? (f.year ? T('This is a :make made around :y. Choose the model and engine below.', { make: f.makeName, y: f.year }) : T('This is a :make. Choose the model and engine below.', { make: f.makeName })) : T('We could not read this number. Choose the car below.');
+    return T('We could not read this number. Choose the car below.'); };
   AW.grades = (make, model) => ((D.grades || {})[make + '|' + model]) || [];
   /* "1999–2005" or "2019 – now" */
   AW.yrs = (v) => { const m = String((v && v.years) || '').match(/(\d{4})\s*[-–]\s*(\d{4})?/); return m ? (m[2] ? m[1] + '–' + m[2] : m[1] + ' – ' + (AW.nowWord || 'now')) : String((v && v.years) || ''); };

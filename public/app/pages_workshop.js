@@ -31,8 +31,10 @@
   AW.carFields = (car) => {
     car = car || {}; const makes = AW.makes(); const make = car.make || ''; const models = make ? AW.models(make) : []; const model = car.model || '';
     const cur = AW.vPick(car.variantId); const vs = make && model ? AW.vlist(make, model, cur) : []; const gr = make && model ? AW.grades(make, model) : [];
+    const ff = String(car.frame || '').replace(/[^A-Za-z0-9]/g, '').length >= 3 ? AW.frameFind(car.frame) : null;
     return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">
       ${AW.field('Plate number', 'plate', car.plate, 'placeholder="T 123 ABC" style="text-transform:uppercase"')}
+      <label class="field" style="grid-column:1/-1"><span>Frame (chassis) number <span class="muted">(optional)</span></span><div class="row" style="gap:8px"><input class="in grow" name="frame" value="${esc(car.frame || '')}" maxlength="30" autocomplete="off" style="text-transform:uppercase;min-width:0" placeholder="e.g. NZE121-3123456"><button type="button" class="btn line sm" data-frfind>${icon('search', 14)} Find car</button></div>${ff ? `<div class="tiny" style="margin-top:6px;color:var(--bronze);overflow-wrap:anywhere">${esc(AW.frameSay(ff))}</div>${ff.matches.length > 1 ? `<div class="row wrap" style="gap:6px;margin-top:6px">${ff.matches.map((v, i) => `<button type="button" class="chip ${v.id === AW.vPick(car.variantId) ? 'on' : ''}" data-frpick="${i}" style="white-space:normal;text-align:left">${esc(v.make + ' ' + v.model + ' · ' + AW.vopt(v))}</button>`).join('')}</div>` : ''}` : ''}</label>
       <label class="field"><span>Make</span><select class="in" name="make" data-carmake><option value="">Choose make</option>${makes.map((m) => `<option ${m === make ? 'selected' : ''}>${esc(m)}</option>`).join('')}<option value="Other" ${make === 'Other' ? 'selected' : ''}>Other</option></select></label>
       <label class="field"><span>Model</span>${make === 'Other' ? `<input class="in" name="model" value="${esc(model)}">` : `<select class="in" name="model" data-carmodel><option value="">Choose model</option>${models.map((m) => `<option ${m === model ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select>`}</label>
       <label class="field" style="grid-column:1/-1"><span>Year and engine</span><select class="in" name="variantId"><option value="">Not sure</option>${vs.map((v) => `<option value="${v.id}" ${v.id === cur ? 'selected' : ''}>${esc(AW.vopt(v))}</option>`).join('')}</select></label>
@@ -43,6 +45,11 @@
     const mk = root.querySelector('[data-carmake]'), md = root.querySelector('[data-carmodel]');
     if (mk) mk.onchange = () => rerender(Object.assign(AW.formData(root), { model: '', variantId: '' }));
     if (md) md.onchange = () => rerender(Object.assign(AW.formData(root), { variantId: '' }));
+    const use = (v) => ({ make: v.make, model: v.model, variantId: v.id });
+    const fb = root.querySelector('[data-frfind]');
+    if (fb) fb.onclick = () => { const o = AW.formData(root); o.frame = String(o.frame || '').toUpperCase().replace(/[^A-Z0-9-]/g, ''); const f = AW.frameFind(o.frame); const ms = [...new Set(f.matches.map((v) => v.make + '|' + v.model))];
+      rerender(Object.assign(o, f.matches.length === 1 ? use(f.matches[0]) : ms.length === 1 ? { make: f.matches[0].make, model: f.matches[0].model, variantId: '' } : f.make ? { make: f.make, model: '', variantId: '' } : {})); };
+    root.querySelectorAll('[data-frpick]').forEach((b) => { b.onclick = () => { const o = AW.formData(root); const v = AW.frameFind(o.frame).matches[Number(b.dataset.frpick)]; if (v) rerender(Object.assign(o, use(v))); }; });
   };
 
   /* ---------- new work: booking or job card (Start New Order flow) ---------- */

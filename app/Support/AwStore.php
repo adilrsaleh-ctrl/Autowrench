@@ -69,12 +69,18 @@ class AwStore
             ['col', 'id'], ['data', 'updated_ms', 'deleted']
         );
         $doc['id'] = $id;
+        if ($c === 'parts') {
+            PartFits::sync($id, $doc);
+        }
         return $doc;
     }
 
     public static function delete(string $c, string $id): void
     {
         DB::table('aw_docs')->where('col', $c)->where('id', $id)->update(['deleted' => true, 'data' => '{}', 'updated_ms' => self::now()]);
+        if ($c === 'parts') {
+            PartFits::sync($id);
+        }
     }
 
     /** Take secrets out of a record before it leaves the server. */

@@ -22,6 +22,7 @@ Route::post('login', [SiteController::class, 'sendCode']);
 Route::get('login/code', [SiteController::class, 'showCode']);
 Route::post('login/code', [SiteController::class, 'verify'])->middleware('throttle:10,1');
 Route::get('register', [SiteController::class, 'register']);
+Route::get('cars/frame', [SiteController::class, 'frame'])->middleware('throttle:60,1');
 Route::get('cars/versions', [SiteController::class, 'versions'])->middleware('throttle:120,1');
 Route::post('register', [SiteController::class, 'registerSend'])->middleware('throttle:20,1');
 Route::get('register/code', [SiteController::class, 'registerCode']);
@@ -48,6 +49,7 @@ Route::prefix('api')->group(function () {
     Route::get('portal/{ref}', [AppController::class, 'portalHello'])->where('ref', '[A-Za-z0-9_\\-]{1,80}');
     Route::post('portal-open', [AppController::class, 'portalOpen']);
     Route::post('book', [AppController::class, 'book']);
+    Route::get('parts-for', [SiteController::class, 'partsFor'])->middleware('throttle:120,1');
     Route::post('reserve', [AppController::class, 'reserve'])->middleware('throttle:30,1');
     Route::post('reserve-cancel', [AppController::class, 'reserveCancel'])->middleware('throttle:30,1');
     Route::get('link/{token}', [AppController::class, 'link'])->where('token', '[A-Za-z0-9]{6,64}');
